@@ -60,6 +60,11 @@ android {
             debuggable true
             minifyEnabled false
             applicationIdSuffix ".debug"
+            // Where the release keystore is present (the Test APK workflow), debug builds are signed
+            // with it too, so each test APK installs over the previous one. Elsewhere: the debug key.
+            if (file(System.getenv("KEYSTORE_PATH") ?: "release.keystore").exists()) {
+                signingConfig signingConfigs.release
+            }
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
