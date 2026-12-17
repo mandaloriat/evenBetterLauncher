@@ -18,13 +18,9 @@ object AccessibilityConsent {
 
     fun hasConsent(context: Context) = preferences(context).getInt("accepted_version", 0) == VERSION
 
-    fun showOnLaunch(context: Context) {
-        val prefs = app.olauncher.data.Prefs(context)
-        if ((prefs.lockModeOn || prefs.appLimitEnabled || prefs.xiaomiGestures) &&
-            !hasConsent(context) && preferences(context).getInt("shown_version", 0) != VERSION) {
-            show(context)
-        }
-    }
+    // evenBetterLauncher has no accessibility service: there is nothing to consent to at launch.
+    @Suppress("UNUSED_PARAMETER")
+    fun showOnLaunch(context: Context) = Unit
 
     fun needsSetup(context: Context): Boolean = !hasConsent(context) || !isAccessServiceEnabled(context)
 
@@ -37,17 +33,7 @@ object AccessibilityConsent {
     }
 
     private fun openSystemSettings(context: Context) {
-        // Xiaomi's direct details page displays the class name instead of the service label.
-        if (DeviceSettings.isXiaomi()) {
-            context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
-            return
-        }
-        val component = android.content.ComponentName(context, MyAccessibilityService::class.java)
-        val details = Intent("android.settings.ACCESSIBILITY_DETAILS_SETTINGS")
-            .putExtra("android.intent.extra.COMPONENT_NAME", component.flattenToString())
-        runCatching { context.startActivity(details) }.onFailure {
-            context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
-        }
+        context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
     }
 
     private fun show(context: Context) {

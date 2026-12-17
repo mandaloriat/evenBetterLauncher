@@ -284,7 +284,6 @@
     <string name="settings_home_only_icons">홈 화면에 앱 이름을 표시하지 마세요</string>
     <string name="settings_use_colorful_icons">다채로운 아이콘을 사용하세요</string>
     <string name="settings_icons_title">아이콘</string>
-    <string name="accessibility_service_description">BetterLauncher는 선택적인 두 번 탭 화면 잠금 및 사용자가 구성하는 앱 제한에 Android AccessibilityService API를 사용합니다. \n\n그것은 포그라운드 앱 패키지 이름과 창 변경 이벤트에 액세스하여 제한된 앱이 열리거나 닫힐 때를 감지하고, 보기 정보(보기 유형 및 접근성 레이블)를 클릭하여 화면 잠금 동작을 인식합니다. 선택한 앱이 쿨다운 상태이면 홈 화면으로 돌아가 남은 쿨타임을 표시합니다. 앱 제한 설정 및 쿨다운 타임스탬프는 귀하의 기기에만 저장됩니다.\n\n접근성 데이터는 귀하의 기기에서 처리되며 서버로 전송되거나 제3자와 공유되지 않습니다. 이러한 기능 없이 런처 사용을 거부하고 계속하거나 Android 접근성 설정에서 언제든지 서비스를 비활성화할 수 있습니다.\nZ\n선택적 Xiaomi 제스처는 이와 동일한 서비스를 사용하여 가장자리 스와이프를 감지하고 뒤로, 홈 및 최근 항목을 수행합니다. 사용되지 않은 가장자리 터치는 로컬에서 재생됩니다. 추가적인 접근성 서비스는 필요하지 않습니다.</string>
     <string name="accessibility_disclosure_title">접근성 서비스</string>
     <string name="accessibility_disclosure_message">BetterLauncher는 선택적인 두 번 탭 화면 잠금 및 사용자가 구성하는 앱 제한에 Android AccessibilityService API를 사용합니다. \n\n그것은 포그라운드 앱 패키지 이름과 창 변경 이벤트에 액세스하여 제한된 앱이 열리거나 닫힐 때를 감지하고, 보기 정보(보기 유형 및 접근성 레이블)를 클릭하여 화면 잠금 동작을 인식합니다. 선택한 앱이 쿨다운 상태이면 홈 화면으로 돌아가 남은 쿨타임을 표시합니다. 앱 제한 설정 및 쿨다운 타임스탬프는 귀하의 기기에만 저장됩니다.\n\n접근성 데이터는 귀하의 기기에서 처리되며 서버로 전송되거나 제3자와 공유되지 않습니다. 이러한 기능 없이 런처 사용을 거부하고 계속하거나 Android 접근성 설정에서 언제든지 서비스를 비활성화할 수 있습니다.\nZ\n선택적 Xiaomi 제스처는 이와 동일한 서비스를 사용하여 가장자리 스와이프를 감지하고 뒤로, 홈 및 최근 항목을 수행합니다. 사용되지 않은 가장자리 터치는 로컬에서 재생됩니다. 추가적인 접근성 서비스는 필요하지 않습니다.</string>
     <string name="accessibility_disclosure_accept">동의합니다 — 설정 열기</string>
@@ -312,7 +311,6 @@
     <string name="setup_pending">할 일</string>
     <string name="navigation_mode_action">버튼이나 동작 선택</string>
     <string name="restore_buttons_before_disable">이 동작을 끄기 전에 3버튼 탐색을 복원하세요. 탐색 설정을 열고 세 개의 버튼을 선택한 다음 이 옵션을 끄세요.</string>
-    <string name="game_gesture_repeat">3초 이내에 동작을 반복하여 확인합니다.</string>
     <string name="xiaomi_game_gesture_help">Android에서 식별한 게임에서 3초 이내에 동일한 동작을 반복하여 홈, 뒤로 또는 최근을 확인합니다. 최근 항목의 경우 화면에 손가락을 대고 위로 스와이프한 후 잠시 멈춥니다.</string>
     <string name="navigation_accessibility_required">먼저 접근성 가이드에서 접근성을 활성화하세요.</string>
     <string name="settings_general">일반</string>

@@ -290,19 +290,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
                 refreshGestureStatus()
             }
         }
-        binding.navigationShortcut.setOnClickListener {
-            if (DeviceSettings.isXiaomi() && Build.VERSION.SDK_INT >= 29 &&
-                app.olauncher.helper.AccessibilityConsent.needsSetup(requireContext())) {
-                com.google.android.material.snackbar.Snackbar.make(binding.root,
-                    R.string.navigation_accessibility_required, 2000).show()
-                return@setOnClickListener
-            }
-            if (DeviceSettings.isXiaomi() && Build.VERSION.SDK_INT >= 29) {
-                prefs.xiaomiGestures = true
-                refreshGestureStatus()
-            }
-            DeviceSettings.navigation(requireContext())
-        }
+        binding.navigationShortcut.setOnClickListener { DeviceSettings.navigation(requireContext()) }
         binding.settingsBuildVersion.text = getString(
             R.string.settings_build_version,
             getString(R.string.app_name),
@@ -311,6 +299,13 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
             BuildConfig.BUILD_TYPE,
         )
         binding.fontAppearanceRow.contentDescription = getString(R.string.font_appearance) + ": " + getString(R.string.font) + ", " + getString(R.string.text_size)
+        // evenBetterLauncher has no accessibility service: hide what only works through it (the
+        // Xiaomi gestures, double tap to lock from Android 9, the accessibility setup steps).
+        // Before the settings search is built, so a search cannot reveal these rows.
+        binding.xiaomiNavigationCard.isVisible = false
+        binding.accessibilityShortcut.isVisible = false
+        binding.restrictedSettingsShortcut.isVisible = false
+        (binding.toggleLock.parent as? View)?.isVisible = Build.VERSION.SDK_INT < Build.VERSION_CODES.P
         settingsSearch = SettingsSearch(requireContext(), binding.scrollLayout)
         binding.settingsSearch.doAfterTextChanged { query ->
             val count = settingsSearch?.filter(query.toString()) ?: 0
@@ -348,13 +343,13 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
         fun step(view: TextView, number: Int, title: Int, completed: Boolean?) {
             view.setDetectedStatus(getString(R.string.setup_step_label, number, getString(title)), completed)
         }
+        // The accessibility and restricted-settings steps are hidden: the remaining ones count from 1.
         step(binding.accessibilityShortcut, 1, R.string.accessibility_features, null)
         step(binding.restrictedSettingsShortcut, 2, R.string.restricted_settings, null)
-        step(binding.batteryShortcut, 3, R.string.battery_settings, batteryUnrestricted)
-        step(binding.autostartShortcut, 4, R.string.autostart_settings, DeviceSettings.autostartAllowed(requireContext()))
+        step(binding.batteryShortcut, 1, R.string.battery_settings, batteryUnrestricted)
+        step(binding.autostartShortcut, 2, R.string.autostart_settings, DeviceSettings.autostartAllowed(requireContext()))
         binding.navigationShortcut.setText(R.string.navigation_mode_action)
-        binding.navigationShortcut.alpha = if (DeviceSettings.isXiaomi() && Build.VERSION.SDK_INT >= 29 &&
-            app.olauncher.helper.AccessibilityConsent.needsSetup(requireContext())) 0.5f else 1f
+        binding.navigationShortcut.alpha = 1f
         if (query.isNotBlank()) settingsSearch?.filter(query)
     }
 

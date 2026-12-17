@@ -293,7 +293,6 @@ För att ta bort måste den vara ≤ 2</string>
     <string name="setup_pending">Att göra</string>
     <string name="navigation_mode_action">Välj knappar eller gester</string>
     <string name="restore_buttons_before_disable">Återställ treknappsnavigering innan du stänger av dessa gester. Öppna navigeringsinställningar, välj tre knappar och stäng sedan av alternativet.</string>
-    <string name="game_gesture_repeat">Upprepa gesten inom 3 sekunder för att bekräfta.</string>
     <string name="xiaomi_game_gesture_help">I spel som Android identifierar upprepar du samma gest inom 3 sekunder för att bekräfta Hem, Tillbaka eller Senaste. Svep uppåt och pausa kort utan att lyfta fingret för Senaste.</string>
     <string name="navigation_accessibility_required">Aktivera först tillgänglighet via tillgänglighetsguiden.</string>
     <string name="settings_general">Allmänt</string>
@@ -323,7 +322,6 @@ För att ta bort måste den vara ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Kapitäler</string>
     <string name="font_casual">Ledig</string>
     <string name="font_cursive">Kursiv</string>
-    <string name="accessibility_service_description">BetterLauncher använder Androids AccessibilityService-API för valfri skärmlåsning med dubbeltryck och appgränser som du ställer in.\n\nDen läser paketnamn för appar i förgrunden och fönsterändringar för att upptäcka när en begränsad app öppnas eller stängs, samt information om tryckta vyer för att känna igen låsgesten. När en app är i paus återgår den till hemskärmen och visar återstående tid. Inställningarna sparas endast på din enhet.\n\nTillgänglighetsdata behandlas lokalt på enheten och skickas inte till servrar eller delas med tredje part. Du kan avböja eller inaktivera tjänsten när som helst.\n\nValfria Xiaomi-gester använder samma tjänst för Tillbaka, Hem och Senaste.</string>
     <string name="accessibility_disclosure_title">Tillgänglighetstjänst</string>
     <string name="accessibility_disclosure_message">BetterLauncher använder Androids AccessibilityService-API för valfri skärmlåsning med dubbeltryck och appgränser som du ställer in.\n\nDen läser paketnamn för appar i förgrunden och fönsterändringar för att upptäcka när en begränsad app öppnas eller stängs, samt information om tryckta vyer för att känna igen låsgesten. När en app är i paus återgår den till hemskärmen och visar återstående tid. Inställningarna sparas endast på din enhet.\n\nTillgänglighetsdata behandlas lokalt på enheten och skickas inte till servrar eller delas med tredje part. Du kan avböja eller inaktivera tjänsten när som helst.\n\nValfria Xiaomi-gester använder samma tjänst för Tillbaka, Hem och Senaste.</string>
     <string name="accessibility_disclosure_accept">Jag godkänner — öppna inställningar</string>

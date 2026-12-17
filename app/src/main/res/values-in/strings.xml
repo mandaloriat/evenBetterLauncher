@@ -293,7 +293,6 @@ Untuk menghapus harus ≤ 2</string>
     <string name="setup_pending">Perlu dilakukan</string>
     <string name="navigation_mode_action">Pilih tombol atau gestur</string>
     <string name="restore_buttons_before_disable">Pulihkan navigasi tiga tombol sebelum mematikan gestur ini. Buka pengaturan navigasi, pilih tiga tombol, lalu matikan opsi ini.</string>
-    <string name="game_gesture_repeat">Ulangi gestur dalam 3 detik untuk mengonfirmasi.</string>
     <string name="xiaomi_game_gesture_help">Dalam game yang dikenali Android, ulangi gestur yang sama dalam 3 detik untuk mengonfirmasi Beranda, Kembali, atau Terbaru. Untuk Terbaru, usap ke atas dan berhenti sebentar tanpa mengangkat jari.</string>
     <string name="navigation_accessibility_required">Aktifkan aksesibilitas melalui panduan aksesibilitas terlebih dahulu.</string>
     <string name="settings_general">Umum</string>
@@ -323,7 +322,6 @@ Untuk menghapus harus ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Kapital Kecil</string>
     <string name="font_casual">Kasual</string>
     <string name="font_cursive">Kursif</string>
-    <string name="accessibility_service_description">BetterLauncher menggunakan API AccessibilityService Android untuk penguncian layar ketuk dua kali dan batas aplikasi yang Anda atur, keduanya opsional.\n\nLayanan ini mengakses nama paket aplikasi latar depan dan perubahan jendela untuk mendeteksi saat aplikasi yang dibatasi dibuka atau ditutup, serta informasi tampilan yang diketuk untuk mengenali gestur kunci layar. Saat aplikasi dalam masa jeda, layar kembali ke beranda dan menampilkan sisa waktu. Pengaturan disimpan hanya di perangkat Anda.\n\nData aksesibilitas diproses di perangkat Anda dan tidak dikirim ke server atau dibagikan kepada pihak ketiga. Anda dapat menolak atau menonaktifkan layanan kapan saja.\n\nGestur Xiaomi opsional menggunakan layanan yang sama untuk Kembali, Beranda, dan Terbaru.</string>
     <string name="accessibility_disclosure_title">Layanan aksesibilitas</string>
     <string name="accessibility_disclosure_message">BetterLauncher menggunakan API AccessibilityService Android untuk penguncian layar ketuk dua kali dan batas aplikasi yang Anda atur, keduanya opsional.\n\nLayanan ini mengakses nama paket aplikasi latar depan dan perubahan jendela untuk mendeteksi saat aplikasi yang dibatasi dibuka atau ditutup, serta informasi tampilan yang diketuk untuk mengenali gestur kunci layar. Saat aplikasi dalam masa jeda, layar kembali ke beranda dan menampilkan sisa waktu. Pengaturan disimpan hanya di perangkat Anda.\n\nData aksesibilitas diproses di perangkat Anda dan tidak dikirim ke server atau dibagikan kepada pihak ketiga. Anda dapat menolak atau menonaktifkan layanan kapan saja.\n\nGestur Xiaomi opsional menggunakan layanan yang sama untuk Kembali, Beranda, dan Terbaru.</string>
     <string name="accessibility_disclosure_accept">Saya setuju — buka setelan</string>

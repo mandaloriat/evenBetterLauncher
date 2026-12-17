@@ -296,7 +296,6 @@
     <string name="setup_pending">待完成</string>
     <string name="navigation_mode_action">选择按钮或手势</string>
     <string name="restore_buttons_before_disable">关闭此手势前，请恢复三按钮导航。打开导航设置，选择三个按钮，然后关闭此选项。</string>
-    <string name="game_gesture_repeat">请在3秒内重复手势以确认。</string>
     <string name="xiaomi_game_gesture_help">在Android识别的游戏中，请在3秒内重复同一手势，确认返回主屏幕、返回或最近任务操作。打开最近任务时，请向上滑动并短暂停留，不要抬起手指。</string>
     <string name="navigation_accessibility_required">请先通过无障碍指南启用无障碍服务。</string>
     <string name="settings_general">常规</string>
@@ -326,7 +325,6 @@
     <string name="font_sans_serif_smallcaps">小型大写字母</string>
     <string name="font_casual">休闲体</string>
     <string name="font_cursive">手写体</string>
-    <string name="accessibility_service_description">BetterLauncher 使用 Android AccessibilityService API 实现可选的双击锁屏和您配置的应用限制。\n\n它会读取前台应用包名和窗口变化事件以检测受限应用的打开或关闭，并读取点击视图信息以识别锁屏手势。当所选应用处于冷却期时，会返回主屏幕并显示剩余时间。设置仅保存在您的设备上。\n\n无障碍数据仅在设备本地处理，不会发送到服务器或与第三方共享。您可以随时拒绝或在系统无障碍设置中停用该服务。\n\n可选的小米手势同样使用此服务执行返回、主屏幕和最近任务。</string>
     <string name="accessibility_disclosure_title">无障碍服务</string>
     <string name="accessibility_disclosure_message">BetterLauncher 使用 Android AccessibilityService API 实现可选的双击锁屏和您配置的应用限制。\n\n它会读取前台应用包名和窗口变化事件以检测受限应用的打开或关闭，并读取点击视图信息以识别锁屏手势。当所选应用处于冷却期时，会返回主屏幕并显示剩余时间。设置仅保存在您的设备上。\n\n无障碍数据仅在设备本地处理，不会发送到服务器或与第三方共享。您可以随时拒绝或在系统无障碍设置中停用该服务。\n\n可选的小米手势同样使用此服务执行返回、主屏幕和最近任务。</string>
     <string name="accessibility_disclosure_accept">我同意 — 打开设置</string>

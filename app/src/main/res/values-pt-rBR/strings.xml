@@ -294,7 +294,6 @@ Para remover, deve ser ≤ 2</string>
     <string name="setup_pending">Pendente</string>
     <string name="navigation_mode_action">Escolher botões ou gestos</string>
     <string name="restore_buttons_before_disable">Antes de desativar estes gestos, restaure os três botões. Abra as configurações de navegação, escolha três botões e desative esta opção.</string>
-    <string name="game_gesture_repeat">Repita o gesto em até 3 segundos para confirmar.</string>
     <string name="xiaomi_game_gesture_help">Nos jogos identificados pelo Android, repita o mesmo gesto em até 3 segundos para confirmar Início, Voltar ou Recentes. Para Recentes, deslize para cima e faça uma breve pausa sem levantar o dedo.</string>
     <string name="reorder_save">Salvar</string>
     <string name="save">Salvar</string>
@@ -320,7 +319,6 @@ Para remover, deve ser ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Versalete</string>
     <string name="font_casual">Casual</string>
     <string name="font_cursive">Cursiva</string>
-    <string name="accessibility_service_description">O BetterLauncher usa a API AccessibilityService do Android para o bloqueio de tela com toque duplo e os limites de apps que você configurar, ambos opcionais.\n\nEle acessa os nomes de pacotes em primeiro plano e eventos de mudança de janela para detectar quando um app limitado abre ou fecha, além de informações da visualização tocada para reconhecer o gesto de bloqueio. Quando um app está em pausa, retorna à tela inicial e exibe o tempo restante. As configurações ficam salvas apenas no seu dispositivo.\n\nOs dados de acessibilidade são processados localmente e não são enviados a servidores nem compartilhados com terceiros. Você pode recusar ou desativar o serviço a qualquer momento.\n\nOs gestos opcionais da Xiaomi usam este mesmo serviço para Voltar, Início e Recentes.</string>
     <string name="accessibility_disclosure_title">Serviço de acessibilidade</string>
     <string name="accessibility_disclosure_message">O BetterLauncher usa a API AccessibilityService do Android para o bloqueio de tela com toque duplo e os limites de apps que você configurar, ambos opcionais.\n\nEle acessa os nomes de pacotes em primeiro plano e eventos de mudança de janela para detectar quando um app limitado abre ou fecha, além de informações da visualização tocada para reconhecer o gesto de bloqueio. Quando um app está em pausa, retorna à tela inicial e exibe o tempo restante. As configurações ficam salvas apenas no seu dispositivo.\n\nOs dados de acessibilidade são processados localmente e não são enviados a servidores nem compartilhados com terceiros. Você pode recusar ou desativar o serviço a qualquer momento.\n\nOs gestos opcionais da Xiaomi usam este mesmo serviço para Voltar, Início e Recentes.</string>
     <string name="accessibility_disclosure_accept">Concordo — abrir configurações</string>

@@ -88,7 +88,6 @@
         \n\nTambé és la millor manera de donar suport als desenvolupadors de BetterLauncher. Dona-hi una ullada!</string>
     <string name="wallpaper_message">BetterLauncher ofereix fons de pantalla nous i bonics cada dia. Dona un aspecte renovat a la pantalla d\'inici diàriament i de franc!
         \n\nVols provar-ho?</string>
-    <string name="accessibility_service_description">El permís d\'accessibilitat és necessari per activar el gest de tocar dues vegades per bloquejar. Les dades que BetterLauncher obtingui mitjançant aquest servei no sortiran del dispositiu.\n\nEls gestos Xiaomi opcionals utilitzen aquest mateix servei per detectar lliscaments a les vores i executar Enrere, Inici i Recents. Els tocs no utilitzats es reprodueixen localment. No cal un segon servei d’accessibilitat.</string>
     <string name="support_olauncher_for_free">Dona suport a BetterLauncher de franc mitjançant el nostre enllaç d\'afiliació d\'Amazon.</string>
     <string name="support_olauncher_message">Cada vegada que compris alguna cosa mitjançant el nostre enllaç, rebrem una petita comissió. Desa l\'enllaç i utilitza\'l quan compris per internet.\nGràcies!</string>
     <string name="open">Obre l\'enllaç</string>
@@ -353,7 +352,6 @@ No es permet amagar dreceres fixades</string>
     <string name="setup_pending">Pendent</string>
     <string name="navigation_mode_action">Tria botons o gestos</string>
     <string name="restore_buttons_before_disable">Abans de desactivar aquests gestos, restaura els tres botons. Obre els ajustos de navegació, tria els tres botons i desactiva aquesta opció.</string>
-    <string name="game_gesture_repeat">Repeteix el gest en 3 segons per confirmar.</string>
     <string name="xiaomi_game_gesture_help">Als jocs identificats per Android, repeteix el mateix gest en 3 segons per confirmar Inici, Enrere o Recents. Per a Recents, llisca cap amunt i fes una pausa breu sense aixecar el dit.</string>
     <string name="navigation_accessibility_required">Activa primer l’accessibilitat des de la guia d’accessibilitat.</string>
     <string name="settings_general">General</string>

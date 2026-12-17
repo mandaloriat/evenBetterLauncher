@@ -295,7 +295,6 @@ Zum Entfernen muss er ≤ 2 sein</string>
     <string name="setup_pending">Offen</string>
     <string name="navigation_mode_action">Tasten oder Gesten wählen</string>
     <string name="restore_buttons_before_disable">Stelle vor dem Ausschalten dieser Gesten die Drei-Tasten-Navigation wieder her. Öffne die Navigationseinstellungen, wähle drei Tasten und schalte dann diese Option aus.</string>
-    <string name="game_gesture_repeat">Wiederhole die Geste innerhalb von 3 Sekunden zur Bestätigung.</string>
     <string name="xiaomi_game_gesture_help">Bei von Android erkannten Spielen bestätigst du Start, Zurück oder Übersicht durch dieselbe Geste innerhalb von 3 Sekunden. Wische für Übersicht nach oben und halte den Finger kurz auf dem Bildschirm.</string>
     <string name="navigation_accessibility_required">Aktiviere zuerst die Bedienungshilfe über die Anleitung.</string>
     <string name="settings_general">Allgemein</string>
@@ -325,7 +324,6 @@ Zum Entfernen muss er ≤ 2 sein</string>
     <string name="font_sans_serif_smallcaps">Kapitälchen</string>
     <string name="font_casual">Locker</string>
     <string name="font_cursive">Kursiv</string>
-    <string name="accessibility_service_description">BetterLauncher verwendet die Android-AccessibilityService-API für die optionale Doppeltipp-Bildschirmsperre und von Ihnen konfigurierte App-Limits.\n\nEs greift auf Paketnamen von Vordergrund-Apps und Fensterwechsel-Ereignisse zu, um das Öffnen oder Schließen begrenzter Apps zu erkennen, sowie auf Informationen zu angetippten Ansichten, um die Sperrgeste zu erkennen. Während einer Pause kehrt die App zum Startbildschirm zurück und zeigt die verbleibende Zeit an. Alle Einstellungen werden nur lokal auf Ihrem Gerät gespeichert.\n\nDaten der Bedienungshilfen werden ausschließlich auf dem Gerät verarbeitet und weder an Server gesendet noch an Dritte weitergegeben. Sie können ablehnen oder den Dienst jederzeit in den Android-Bedienungshilfen deaktivieren.\n\nOptionale Xiaomi-Gesten nutzen denselben Dienst für Zurück, Start und Übersicht.</string>
     <string name="accessibility_disclosure_title">Bedienungshilfen-Dienst</string>
     <string name="accessibility_disclosure_message">BetterLauncher verwendet die Android-AccessibilityService-API für die optionale Doppeltipp-Bildschirmsperre und von Ihnen konfigurierte App-Limits.\n\nEs greift auf Paketnamen von Vordergrund-Apps und Fensterwechsel-Ereignisse zu, um das Öffnen oder Schließen begrenzter Apps zu erkennen, sowie auf Informationen zu angetippten Ansichten, um die Sperrgeste zu erkennen. Während einer Pause kehrt die App zum Startbildschirm zurück und zeigt die verbleibende Zeit an. Alle Einstellungen werden nur lokal auf Ihrem Gerät gespeichert.\n\nDaten der Bedienungshilfen werden ausschließlich auf dem Gerät verarbeitet und weder an Server gesendet noch an Dritte weitergegeben. Sie können ablehnen oder den Dienst jederzeit in den Android-Bedienungshilfen deaktivieren.\n\nOptionale Xiaomi-Gesten nutzen denselben Dienst für Zurück, Start und Übersicht.</string>
     <string name="accessibility_disclosure_accept">Ich stimme zu — Einstellungen öffnen</string>

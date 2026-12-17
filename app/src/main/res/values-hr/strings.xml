@@ -294,7 +294,6 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="setup_pending">Za napraviti</string>
     <string name="navigation_mode_action">Odaberi tipke ili geste</string>
     <string name="restore_buttons_before_disable">Prije isključivanja gesti vratite navigaciju s tri tipke. Otvorite postavke navigacije, odaberite tri tipke pa isključite ovu opciju.</string>
-    <string name="game_gesture_repeat">Ponovite gestu unutar 3 sekunde za potvrdu.</string>
     <string name="xiaomi_game_gesture_help">U igrama koje Android prepoznaje ponovite istu gestu unutar 3 sekunde za potvrdu Početnog zaslona, Natrag ili Nedavnih. Za Nedavne povucite prema gore i kratko zastanite bez podizanja prsta.</string>
     <string name="navigation_accessibility_required">Prvo omogućite pristupačnost putem vodiča za pristupačnost.</string>
     <string name="settings_general">Općenito</string>
@@ -324,7 +323,6 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Male verzalke</string>
     <string name="font_casual">Ležerno</string>
     <string name="font_cursive">Kurziv</string>
-    <string name="accessibility_service_description">BetterLauncher koristi Android AccessibilityService API za neobavezno zaključavanje zaslona dvostrukim dodirom i ograničenja aplikacija koja podesite.\n\nPristupa nazivima paketa aktivnih aplikacija i promjenama prozora radi prepoznavanja otvaranja ili zatvaranja ograničene aplikacije te informacijama o dodirnutim prikazima radi prepoznavanja geste zaključavanja. Kada je aplikacija u pauzi, vraća se na početni zaslon i prikazuje preostalo vrijeme. Postavke se spremaju samo na vašem uređaju.\n\nPodaci o pristupačnosti obrađuju se lokalno i ne šalju se na poslužitelje niti dijele s trećim stranama. Uslugu možete odbiti ili bilo kada isključiti.\n\nNeobavezne Xiaomi geste koriste istu uslugu za Natrag, Početni zaslon i Nedavne.</string>
     <string name="accessibility_disclosure_title">Usluga pristupačnosti</string>
     <string name="accessibility_disclosure_message">BetterLauncher koristi Android AccessibilityService API za neobavezno zaključavanje zaslona dvostrukim dodirom i ograničenja aplikacija koja podesite.\n\nPristupa nazivima paketa aktivnih aplikacija i promjenama prozora radi prepoznavanja otvaranja ili zatvaranja ograničene aplikacije te informacijama o dodirnutim prikazima radi prepoznavanja geste zaključavanja. Kada je aplikacija u pauzi, vraća se na početni zaslon i prikazuje preostalo vrijeme. Postavke se spremaju samo na vašem uređaju.\n\nPodaci o pristupačnosti obrađuju se lokalno i ne šalju se na poslužitelje niti dijele s trećim stranama. Uslugu možete odbiti ili bilo kada isključiti.\n\nNeobavezne Xiaomi geste koriste istu uslugu za Natrag, Početni zaslon i Nedavne.</string>
     <string name="accessibility_disclosure_accept">Slažem se — otvori postavke</string>

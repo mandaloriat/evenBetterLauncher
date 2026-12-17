@@ -293,7 +293,6 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="setup_pending">Pendiente</string>
     <string name="navigation_mode_action">Elegir botones o gestos</string>
     <string name="restore_buttons_before_disable">Antes de desactivar estos gestos, restaura los tres botones. Abre los ajustes de navegación, elige los tres botones y desactiva esta opción.</string>
-    <string name="game_gesture_repeat">Repite el gesto en 3 segundos para confirmar.</string>
     <string name="xiaomi_game_gesture_help">En los juegos identificados por Android, repite el mismo gesto en 3 segundos para confirmar Inicio, Atrás o Recientes. Para Recientes, desliza hacia arriba y haz una pausa breve sin levantar el dedo.</string>
     <string name="reorder_save">Guardar</string>
     <string name="save">Guardar</string>
@@ -319,7 +318,6 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Versalitas</string>
     <string name="font_casual">Informal</string>
     <string name="font_cursive">Cursiva</string>
-    <string name="accessibility_service_description">BetterLauncher utiliza la API AccessibilityService de Android para el bloqueo de pantalla con doble toque y los límites de aplicaciones que configures, ambos opcionales.\n\nAccede a los nombres de paquete en primer plano y a los cambios de ventana para detectar cuándo se abre o cierra una app limitada, así como a la información de las vistas pulsadas para reconocer el gesto de bloqueo. Cuando una aplicación está en pausa, vuelve al inicio y muestra el tiempo restante. Los ajustes se guardan solo en tu dispositivo.\n\nLos datos de accesibilidad se procesan en tu dispositivo y no se envían a servidores ni se comparten con terceros. Puedes rechazarlo o desactivar el servicio en cualquier momento.\n\nLos gestos opcionales de Xiaomi usan este mismo servicio para ejecutar Atrás, Inicio y Recientes.</string>
     <string name="accessibility_disclosure_title">Servicio de accesibilidad</string>
     <string name="accessibility_disclosure_message">BetterLauncher utiliza la API AccessibilityService de Android para el bloqueo de pantalla con doble toque y los límites de aplicaciones que configures, ambos opcionales.\n\nAccede a los nombres de paquete en primer plano y a los cambios de ventana para detectar cuándo se abre o cierra una app limitada, así como a la información de las vistas pulsadas para reconocer el gesto de bloqueo. Cuando una aplicación está en pausa, vuelve al inicio y muestra el tiempo restante. Los ajustes se guardan solo en tu dispositivo.\n\nLos datos de accesibilidad se procesan en tu dispositivo y no se envían a servidores ni se comparten con terceros. Puedes rechazarlo o desactivar el servicio en cualquier momento.\n\nLos gestos opcionales de Xiaomi usan este mismo servicio para ejecutar Atrás, Inicio y Recientes.</string>
     <string name="accessibility_disclosure_accept">Acepto — abrir ajustes</string>

@@ -293,7 +293,6 @@ Aby go usunąć, musi wynosić ≤ 2</string>
     <string name="setup_pending">Do zrobienia</string>
     <string name="navigation_mode_action">Wybierz przyciski lub gesty</string>
     <string name="restore_buttons_before_disable">Przed wyłączeniem tych gestów przywróć trzy przyciski. Otwórz ustawienia nawigacji, wybierz trzy przyciski, a potem wyłącz tę opcję.</string>
-    <string name="game_gesture_repeat">Powtórz gest w ciągu 3 sekund, aby potwierdzić.</string>
     <string name="xiaomi_game_gesture_help">W grach rozpoznanych przez Androida powtórz ten sam gest w ciągu 3 sekund, aby potwierdzić Ekran główny, Wstecz lub Ostatnie. Dla Ostatnich przesuń w górę i zatrzymaj na chwilę bez odrywania palca.</string>
     <string name="navigation_accessibility_required">Najpierw włącz ułatwienia dostępu, korzystając z przewodnika.</string>
     <string name="settings_general">Ogólne</string>
@@ -323,7 +322,6 @@ Aby go usunąć, musi wynosić ≤ 2</string>
     <string name="font_sans_serif_smallcaps">Kapitaliki</string>
     <string name="font_casual">Swobodna</string>
     <string name="font_cursive">Kursywa</string>
-    <string name="accessibility_service_description">BetterLauncher korzysta z interfejsu Android AccessibilityService API do opcjonalnego blokowania ekranu podwójnym dotknięciem oraz skonfigurowanych limitów aplikacji.\n\nUzyskuje dostęp do nazw pakietów aplikacji na pierwszym planie i zdarzeń zmiany okien, aby wykrywać otwieranie lub zamykanie ograniczonych aplikacji, a także do informacji o dotkniętych widokach w celu rozpoznania gestu blokady. Gdy aplikacja jest w trakcie przerwy, wraca do ekranu głównego i wyświetla pozostały czas. Ustawienia są zapisywane wyłącznie na urządzeniu.\n\nDane ułatwień dostępu są przetwarzane lokalnie na urządzeniu i nie są wysyłane na serwery ani udostępniane podmiotom trzecim. Możesz odmówić lub w każdej chwili wyłączyć usługę.\n\nOpcjonalne gesty Xiaomi korzystają z tej samej usługi do obsługi Wstecz, Ekranu głównego i Ostatnich.</string>
     <string name="accessibility_disclosure_title">Usługa ułatwień dostępu</string>
     <string name="accessibility_disclosure_message">BetterLauncher korzysta z interfejsu Android AccessibilityService API do opcjonalnego blokowania ekranu podwójnym dotknięciem oraz skonfigurowanych limitów aplikacji.\n\nUzyskuje dostęp do nazw pakietów aplikacji na pierwszym planie i zdarzeń zmiany okien, aby wykrywać otwieranie lub zamykanie ograniczonych aplikacji, a także do informacji o dotkniętych widokach w celu rozpoznania gestu blokady. Gdy aplikacja jest w trakcie przerwy, wraca do ekranu głównego i wyświetla pozostały czas. Ustawienia są zapisywane wyłącznie na urządzeniu.\n\nDane ułatwień dostępu są przetwarzane lokalnie na urządzeniu i nie są wysyłane na serwery ani udostępniane podmiotom trzecim. Możesz odmówić lub w każdej chwili wyłączyć usługę.\n\nOpcjonalne gesty Xiaomi korzystają z tej samej usługi do obsługi Wstecz, Ekranu głównego i Ostatnich.</string>
     <string name="accessibility_disclosure_accept">Zgadzam się — otwórz ustawienia</string>

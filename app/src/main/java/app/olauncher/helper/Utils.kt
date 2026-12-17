@@ -23,7 +23,6 @@ import android.os.UserManager
 import android.provider.AlarmClock
 import android.provider.CalendarContract
 import android.provider.MediaStore
-import android.provider.Settings
 import android.util.Log
 import android.util.TypedValue
 import android.view.View
@@ -596,18 +595,9 @@ fun openCalendar(context: Context) = context.startFirstResolvable(
     Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_CALENDAR),
 )
 
-fun isAccessServiceEnabled(context: Context): Boolean {
-    val enabled = try {
-        Settings.Secure.getInt(context.applicationContext.contentResolver, Settings.Secure.ACCESSIBILITY_ENABLED)
-    } catch (e: Exception) {
-        0
-    }
-    if (enabled == 1) {
-        val enabledServicesString: String? = Settings.Secure.getString(context.contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
-        return enabledServicesString?.contains(context.packageName + "/" + MyAccessibilityService::class.java.name) ?: false
-    }
-    return false
-}
+/** evenBetterLauncher declares no accessibility service, so it is never enabled. */
+@Suppress("UNUSED_PARAMETER")
+fun isAccessServiceEnabled(context: Context): Boolean = false
 
 fun isTablet(context: Context): Boolean {
     val metrics = context.resources.displayMetrics

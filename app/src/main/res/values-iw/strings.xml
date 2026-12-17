@@ -287,7 +287,6 @@
     <string name="setup_pending">לביצוע</string>
     <string name="navigation_mode_action">בחירת כפתורים או מחוות</string>
     <string name="restore_buttons_before_disable">לפני כיבוי המחוות החזירו ניווט בשלושה כפתורים. פתחו את הגדרות הניווט, בחרו שלושה כפתורים ואז כבו אפשרות זו.</string>
-    <string name="game_gesture_repeat">חזרו על המחווה בתוך 3 שניות לאישור.</string>
     <string name="xiaomi_game_gesture_help">במשחקים המזוהים על ידי Android, חזרו על אותה מחווה בתוך 3 שניות לאישור בית, חזרה או יישומים אחרונים. ליישומים אחרונים, החליקו למעלה ועצרו לרגע בלי להרים את האצבע.</string>
     <string name="navigation_accessibility_required">יש להפעיל תחילה נגישות דרך מדריך הנגישות.</string>
     <string name="settings_general">כללי</string>
@@ -317,7 +316,6 @@
     <string name="font_sans_serif_smallcaps">אותיות רישיות קטנות</string>
     <string name="font_casual">יומיומי</string>
     <string name="font_cursive">מחובר</string>
-    <string name="accessibility_service_description">BetterLauncher משתמש ב-API של AccessibilityService ב-Android לנעילת מסך בהקשה כפולה ולהגבלות יישומים שאתם מגדירים, שניהם אופציונליים.\n\nהוא ניגש לשמות חבילות בקדמת המסך ולאירועי החלפת חלון כדי לזהות פתיחה או סגירה של יישום מוגבל, ולמידע על תצוגות שנלחצו כדי לזהות את מחוות הנעילה. כאשר יישום נמצא בהשהיה, הוא חוזר למסך הבית ומציג את הזמן שנותר. ההגדרות נשמרות על המכשיר בלבד.\n\nנתוני הנגישות מעובדים על המכשיר ואינם נשלחים לשרתים או משותפים עם צדדים שלישיים. ניתן לסרב או להשבית את השירות בכל עת.\n\nמחוות Xiaomi אופציונליות משתמשות באותו שירות לביצוע חזרה, בית ואחרונים.</string>
     <string name="accessibility_disclosure_title">שירות נגישות</string>
     <string name="accessibility_disclosure_message">BetterLauncher משתמש ב-API של AccessibilityService ב-Android לנעילת מסך בהקשה כפולה ולהגבלות יישומים שאתם מגדירים, שניהם אופציונליים.\n\nהוא ניגש לשמות חבילות בקדמת המסך ולאירועי החלפת חלון כדי לזהות פתיחה או סגירה של יישום מוגבל, ולמידע על תצוגות שנלחצו כדי לזהות את מחוות הנעילה. כאשר יישום נמצא בהשהיה, הוא חוזר למסך הבית ומציג את הזמן שנותר. ההגדרות נשמרות על המכשיר בלבד.\n\nנתוני הנגישות מעובדים על המכשיר ואינם נשלחים לשרתים או משותפים עם צדדים שלישיים. ניתן לסרב או להשבית את השירות בכל עת.\n\nמחוות Xiaomi אופציונליות משתמשות באותו שירות לביצוע חזרה, בית ואחרונים.</string>
     <string name="accessibility_disclosure_accept">אני מסכים/ה — פתח הגדרות</string>

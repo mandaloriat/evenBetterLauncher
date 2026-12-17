@@ -297,7 +297,6 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="setup_pending">Teendő</string>
     <string name="navigation_mode_action">Gombok vagy gesztusok választása</string>
     <string name="restore_buttons_before_disable">A gesztusok kikapcsolása előtt állítsa vissza a háromgombos navigációt. Nyissa meg a navigációs beállításokat, válassza a három gombot, majd kapcsolja ki ezt az opciót.</string>
-    <string name="game_gesture_repeat">A megerősítéshez ismételje meg a gesztust 3 másodpercen belül.</string>
     <string name="xiaomi_game_gesture_help">Az Android által felismert játékokban ugyanazt a gesztust 3 másodpercen belül megismételve erősítse meg a Kezdőlap, Vissza vagy Legutóbbiak műveletet. A Legutóbbiakhoz húzza felfelé, majd tartson rövid szünetet az ujja felemelése nélkül.</string>
     <string name="navigation_accessibility_required">Először engedélyezd az akadálymentesítést az útmutatóban.</string>
     <string name="settings_general">Általános</string>
@@ -327,7 +326,6 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="font_sans_serif_smallcaps">Kiskapitális</string>
     <string name="font_casual">Kötetlen</string>
     <string name="font_cursive">Kurzíva</string>
-    <string name="accessibility_service_description">A BetterLauncher az Android AccessibilityService API-t használja az opcionális dupla koppintásos képernyőzároláshoz és a beállított alkalmazáskorlátokhoz.\n\nHozzáfér az előtérben futó alkalmazások csomagneveihez és az ablakváltási eseményekhez a korlátozott alkalmazások megnyitásának vagy bezárásának észleléséhez, valamint a megérintett nézetek adataihoz a zárolási gesztus felismeréséhez. Várakozási idő alatt visszatér a kezdőképernyőre, és megjeleníti a hátralévő időt. A beállítások kizárólag az eszközön tárolódnak.\n\nA kisegítő lehetőségek adatait az eszköz dolgozza fel, nem kerülnek szerverekre vagy harmadik félhez. Bármikor elutasíthatja vagy kikapcsolhatja a szolgáltatást.\n\nAz opcionális Xiaomi gesztusok ugyanezt a szolgáltatást használják a Vissza, Kezdőlap és Legutóbbiak műveletekhez.</string>
     <string name="accessibility_disclosure_title">Kisegítő lehetőségek szolgáltatás</string>
     <string name="accessibility_disclosure_message">A BetterLauncher az Android AccessibilityService API-t használja az opcionális dupla koppintásos képernyőzároláshoz és a beállított alkalmazáskorlátokhoz.\n\nHozzáfér az előtérben futó alkalmazások csomagneveihez és az ablakváltási eseményekhez a korlátozott alkalmazások megnyitásának vagy bezárásának észleléséhez, valamint a megérintett nézetek adataihoz a zárolási gesztus felismeréséhez. Várakozási idő alatt visszatér a kezdőképernyőre, és megjeleníti a hátralévő időt. A beállítások kizárólag az eszközön tárolódnak.\n\nA kisegítő lehetőségek adatait az eszköz dolgozza fel, nem kerülnek szerverekre vagy harmadik félhez. Bármikor elutasíthatja vagy kikapcsolhatja a szolgáltatást.\n\nAz opcionális Xiaomi gesztusok ugyanezt a szolgáltatást használják a Vissza, Kezdőlap és Legutóbbiak műveletekhez.</string>
     <string name="accessibility_disclosure_accept">Elfogadom — beállítások megnyitása</string>

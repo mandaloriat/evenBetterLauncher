@@ -294,7 +294,6 @@
     <string name="setup_pending">未完了</string>
     <string name="navigation_mode_action">ボタンかジェスチャーを選択</string>
     <string name="restore_buttons_before_disable">このジェスチャーを無効にする前に3ボタンナビゲーションに戻してください。ナビゲーション設定で3ボタンを選んでから、このオプションを無効にします。</string>
-    <string name="game_gesture_repeat">3秒以内に同じジェスチャーを繰り返して確定してください。</string>
     <string name="xiaomi_game_gesture_help">Androidが認識するゲームでは、3秒以内に同じジェスチャーを繰り返すとホーム、戻る、履歴を実行します。履歴を開くには上へスワイプし、指を離さずに少し止めてください。</string>
     <string name="navigation_accessibility_required">まずユーザー補助ガイドからユーザー補助を有効にしてください。</string>
     <string name="settings_general">一般</string>
@@ -324,7 +323,6 @@
     <string name="font_sans_serif_smallcaps">スモールキャップ</string>
     <string name="font_casual">カジュアル</string>
     <string name="font_cursive">筆記体</string>
-    <string name="accessibility_service_description">BetterLauncher は、任意のダブルタップ画面ロックと設定したアプリ制限のために Android の AccessibilityService API を使用します。\n\n制限対象アプリの起動や終了を検知するためにフォアグラウンドのパッケージ名とウィンドウ変更イベントを参照し、画面ロックのジェスチャーを認識するためにタップされたビュー情報を参照します。クールダウン中はホーム画面に戻り、残り時間を表示します。設定は端末内にのみ保存されます。\n\nユーザー補助データは端末内でのみ処理され、サーバーへの送信や第三者への共有は行われません。いつでも拒否または無効化できます。\n\n任意の Xiaomi ジェスチャーも同じサービスを使用して「戻る」「ホーム」「最近のアプリ」を実行します。</string>
     <string name="accessibility_disclosure_title">ユーザー補助サービス</string>
     <string name="accessibility_disclosure_message">BetterLauncher は、任意のダブルタップ画面ロックと設定したアプリ制限のために Android の AccessibilityService API を使用します。\n\n制限対象アプリの起動や終了を検知するためにフォアグラウンドのパッケージ名とウィンドウ変更イベントを参照し、画面ロックのジェスチャーを認識するためにタップされたビュー情報を参照します。クールダウン中はホーム画面に戻り、残り時間を表示します。設定は端末内にのみ保存されます。\n\nユーザー補助データは端末内でのみ処理され、サーバーへの送信や第三者への共有は行われません。いつでも拒否または無効化できます。\n\n任意の Xiaomi ジェスチャーも同じサービスを使用して「戻る」「ホーム」「最近のアプリ」を実行します。</string>
     <string name="accessibility_disclosure_accept">同意して設定を開く</string>
