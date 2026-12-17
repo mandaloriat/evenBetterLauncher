@@ -13,7 +13,7 @@ trap stop_logcat EXIT
 adb install -r app/build/outputs/apk/debug/betterlauncher-debug.apk
 adb install -r app/build/outputs/apk/androidTest/debug/betterlauncher-debug-androidTest.apk
 instrument_status=0
-result=$(adb shell am instrument -w com.pierspad.betterlauncher.debug.test/app.olauncher.FeedbackRegressionInstrumentation 2>&1) || instrument_status=$?
+result=$(adb shell am instrument -w com.mandaloriat.betterlauncher.debug.test/app.olauncher.FeedbackRegressionInstrumentation 2>&1) || instrument_status=$?
 printf '%s\n' "$result" | tee "$report_dir/instrumentation.txt"
 stop_logcat
 trap - EXIT

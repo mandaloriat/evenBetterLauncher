@@ -19,7 +19,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.pierspad.betterlauncher"
+        applicationId "com.mandaloriat.betterlauncher"
         minSdkVersion 24
         targetSdkVersion 36
         versionCode project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 127
