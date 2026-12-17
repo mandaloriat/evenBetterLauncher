@@ -330,7 +330,6 @@ To remove, it must be ≤ 2</string>
 
     <string name="hidden_apps_instructions">To hide an app, long-press its name in the app drawer and select \'Hide\'. To restore a hidden app, open this screen, long-press the app, and select \'Show\'.</string>
     <string name="invalid_pin_request">Invalid pin request</string>
-    <string name="widgets_not_supported">Widgets are not supported</string>
     <string name="unknown_action_not_supported">Unknown action not supported</string>
     <string name="invalid_shortcut_info">Invalid shortcut info</string>
     <string name="hiding_pinned_shortcuts_not_supported">Not supported!
@@ -411,6 +410,7 @@ Hiding pinned shortcuts is not allowed</string>
     <string name="widget_placed_space">Widget on Home: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Not enough space on the Home screen</string>
     <string name="widget_size_scaled">%1$s · Scaled to fit</string>
+    <string name="widget_replace_confirm">Replace %1$s with %2$s on the Home screen?</string>
     <string name="clock_appearance">Home clock and date</string>
     <string name="clock_hidden">Hidden</string>
     <string name="clock_visibility">Show</string>

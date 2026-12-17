@@ -245,7 +245,6 @@
     <string name="app_limit_cooldown_reason_severe">עונש חמור!\nפתחת את האפליקציה במהלך חסימה:\nנוספו %1$d דקות לטיימר</string>
     <string name="app_limit_cooldown_reason_compulsiveness">עונש כפייתיות!\nפתיחה מס\' %1$d היום:\nחסימה של %2$d דקות</string>
     <string name="invalid_pin_request">בקשת PIN לא חוקית</string>
-    <string name="widgets_not_supported">ווידג\'טים אינם נתמכים</string>
     <string name="unknown_action_not_supported">פעולה לא ידועה אינה נתמכת</string>
     <string name="invalid_shortcut_info">פרטי קיצור דרך לא חוקיים</string>
     <string name="hiding_pinned_shortcuts_not_supported">הסתרת קיצורי דרך נעוצים אינה נתמכת</string>
@@ -339,6 +338,7 @@
     <string name="widget_placed_space">יישומון במסך הבית: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">אין מספיק מקום במסך הבית</string>
     <string name="widget_size_scaled">%1$s · הותאם למקום</string>
+    <string name="widget_replace_confirm">להחליף את %1$s ב־%2$s במסך הבית?</string>
     <string name="clock_appearance">שעון ותאריך במסך הבית</string>
     <string name="clock_hidden">מוסתר</string>
     <string name="clock_visibility">הצג</string>

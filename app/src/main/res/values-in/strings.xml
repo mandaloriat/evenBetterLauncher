@@ -251,7 +251,6 @@ Untuk menghapus harus ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Penalti berat!\nAnda membuka aplikasi saat diblokir:\n+%1$d menit ditambahkan ke penghitung</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Penalti kompulsif!\nPembukaan ke-%1$d hari ini:\npemblokiran %2$d menit</string>
     <string name="invalid_pin_request">Permintaan PIN tidak valid</string>
-    <string name="widgets_not_supported">Widget tidak didukung</string>
     <string name="unknown_action_not_supported">Tindakan tidak dikenal tidak didukung</string>
     <string name="invalid_shortcut_info">Info pintasan tidak valid</string>
     <string name="hiding_pinned_shortcuts_not_supported">Menyembunyikan pintasan tersemat tidak didukung</string>
@@ -345,6 +344,7 @@ Untuk menghapus harus ≤ 2</string>
     <string name="widget_placed_space">Widget di Beranda: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Ruang di layar Beranda tidak cukup</string>
     <string name="widget_size_scaled">%1$s · Disesuaikan agar muat</string>
+    <string name="widget_replace_confirm">Ganti %1$s dengan %2$s di layar Beranda?</string>
     <string name="clock_appearance">Jam dan tanggal Beranda</string>
     <string name="clock_hidden">Tersembunyi</string>
     <string name="clock_visibility">Tampilkan</string>

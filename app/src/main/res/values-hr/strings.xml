@@ -252,7 +252,6 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Ozbiljna kazna!\nOtvorili ste aplikaciju tijekom blokade:\n+%1$d minuta dodano na tajmer</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Kazna za kompulzivnost!\nOtvaranje br. %1$d danas:\nblokada od %2$d minuta</string>
     <string name="invalid_pin_request">Nevaljani zahtjev za PIN</string>
-    <string name="widgets_not_supported">Widgeti nisu podržani</string>
     <string name="unknown_action_not_supported">Nepoznata radnja nije podržana</string>
     <string name="invalid_shortcut_info">Nevaljane informacije o prečacu</string>
     <string name="hiding_pinned_shortcuts_not_supported">Skrivanje prikovanih prečaca nije podržano</string>
@@ -346,6 +345,7 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="widget_placed_space">Widget na početnom zaslonu: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Nema dovoljno prostora na početnom zaslonu</string>
     <string name="widget_size_scaled">%1$s · Prilagođeno prostoru</string>
+    <string name="widget_replace_confirm">Zamijeniti %1$s s %2$s na početnom zaslonu?</string>
     <string name="clock_appearance">Sat i datum na početnom zaslonu</string>
     <string name="clock_hidden">Skriveno</string>
     <string name="clock_visibility">Prikaži</string>

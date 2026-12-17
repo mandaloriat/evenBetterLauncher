@@ -252,7 +252,6 @@ Om te verwijderen moet dit ≤ 2 zijn</string>
     <string name="app_limit_cooldown_reason_severe">Zware straf!\nU hebt de app tijdens een blokkade geopend:\n+%1$d minuten aan de timer toegevoegd</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Dwangmatigheidsstraf!\nOpening nr. %1$d vandaag:\nblokkade van %2$d minuten</string>
     <string name="invalid_pin_request">Ongeldig PIN-verzoek</string>
-    <string name="widgets_not_supported">Widgets worden niet ondersteund</string>
     <string name="unknown_action_not_supported">Onbekende actie wordt niet ondersteund</string>
     <string name="invalid_shortcut_info">Ongeldige snelkoppelingsinformatie</string>
     <string name="hiding_pinned_shortcuts_not_supported">Het verbergen van vastgezette snelkoppelingen wordt niet ondersteund</string>
@@ -346,6 +345,7 @@ Om te verwijderen moet dit ≤ 2 zijn</string>
     <string name="widget_placed_space">Widget op startscherm: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Onvoldoende ruimte op het startscherm</string>
     <string name="widget_size_scaled">%1$s · Geschaald om te passen</string>
+    <string name="widget_replace_confirm">%1$s op het startscherm vervangen door %2$s?</string>
     <string name="clock_appearance">Klok en datum op startscherm</string>
     <string name="clock_hidden">Verborgen</string>
     <string name="clock_visibility">Tonen</string>

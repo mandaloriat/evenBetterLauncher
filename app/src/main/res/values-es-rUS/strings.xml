@@ -251,7 +251,6 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">¡Penalización grave!\nAbriste la aplicación durante un bloqueo:\n+%1$d minutos agregados al temporizador</string>
     <string name="app_limit_cooldown_reason_compulsiveness">¡Penalización por compulsividad!\nApertura n.º %1$d de hoy:\nbloqueo de %2$d minutos</string>
     <string name="invalid_pin_request">Solicitud de PIN no válida</string>
-    <string name="widgets_not_supported">Los widgets no son compatibles</string>
     <string name="unknown_action_not_supported">Acción desconocida no compatible</string>
     <string name="invalid_shortcut_info">Información de acceso directo no válida</string>
     <string name="hiding_pinned_shortcuts_not_supported">No se admite ocultar accesos directos fijados</string>
@@ -345,6 +344,7 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="widget_placed_space">Widget en Inicio: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">No hay espacio suficiente en la pantalla de inicio</string>
     <string name="widget_size_scaled">%1$s · Ajustado al espacio</string>
+    <string name="widget_replace_confirm">¿Reemplazar %1$s por %2$s en la pantalla de inicio?</string>
     <string name="clock_appearance">Reloj y fecha en Inicio</string>
     <string name="clock_hidden">Oculto</string>
     <string name="clock_visibility">Mostrar</string>

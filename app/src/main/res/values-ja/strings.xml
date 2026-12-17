@@ -252,7 +252,6 @@
     <string name="app_limit_cooldown_reason_severe">重大なペナルティ！\n禁止中にアプリを開きました：\nタイマーに %1$d 分追加</string>
     <string name="app_limit_cooldown_reason_compulsiveness">強迫的ペナルティ！\n本日 %1$d 回目の起動：\n%2$d 分間のクールダウン</string>
     <string name="invalid_pin_request">無効なPINリクエスト</string>
-    <string name="widgets_not_supported">ウィジェットはサポートされていません</string>
     <string name="unknown_action_not_supported">不明なアクションはサポートされていません</string>
     <string name="invalid_shortcut_info">無効なショートカット情報</string>
     <string name="hiding_pinned_shortcuts_not_supported">固定されたショートカットの非表示はサポートされていません</string>
@@ -346,6 +345,7 @@
     <string name="widget_placed_space">ホーム上のウィジェット: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">ホーム画面に十分なスペースがありません</string>
     <string name="widget_size_scaled">%1$s · サイズ調整済み</string>
+    <string name="widget_replace_confirm">ホーム画面の%1$sを%2$sに置き換えますか？</string>
     <string name="clock_appearance">ホームの時計と日付</string>
     <string name="clock_hidden">非表示</string>
     <string name="clock_visibility">表示</string>

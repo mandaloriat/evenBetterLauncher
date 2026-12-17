@@ -254,7 +254,6 @@
     <string name="app_limit_cooldown_reason_severe">严重处罚！\n您在禁止期间打开了应用：\n计时器增加 %1$d 分钟</string>
     <string name="app_limit_cooldown_reason_compulsiveness">强迫性处罚！\n今天第 %1$d 次打开：\n冷却 %2$d 分钟</string>
     <string name="invalid_pin_request">无效的 PIN 请求</string>
-    <string name="widgets_not_supported">不支持小部件</string>
     <string name="unknown_action_not_supported">不支持未知操作</string>
     <string name="invalid_shortcut_info">无效的快捷方式信息</string>
     <string name="hiding_pinned_shortcuts_not_supported">不支持隐藏固定的快捷方式</string>
@@ -348,6 +347,7 @@
     <string name="widget_placed_space">主屏幕小部件：%1$d × %2$d dp</string>
     <string name="widget_not_enough_space">主屏幕空间不足</string>
     <string name="widget_size_scaled">%1$s · 已缩放以适应空间</string>
+    <string name="widget_replace_confirm">要将主屏幕上的%1$s替换为%2$s吗？</string>
     <string name="clock_appearance">主屏幕时钟和日期</string>
     <string name="clock_hidden">隐藏</string>
     <string name="clock_visibility">显示</string>

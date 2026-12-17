@@ -251,7 +251,6 @@ För att ta bort måste den vara ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Allvarligt straff!\nDu öppnade appen under en blockering:\n+%1$d minuter läggs till på timern</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Tvångsmässighetsstraff!\nÖppning nr %1$d idag:\nblockering i %2$d minuter</string>
     <string name="invalid_pin_request">Ogiltig PIN-begäran</string>
-    <string name="widgets_not_supported">Widgetar stöds inte</string>
     <string name="unknown_action_not_supported">Okänd åtgärd stöds inte</string>
     <string name="invalid_shortcut_info">Ogiltig genvägsinformation</string>
     <string name="hiding_pinned_shortcuts_not_supported">Det går inte att dölja fästa genvägar</string>
@@ -345,6 +344,7 @@ För att ta bort måste den vara ≤ 2</string>
     <string name="widget_placed_space">Widget på hemskärmen: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Inte tillräckligt med utrymme på hemskärmen</string>
     <string name="widget_size_scaled">%1$s · Skalad för att passa</string>
+    <string name="widget_replace_confirm">Ersätta %1$s med %2$s på hemskärmen?</string>
     <string name="clock_appearance">Klocka och datum på hemskärmen</string>
     <string name="clock_hidden">Dold</string>
     <string name="clock_visibility">Visa</string>

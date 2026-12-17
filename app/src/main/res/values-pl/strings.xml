@@ -251,7 +251,6 @@ Aby go usunąć, musi wynosić ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Surowa kara!\nAplikacja została otwarta podczas blokady:\n+%1$d min dodano do licznika</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Kara za kompulsywność!\nOtwarcie nr %1$d dzisiaj:\nblokada na %2$d min</string>
     <string name="invalid_pin_request">Nieprawidłowe żądanie PIN</string>
-    <string name="widgets_not_supported">Widżety nie są obsługiwane</string>
     <string name="unknown_action_not_supported">Nieznana akcja nie jest obsługiwana</string>
     <string name="invalid_shortcut_info">Nieprawidłowe informacje o skrócie</string>
     <string name="hiding_pinned_shortcuts_not_supported">Ukrywanie przypiętych skrótów nie jest obsługiwane</string>
@@ -345,6 +344,7 @@ Aby go usunąć, musi wynosić ≤ 2</string>
     <string name="widget_placed_space">Widżet na ekranie głównym: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Za mało miejsca na ekranie głównym</string>
     <string name="widget_size_scaled">%1$s · Przeskalowano do miejsca</string>
+    <string name="widget_replace_confirm">Zastąpić %1$s widżetem %2$s na ekranie głównym?</string>
     <string name="clock_appearance">Zegar i data na ekranie głównym</string>
     <string name="clock_hidden">Ukryty</string>
     <string name="clock_visibility">Pokaż</string>

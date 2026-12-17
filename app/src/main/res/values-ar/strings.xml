@@ -251,7 +251,6 @@
     <string name="app_limit_cooldown_reason_severe">عقوبة شديدة!\nلقد فتحت التطبيق أثناء الحظر:\nتمت إضافة %1$d دقيقة إلى المؤقت</string>
     <string name="app_limit_cooldown_reason_compulsiveness">عقوبة القهرية!\nالفتح رقم %1$d اليوم:\nحظر لمدة %2$d دقيقة</string>
     <string name="invalid_pin_request">طلب رمز PIN غير صالح</string>
-    <string name="widgets_not_supported">الأدوات غير مدعومة</string>
     <string name="unknown_action_not_supported">الإجراء غير المعروف غير مدعوم</string>
     <string name="invalid_shortcut_info">معلومات الاختصار غير صالحة</string>
     <string name="hiding_pinned_shortcuts_not_supported">إخفاء الاختصارات المثبتة غير مدعوم</string>
@@ -345,6 +344,7 @@
     <string name="widget_placed_space">الأداة على الرئيسية: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">لا توجد مساحة كافية على الشاشة الرئيسية</string>
     <string name="widget_size_scaled">%1$s · تم تصغيره للملاءمة</string>
+    <string name="widget_replace_confirm">هل تريد استبدال %1$s بـ %2$s على الشاشة الرئيسية؟</string>
     <string name="clock_appearance">الساعة والتاريخ على الرئيسية</string>
     <string name="clock_hidden">مخفي</string>
     <string name="clock_visibility">إظهار</string>

@@ -254,7 +254,6 @@
     <string name="app_limit_cooldown_reason_severe">Серьёзное наказание!\nВы открыли приложение во время блокировки:\n+%1$d мин добавлено к таймеру</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Наказание за компульсивность!\nОткрытие №%1$d за сегодня:\nблокировка на %2$d мин</string>
     <string name="invalid_pin_request">Неверный запрос PIN-кода</string>
-    <string name="widgets_not_supported">Виджеты не поддерживаются</string>
     <string name="unknown_action_not_supported">Неизвестное действие не поддерживается</string>
     <string name="invalid_shortcut_info">Недопустимая информация о ярлыке</string>
     <string name="hiding_pinned_shortcuts_not_supported">Скрытие закрепленных ярлыков не поддерживается</string>
@@ -348,6 +347,7 @@
     <string name="widget_placed_space">Виджет на главном экране: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Недостаточно места на главном экране</string>
     <string name="widget_size_scaled">%1$s · Масштабировано по месту</string>
+    <string name="widget_replace_confirm">Заменить %1$s на %2$s на главном экране?</string>
     <string name="clock_appearance">Часы и дата на главном экране</string>
     <string name="clock_hidden">Скрыто</string>
     <string name="clock_visibility">Показывать</string>

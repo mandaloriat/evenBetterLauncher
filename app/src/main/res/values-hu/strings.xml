@@ -255,7 +255,6 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="app_limit_cooldown_reason_severe">Súlyos büntetés!\nA tiltás alatt nyitottad meg az alkalmazást:\n+%1$d perc hozzáadva az időzítőhöz</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Kompulzivitási büntetés!\nMa %1$d. megnyitás:\n%2$d perces tiltás</string>
     <string name="invalid_pin_request">Érvénytelen PIN-kérés</string>
-    <string name="widgets_not_supported">A widgetek nem támogatottak</string>
     <string name="unknown_action_not_supported">Ismeretlen művelet nem támogatott</string>
     <string name="invalid_shortcut_info">Érvénytelen parancsikon-információ</string>
     <string name="hiding_pinned_shortcuts_not_supported">A rögzített parancsikonok elrejtése nem támogatott</string>
@@ -349,6 +348,7 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="widget_placed_space">Widget a kezdőképernyőn: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Nincs elég hely a kezdőképernyőn</string>
     <string name="widget_size_scaled">%1$s · Helyhez igazítva</string>
+    <string name="widget_replace_confirm">Lecseréled a kezdőképernyőn ezt: %1$s, erre: %2$s?</string>
     <string name="clock_appearance">Óra és dátum a kezdőképernyőn</string>
     <string name="clock_hidden">Rejtett</string>
     <string name="clock_visibility">Megjelenítés</string>

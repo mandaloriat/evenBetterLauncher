@@ -260,7 +260,6 @@
     <string name="setting_about">फ़ोन के बारे में</string>
     <string name="hidden_apps_instructions">किसी ऐप को छिपाने के लिए, ऐप ड्रॉअर में उसके नाम को देर तक दबाकर रखें और ’Hide’ चुनें। किसी छिपे हुए ऐप को पुनर्स्थापित करने के लिए, इस स्क्रीन को खोलें, ऐप को देर तक दबाएँ और ’दिखाएँ’ चुनें।</string>
     <string name="invalid_pin_request">अमान्य पिन अनुरोध</string>
-    <string name="widgets_not_supported">विजेट समर्थित नहीं हैं</string>
     <string name="unknown_action_not_supported">अज्ञात कार्रवाई समर्थित नहीं है</string>
     <string name="invalid_shortcut_info">अमान्य शॉर्टकट जानकारी</string>
     <string name="hiding_pinned_shortcuts_not_supported">समर्थित नहीं! पिन किए गए शॉर्टकट को छिपाने की अनुमति नहीं है</string>
@@ -333,6 +332,7 @@
     <string name="widget_placed_space">होम पर विजेट: %1$d × %2$d डीपी</string>
     <string name="widget_not_enough_space">होम स्क्रीन पर पर्याप्त जगह नहीं</string>
     <string name="widget_size_scaled">%1$s · फिट करने के लिए स्केल किया गया</string>
+    <string name="widget_replace_confirm">होम स्क्रीन पर %1$s की जगह %2$s लगाएं?</string>
     <string name="clock_appearance">घर की घड़ी और तारीख</string>
     <string name="clock_hidden">छिपा हुआ</string>
     <string name="clock_visibility">दिखाएँ</string>

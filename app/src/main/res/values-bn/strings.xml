@@ -258,7 +258,6 @@
     <string name="setting_about">ফোন সম্পর্কে</string>
     <string name="hidden_apps_instructions">একটি অ্যাপ লুকানোর জন্য, অ্যাপ ড্রয়ারে এর নাম দীর্ঘক্ষণ প্রেস করুন এবং ’লুকান’ নির্বাচন করুন। একটি লুকানো অ্যাপ পুনরুদ্ধার করতে, এই স্ক্রিনটি খুলুন, অ্যাপটি দীর্ঘক্ষণ চাপুন এবং ’দেখান’ নির্বাচন করুন।</string>
     <string name="invalid_pin_request">অবৈধ পিন অনুরোধ</string>
-    <string name="widgets_not_supported">উইজেট সমর্থিত নয়</string>
     <string name="unknown_action_not_supported">অজানা ক্রিয়া সমর্থিত নয়</string>
     <string name="invalid_shortcut_info">অবৈধ শর্টকাট তথ্য</string>
     <string name="hiding_pinned_shortcuts_not_supported">সমর্থিত নয়! পিন করা শর্টকাট লুকানোর অনুমতি নেই</string>
@@ -331,6 +330,7 @@
     <string name="widget_placed_space">বাড়িতে উইজেট: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">হোম স্ক্রিনে পর্যাপ্ত জায়গা নেই</string>
     <string name="widget_size_scaled">%1$s · ফিট করার জন্য স্কেল করা হয়েছে</string>
+    <string name="widget_replace_confirm">হোম স্ক্রিনে %1$s-এর বদলে %2$s রাখবেন?</string>
     <string name="clock_appearance">বাড়ির ঘড়ি এবং তারিখ</string>
     <string name="clock_hidden">লুকানো</string>
     <string name="clock_visibility">দেখান</string>

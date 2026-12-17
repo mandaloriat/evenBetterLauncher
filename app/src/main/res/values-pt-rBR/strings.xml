@@ -252,7 +252,6 @@ Para remover, deve ser ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Penalidade grave!\nVocê abriu o aplicativo durante um bloqueio:\n+%1$d minutos adicionados ao cronômetro</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Penalidade de compulsividade!\nAbertura nº %1$d de hoje:\nbloqueio de %2$d minutos</string>
     <string name="invalid_pin_request">Solicitação de PIN inválida</string>
-    <string name="widgets_not_supported">Widgets não são suportados</string>
     <string name="unknown_action_not_supported">Ação desconhecida não suportada</string>
     <string name="invalid_shortcut_info">Informações de atalho inválidas</string>
     <string name="hiding_pinned_shortcuts_not_supported">Ocultar atalhos fixados não é suportado</string>
@@ -346,6 +345,7 @@ Para remover, deve ser ≤ 2</string>
     <string name="widget_placed_space">Widget na tela inicial: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Espaço insuficiente na tela inicial</string>
     <string name="widget_size_scaled">%1$s · Ajustado para caber</string>
+    <string name="widget_replace_confirm">Substituir %1$s por %2$s na tela inicial?</string>
     <string name="clock_appearance">Relógio e data da tela inicial</string>
     <string name="clock_hidden">Oculto</string>
     <string name="clock_visibility">Mostrar</string>

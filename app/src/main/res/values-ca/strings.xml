@@ -297,7 +297,6 @@ Per eliminar-lo, ha de ser ≤ 2</string>
 
     <string name="hidden_apps_instructions">Per amagar una aplicació, mantén premut el seu nom al calaix d\'aplicacions i selecciona «Amaga». Per restaurar una aplicació amagada, obre aquesta pantalla, mantén premuda l\'aplicació i selecciona «Mostra».</string>
     <string name="invalid_pin_request">Sol·licitud de fixació no vàlida</string>
-    <string name="widgets_not_supported">Els ginys no són compatibles</string>
     <string name="unknown_action_not_supported">L\'acció desconeguda no és compatible</string>
     <string name="invalid_shortcut_info">La informació de la drecera no és vàlida</string>
     <string name="hiding_pinned_shortcuts_not_supported">No és compatible!
@@ -372,6 +371,7 @@ No es permet amagar dreceres fixades</string>
     <string name="widget_placed_space">Giny a Inici: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">No hi ha prou espai a la pantalla d’inici</string>
     <string name="widget_size_scaled">%1$s · Reduït per encaixar</string>
+    <string name="widget_replace_confirm">Vols substituir %1$s per %2$s a la pantalla d’inici?</string>
     <string name="clock_appearance">Rellotge i data d’Inici</string>
     <string name="clock_hidden">Amagat</string>
     <string name="clock_visibility">Mostra</string>

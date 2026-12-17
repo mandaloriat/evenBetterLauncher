@@ -253,7 +253,6 @@
     <string name="app_limit_cooldown_reason_severe">Суворе покарання!\nВи відкрили додаток під час блокування:\n+%1$d хв додано до таймера</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Покарання за компульсивність!\nВідкриття №%1$d за сьогодні:\nблокування на %2$d хв</string>
     <string name="invalid_pin_request">Недійсний запит PIN-коду</string>
-    <string name="widgets_not_supported">Віджети не підтримуються</string>
     <string name="unknown_action_not_supported">Невідома дія не підтримується</string>
     <string name="invalid_shortcut_info">Недійсна інформація про ярлик</string>
     <string name="hiding_pinned_shortcuts_not_supported">Приховання закріплених ярликів не підтримується</string>
@@ -347,6 +346,7 @@
     <string name="widget_placed_space">Віджет на головному екрані: %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Недостатньо місця на головному екрані</string>
     <string name="widget_size_scaled">%1$s · Масштабовано за розміром</string>
+    <string name="widget_replace_confirm">Замінити %1$s на %2$s на головному екрані?</string>
     <string name="clock_appearance">Годинник і дата на головному екрані</string>
     <string name="clock_hidden">Приховано</string>
     <string name="clock_visibility">Показувати</string>

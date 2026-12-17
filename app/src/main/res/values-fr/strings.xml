@@ -253,7 +253,6 @@ Pour la supprimer, il doit être ≤ 2</string>
     <string name="app_limit_cooldown_reason_severe">Pénalité sévère !\nVous avez ouvert l\'application pendant un blocage :\n+%1$d minutes ajoutées au minuteur</string>
     <string name="app_limit_cooldown_reason_compulsiveness">Pénalité de compulsivité !\nOuverture n° %1$d aujourd\'hui :\nblocage de %2$d minutes</string>
     <string name="invalid_pin_request">Demande de code PIN invalide</string>
-    <string name="widgets_not_supported">Les widgets ne sont pas pris en charge</string>
     <string name="unknown_action_not_supported">Action inconnue non prise en charge</string>
     <string name="invalid_shortcut_info">Informations de raccourci invalides</string>
     <string name="hiding_pinned_shortcuts_not_supported">Masquer les raccourcis épinglés n\'est pas pris en charge</string>
@@ -347,6 +346,7 @@ Pour la supprimer, il doit être ≤ 2</string>
     <string name="widget_placed_space">Widget sur l’accueil : %1$d × %2$d dp</string>
     <string name="widget_not_enough_space">Pas assez d’espace sur l’écran d’accueil</string>
     <string name="widget_size_scaled">%1$s · Ajusté à l’espace</string>
+    <string name="widget_replace_confirm">Remplacer %1$s par %2$s sur l’écran d’accueil ?</string>
     <string name="clock_appearance">Horloge et date de l’accueil</string>
     <string name="clock_hidden">Masqué</string>
     <string name="clock_visibility">Afficher</string>

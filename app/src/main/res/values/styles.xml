@@ -43,6 +43,15 @@
         <item name="cardStrokeColor">#3DFFFFFF</item>
     </style>
 
+    <!-- Pin requests from other apps: no window of its own, only a dialog over Home when one is needed. -->
+    <style name="PinItemTheme" parent="AppTheme">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
     <style name="WindowAnimationTransition">
         <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
         <item name="android:windowExitAnimation">@android:anim/fade_out</item>
