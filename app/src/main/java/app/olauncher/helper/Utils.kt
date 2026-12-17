@@ -386,9 +386,23 @@ fun getUserHandleFromString(context: Context, userHandleString: String): UserHan
     return android.os.Process.myUserHandle()
 }
 
+/**
+ * True when this launcher is the Home app. From Android 10 the HOME role is the authority: some
+ * OEM builds (MIUI/HyperOS among them) do not report the role holder through resolveActivity, so
+ * a launcher that already was the default kept asking to be set as default.
+ */
 fun isOlauncherDefault(context: Context): Boolean {
-    val launcherPackageName = getDefaultLauncherPackage(context)
-    return BuildConfig.APPLICATION_ID == launcherPackageName
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+        val roleManager = context.getSystemService(android.app.role.RoleManager::class.java)
+        val held = try {
+            roleManager != null && roleManager.isRoleAvailable(android.app.role.RoleManager.ROLE_HOME) &&
+                roleManager.isRoleHeld(android.app.role.RoleManager.ROLE_HOME)
+        } catch (e: RuntimeException) {
+            false
+        }
+        if (held) return true
+    }
+    return BuildConfig.APPLICATION_ID == getDefaultLauncherPackage(context)
 }
 
 fun getDefaultLauncherPackage(context: Context): String {
@@ -396,7 +410,8 @@ fun getDefaultLauncherPackage(context: Context): String {
     intent.action = Intent.ACTION_MAIN
     intent.addCategory(Intent.CATEGORY_HOME)
     val packageManager = context.packageManager
-    val result = packageManager.resolveActivity(intent, 0)
+    // MATCH_DEFAULT_ONLY: the activity Home actually opens, not any HOME candidate.
+    val result = packageManager.resolveActivity(intent, android.content.pm.PackageManager.MATCH_DEFAULT_ONLY)
     return if (result?.activityInfo != null) {
         result.activityInfo.packageName
     } else "android"

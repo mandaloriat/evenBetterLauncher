@@ -15,6 +15,7 @@ Source: https://www.tutorialspoint.com/how-to-handle-swipe-gestures-in-kotlin
 */
 
 internal open class OnSwipeTouchListener(c: Context?) : OnTouchListener {
+    private val density = c?.resources?.displayMetrics?.density ?: 1f
     private val longPress = DelayedLongPress()
 
     private var touchedView: View? = null
@@ -29,8 +30,11 @@ internal open class OnSwipeTouchListener(c: Context?) : OnTouchListener {
     }
 
     private inner class GestureListener : SimpleOnGestureListener() {
-        private val SWIPE_THRESHOLD: Int = 100
-        private val SWIPE_VELOCITY_THRESHOLD: Int = 100
+        // Distance and speed in dp, so a swipe needs the same finger movement on every screen.
+        // Before they were 100 px and 100 px/s: about 33 dp at any speed on a modern phone,
+        // so small slides during a tap opened the drawer, the notifications or a swipe app.
+        private val SWIPE_THRESHOLD: Float = SWIPE_DISTANCE_DP * density
+        private val SWIPE_VELOCITY_THRESHOLD: Float = SWIPE_VELOCITY_DP * density
 
         override fun onDown(e: MotionEvent): Boolean {
             return true
@@ -98,5 +102,10 @@ internal open class OnSwipeTouchListener(c: Context?) : OnTouchListener {
 
     init {
         gestureDetector = GestureDetector(c, GestureListener())
+    }
+
+    private companion object {
+        const val SWIPE_DISTANCE_DP = 56f
+        const val SWIPE_VELOCITY_DP = 250f
     }
 }
