@@ -213,6 +213,7 @@
     <string name="opacity_drawer">Opacidad del cajón de aplicaciones</string>
     <string name="search_drawer_title">Búsqueda de cajones</string>
     <string name="search_settings_category">Buscar configuración de Android</string>
+    <string name="drawer_settings_results">Configuración de Android (%1$d)</string>
     <string name="search_contacts_category">Buscar contactos</string>
     <string name="search_contacts_permission_needed">Se requiere permiso de contactos</string>
     <string name="settings">Ajustes</string>

@@ -230,6 +230,7 @@
     <string name="opacity_drawer">앱 서랍 불투명도</string>
     <string name="search_drawer_title">서랍 검색</string>
     <string name="search_settings_category">안드로이드 설정 검색</string>
+    <string name="drawer_settings_results">안드로이드 설정 (%1$d)</string>
     <string name="search_contacts_category">연락처 검색</string>
     <string name="search_contacts_permission_needed">연락처 권한이 필요합니다</string>
     <string name="search_mode_title">검색 모드</string>

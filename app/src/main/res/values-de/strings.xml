@@ -215,6 +215,7 @@
     <string name="opacity_drawer">Deckkraft der App-Schublade</string>
     <string name="search_drawer_title">Schubladensuche</string>
     <string name="search_settings_category">Durchsuchen Sie die Android-Einstellungen</string>
+    <string name="drawer_settings_results">Android-Einstellungen (%1$d)</string>
     <string name="search_contacts_category">Kontakte suchen</string>
     <string name="search_contacts_permission_needed">Eine Kontakterlaubnis ist erforderlich</string>
     <string name="settings">Einstellungen</string>

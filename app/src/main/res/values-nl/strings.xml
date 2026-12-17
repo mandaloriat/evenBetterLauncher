@@ -214,6 +214,7 @@
     <string name="opacity_drawer">Dekking van de app-lade</string>
     <string name="search_drawer_title">Lade zoeken</string>
     <string name="search_settings_category">Zoek naar Android-instellingen</string>
+    <string name="drawer_settings_results">Android-instellingen (%1$d)</string>
     <string name="search_contacts_category">Zoek contacten</string>
     <string name="search_contacts_permission_needed">Er is toestemming voor contactpersonen vereist</string>
     <string name="settings">Instellingen</string>

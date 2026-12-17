@@ -281,4 +281,27 @@ fun runSearchRuntimeRegression(
         }
         awaitList(drawer, listOf(setting))
     }
+    test("Apps come before Android settings, which stay folded until opened") {
+        val clicked = mutableListOf<AppModel>()
+        val settingsApp = camera.copy(appLabel = "Settings", appPackage = "app.settings")
+        val wifiApp = camera.copy(appLabel = "WiFi Analyzer", appPackage = "app.wifi")
+        val wifiSetting = AppModel.SettingTile("Wi-Fi", "android.settings.WIFI_SETTINGS")
+        lateinit var drawer: AppDrawerAdapter
+        onMain {
+            drawer = adapter(clicked)
+            drawer.allowAutoLaunch = false
+            drawer.setAppList(mutableListOf(camera, settingsApp, wifiApp))
+            drawer.setSearchSources(listOf(wifiSetting))
+            drawer.applyFilter("wi")
+        }
+        awaitList(drawer, listOf(wifiApp, AppModel.SettingsSection(1, collapsed = true)))
+        onMain { drawer.toggleSettingsSection() }
+        awaitList(drawer, listOf(wifiApp, AppModel.SettingsSection(1, collapsed = false), wifiSetting))
+        onMain { drawer.launchFirstInList() }
+        onMain { check(clicked == listOf(wifiApp)) { "Enter skipped the app for a setting: $clicked" } }
+        // Clearing the query forgets the choice: the next search starts folded again.
+        onMain { drawer.applyFilter("") }
+        onMain { drawer.applyFilter("wi") }
+        awaitList(drawer, listOf(wifiApp, AppModel.SettingsSection(1, collapsed = true)))
+    }
 }

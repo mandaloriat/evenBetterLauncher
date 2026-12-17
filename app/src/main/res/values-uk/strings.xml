@@ -215,6 +215,7 @@
     <string name="opacity_drawer">Непрозорість панелі програм</string>
     <string name="search_drawer_title">Пошук ящика</string>
     <string name="search_settings_category">Пошук налаштувань Android</string>
+    <string name="drawer_settings_results">Налаштування Android (%1$d)</string>
     <string name="search_contacts_category">Пошук контактів</string>
     <string name="search_contacts_permission_needed">Потрібен дозвіл на контакти</string>
     <string name="settings">Налаштування</string>

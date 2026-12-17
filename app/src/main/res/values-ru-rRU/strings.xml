@@ -216,6 +216,7 @@
     <string name="opacity_drawer">Непрозрачность панели приложений</string>
     <string name="search_drawer_title">Поиск ящика</string>
     <string name="search_settings_category">Поиск в настройках Android</string>
+    <string name="drawer_settings_results">Настройки Android (%1$d)</string>
     <string name="search_contacts_category">Поиск контактов</string>
     <string name="search_contacts_permission_needed">Требуется разрешение на использование контактов.</string>
     <string name="settings">Настройки</string>

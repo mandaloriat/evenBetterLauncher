@@ -213,6 +213,7 @@
     <string name="opacity_drawer">عتامة درج التطبيق</string>
     <string name="search_drawer_title">بحث درج</string>
     <string name="search_settings_category">ابحث في إعدادات أندرويد</string>
+    <string name="drawer_settings_results">إعدادات أندرويد (%1$d)</string>
     <string name="search_contacts_category">البحث في جهات الاتصال</string>
     <string name="search_contacts_permission_needed">مطلوب إذن جهات الاتصال</string>
     <string name="settings">إعدادات</string>

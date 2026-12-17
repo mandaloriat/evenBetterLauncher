@@ -267,6 +267,7 @@ per rimuovere serve che sia ≤ 2</string>
     <!-- Ricerca drawer -->
     <string name="search_drawer_title">Ricerca nel drawer</string>
     <string name="search_settings_category">Cerca impostazioni Android</string>
+    <string name="drawer_settings_results">Impostazioni Android (%1$d)</string>
     <string name="search_contacts_category">Cerca contatti</string>
     <string name="search_contacts_permission_needed">Serve il permesso Contatti</string>
 

@@ -98,6 +98,7 @@ class AppDrawerAdapter(
         const val VIEW_TYPE_FOLDER_HEADER = 2
         const val VIEW_TYPE_GROUPS_SECTION = 3
         const val VIEW_TYPE_GROUPS_DIVIDER = 4
+        const val VIEW_TYPE_SETTINGS_SECTION = 5
 
         val DIFF_CALLBACK = object : DiffUtil.ItemCallback<AppModel>() {
             override fun areItemsTheSame(oldItem: AppModel, newItem: AppModel): Boolean = when {
@@ -117,6 +118,7 @@ class AppDrawerAdapter(
 
                 oldItem is AppModel.GroupsSection && newItem is AppModel.GroupsSection -> true
                 oldItem === AppModel.GroupsDivider && newItem === AppModel.GroupsDivider -> true
+                oldItem is AppModel.SettingsSection && newItem is AppModel.SettingsSection -> true
 
                 oldItem is AppModel.SettingTile && newItem is AppModel.SettingTile ->
                     oldItem.intentAction == newItem.intentAction
@@ -257,6 +259,7 @@ class AppDrawerAdapter(
             is AppModel.FolderHeader -> VIEW_TYPE_FOLDER_HEADER
             is AppModel.GroupsSection -> VIEW_TYPE_GROUPS_SECTION
             AppModel.GroupsDivider -> VIEW_TYPE_GROUPS_DIVIDER
+            is AppModel.SettingsSection -> VIEW_TYPE_SETTINGS_SECTION
             else -> VIEW_TYPE_APP
         }
     }
@@ -271,7 +274,7 @@ class AppDrawerAdapter(
             VIEW_TYPE_FOLDER_HEADER ->
                 FolderHeaderViewHolder(AdapterFolderHeaderBinding.inflate(inflater, parent, false))
 
-            VIEW_TYPE_GROUPS_SECTION ->
+            VIEW_TYPE_GROUPS_SECTION, VIEW_TYPE_SETTINGS_SECTION ->
                 GroupsSectionViewHolder(AdapterGroupsSectionBinding.inflate(inflater, parent, false))
 
             VIEW_TYPE_GROUPS_DIVIDER ->
@@ -303,8 +306,15 @@ class AppDrawerAdapter(
                     )
                 }
 
-                is GroupsSectionViewHolder -> if (appModel is AppModel.GroupsSection)
-                    holder.bind(appModel.collapsed, groupsToggleListener)
+                is GroupsSectionViewHolder -> when (appModel) {
+                    is AppModel.GroupsSection -> holder.bind(appModel.collapsed, groupsToggleListener)
+                    is AppModel.SettingsSection -> holder.bind(
+                        appModel.collapsed,
+                        ::toggleSettingsSection,
+                        holder.itemView.context.getString(R.string.drawer_settings_results, appModel.count),
+                    )
+                    else -> Unit
+                }
 
                 is ViewHolder -> {
                     val app = appModel as? AppModel.App
@@ -358,6 +368,7 @@ class AppDrawerAdapter(
         autoLaunch = allowAutoLaunch && !q.startsWith(" ")
 
         var exactLaunchCandidate: AppModel.App? = null
+        if (q.isBlank()) settingsSectionOpen = null
         val result: MutableList<AppModel> = if (q.isBlank()) {
             ArrayList<AppModel>(folderSections.size + appsList.size).apply {
                 if (folderSections.isNotEmpty()) {
@@ -409,7 +420,20 @@ class AppDrawerAdapter(
                     .thenByDescending { it.usage }
                     .thenBy { it.sortKey }
             )
-            scored.mapTo(ArrayList(scored.size)) { it.item }
+            val ranked = scored.mapTo(ArrayList(scored.size)) { it.item }
+            // Apps (and contacts, ranked as before) come first: a search for "settings" shows the
+            // Settings app first, "wifi" a Wi-Fi app. The Android settings follow in their own
+            // section, folded by default. Settings alone keep the flat list: nothing to go under.
+            val settings = ranked.filter { it is AppModel.SettingTile }
+            if (settings.isEmpty() || settings.size == ranked.size) ranked
+            else {
+                val open = settingsSectionOpen ?: false
+                ArrayList<AppModel>(ranked.size + 1).apply {
+                    ranked.filterTo(this) { it !is AppModel.SettingTile }
+                    add(AppModel.SettingsSection(settings.size, collapsed = !open))
+                    if (open) addAll(settings)
+                }
+            }
         }
 
         latestResults = result.toList()
@@ -520,6 +544,16 @@ class AppDrawerAdapter(
         return out
     }
 
+    // null: folded while apps or contacts match too. The person's choice holds until the query is cleared.
+    private var settingsSectionOpen: Boolean? = null
+
+    /** Opens or folds the Android settings results under the matching apps. */
+    fun toggleSettingsSection() {
+        val section = latestResults.firstOrNull { it is AppModel.SettingsSection } as? AppModel.SettingsSection ?: return
+        settingsSectionOpen = section.collapsed
+        applyFilter(lastQuery)
+    }
+
     fun launchFirstInList() {
         val first = latestResults.firstOrNull(::isActionable) ?: return
         if (launchedQueryGeneration == queryGeneration) return
@@ -545,7 +579,8 @@ class AppDrawerAdapter(
 
     class GroupsSectionViewHolder(private val binding: AdapterGroupsSectionBinding) :
         RecyclerView.ViewHolder(binding.root) {
-        fun bind(collapsed: Boolean, toggle: () -> Unit) = with(binding.root) {
+        fun bind(collapsed: Boolean, toggle: () -> Unit, label: CharSequence? = null) = with(binding.root) {
+            text = label ?: context.getString(R.string.drawer_groups)
             val icon = if (collapsed) R.drawable.ic_section_expand else R.drawable.ic_section_collapse
             setCompoundDrawablesRelativeWithIntrinsicBounds(0, 0, icon, 0)
             val action = if (collapsed) R.string.settings_expand_section else R.string.settings_collapse_section
@@ -973,6 +1008,14 @@ class AppDrawerAdapter(
 
             appTitle.text = builder
             appTitle.gravity = appLabelGravity
+            // Only the label (and its padding) takes taps: a tap beside a short name no longer
+            // opens the app, which also sent the drawer back to Home.
+            (appTitle.layoutParams as? android.widget.FrameLayout.LayoutParams)?.let { lp ->
+                if (lp.gravity != appLabelGravity) {
+                    lp.gravity = appLabelGravity
+                    appTitle.layoutParams = lp
+                }
+            }
 
             bindIcon(appModel, prefs)
 

@@ -215,6 +215,7 @@
     <string name="opacity_drawer">Opacité du tiroir d\'applications</string>
     <string name="search_drawer_title">Recherche dans les tiroirs</string>
     <string name="search_settings_category">Rechercher les paramètres Android</string>
+    <string name="drawer_settings_results">Paramètres Android (%1$d)</string>
     <string name="search_contacts_category">Rechercher des contacts</string>
     <string name="search_contacts_permission_needed">L\'autorisation des contacts est requise</string>
     <string name="settings">Paramètres</string>

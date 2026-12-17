@@ -217,6 +217,7 @@
     <string name="opacity_drawer">Alkalmazásfiók átlátszatlansága</string>
     <string name="search_drawer_title">Fiókos keresés</string>
     <string name="search_settings_category">Keresse meg az Android beállításait</string>
+    <string name="drawer_settings_results">Android-beállítások (%1$d)</string>
     <string name="search_contacts_category">Névjegyek keresése</string>
     <string name="search_contacts_permission_needed">Kapcsolatfelvételi engedély szükséges</string>
     <string name="settings">Beállítások elemre</string>

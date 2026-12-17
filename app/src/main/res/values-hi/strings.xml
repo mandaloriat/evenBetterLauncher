@@ -232,6 +232,7 @@
     <string name="opacity_drawer">ऐप ड्रॉअर अपारदर्शिता</string>
     <string name="search_drawer_title">दराज की खोज</string>
     <string name="search_settings_category">एंड्रॉइड सेटिंग्स खोजें</string>
+    <string name="drawer_settings_results">एंड्रॉइड सेटिंग्स (%1$d)</string>
     <string name="search_contacts_category">संपर्क खोजें</string>
     <string name="search_contacts_permission_needed">संपर्क अनुमति आवश्यक है</string>
     <string name="search_mode_title">खोज मोड</string>

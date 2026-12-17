@@ -76,6 +76,8 @@ class AppDrawerFragment : Fragment() {
     private var groupAppsEditor: android.app.Dialog? = null
     private var groupDragHelper: ItemTouchHelper? = null
     private var groupDragActive = false
+    private var topPull = 0f
+    private var exiting = false
 
     private var flag = Constants.FLAG_LAUNCH_APP
     private var canRename = false
@@ -458,7 +460,8 @@ class AppDrawerFragment : Fragment() {
             appDeleteListener = { appModel ->
                 when (appModel) {
                     is AppModel.PrivateSpaceHeader -> {}
-                    is AppModel.FolderHeader, is AppModel.GroupsSection, AppModel.GroupsDivider -> {}
+                    is AppModel.FolderHeader, is AppModel.GroupsSection, AppModel.GroupsDivider,
+                    is AppModel.SettingsSection -> {}
                     is AppModel.SettingTile -> {}
                     is AppModel.Contact -> {}
                     is AppModel.PinnedShortcut ->
@@ -548,6 +551,10 @@ class AppDrawerFragment : Fragment() {
             searchModeProvider = { prefs.searchMode },
         )
 
+        // Pulling the list down past its top closes the drawer. The pull is summed over the whole
+        // drag and must reach EXIT_PULL_DP: before, 10 px (about 3 dp) of a slightly sliding tap
+        // was enough to send the person back to Home.
+        val exitPullPx = EXIT_PULL_DP * resources.displayMetrics.density
         linearLayoutManager = object : LinearLayoutManager(requireContext()) {
             override fun scrollVerticallyBy(
                 dx: Int,
@@ -556,10 +563,16 @@ class AppDrawerFragment : Fragment() {
             ): Int {
                 val scrollRange = super.scrollVerticallyBy(dx, recycler, state)
                 val overScroll = dx - scrollRange
-                if (!groupDragActive && overScroll < -10 &&
-                    binding.recyclerView.scrollState == RecyclerView.SCROLL_STATE_DRAGGING
-                ) {
-                    checkMessageAndExit()
+                if (groupDragActive || binding.recyclerView.scrollState != RecyclerView.SCROLL_STATE_DRAGGING) {
+                    topPull = 0f
+                } else if (overScroll < 0) {
+                    topPull -= overScroll
+                    if (topPull >= exitPullPx && !exiting) {
+                        exiting = true
+                        checkMessageAndExit()
+                    }
+                } else if (dx > 0) {
+                    topPull = 0f
                 }
                 return scrollRange
             }
@@ -1162,6 +1175,7 @@ class AppDrawerFragment : Fragment() {
                 when (newState) {
 
                     RecyclerView.SCROLL_STATE_DRAGGING -> {
+                        topPull = 0f
                         onTop = !recyclerView.canScrollVertically(-1)
                         if (onTop)
                             binding.search.hideKeyboard()
@@ -1254,5 +1268,10 @@ class AppDrawerFragment : Fragment() {
         searchOptionsPopup = null
         super.onDestroyView()
         _binding = null
+    }
+
+    private companion object {
+        /** How far the list must be pulled down past its top to close the drawer. */
+        const val EXIT_PULL_DP = 72f
     }
 }

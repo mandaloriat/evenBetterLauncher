@@ -266,6 +266,7 @@ Per eliminar-lo, ha de ser ≤ 2</string>
     <!-- Cerca al calaix -->
     <string name="search_drawer_title">Cerca al calaix</string>
     <string name="search_settings_category">Cerca a la configuració d\'Android</string>
+    <string name="drawer_settings_results">Configuració d’Android (%1$d)</string>
     <string name="search_contacts_category">Cerca contactes</string>
     <string name="search_contacts_permission_needed">Cal el permís de contactes</string>
     <string name="search_mode_title">Mode de cerca</string>

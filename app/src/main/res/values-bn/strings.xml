@@ -230,6 +230,7 @@
     <string name="opacity_drawer">অ্যাপ ড্রয়ারের অস্বচ্ছতা</string>
     <string name="search_drawer_title">ড্রয়ার অনুসন্ধান</string>
     <string name="search_settings_category">Android সেটিংস অনুসন্ধান করুন</string>
+    <string name="drawer_settings_results">Android সেটিংস (%1$d)</string>
     <string name="search_contacts_category">পরিচিতি খুঁজুন</string>
     <string name="search_contacts_permission_needed">পরিচিতির অনুমতি প্রয়োজন</string>
     <string name="search_mode_title">অনুসন্ধান মোড</string>

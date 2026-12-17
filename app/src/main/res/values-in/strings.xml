@@ -213,6 +213,7 @@
     <string name="opacity_drawer">Opasitas laci aplikasi</string>
     <string name="search_drawer_title">Pencarian laci</string>
     <string name="search_settings_category">Cari pengaturan Android</string>
+    <string name="drawer_settings_results">Pengaturan Android (%1$d)</string>
     <string name="search_contacts_category">Cari kontak</string>
     <string name="search_contacts_permission_needed">Izin kontak diperlukan</string>
     <string name="settings">Pengaturan</string>

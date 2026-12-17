@@ -215,6 +215,7 @@
     <string name="opacity_drawer">Uygulama çekmecesi opaklığı</string>
     <string name="search_drawer_title">Çekmece arama</string>
     <string name="search_settings_category">Android ayarlarında ara</string>
+    <string name="drawer_settings_results">Android ayarları (%1$d)</string>
     <string name="search_contacts_category">Kişileri arayın</string>
     <string name="search_contacts_permission_needed">Kişilerin izni gerekli</string>
     <string name="settings">Ayarlar</string>

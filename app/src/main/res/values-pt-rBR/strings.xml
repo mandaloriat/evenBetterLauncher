@@ -214,6 +214,7 @@
     <string name="opacity_drawer">Opacidade da gaveta de aplicativos</string>
     <string name="search_drawer_title">Pesquisa de gaveta</string>
     <string name="search_settings_category">Pesquisar configurações do Android</string>
+    <string name="drawer_settings_results">Configurações do Android (%1$d)</string>
     <string name="search_contacts_category">Pesquisar contatos</string>
     <string name="search_contacts_permission_needed">A permissão de contatos é necessária</string>
     <string name="settings">Configurações</string>

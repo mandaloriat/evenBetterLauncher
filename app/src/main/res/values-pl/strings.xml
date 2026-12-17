@@ -213,6 +213,7 @@
     <string name="opacity_drawer">Nieprzezroczystość szuflady aplikacji</string>
     <string name="search_drawer_title">Przeszukanie szuflady</string>
     <string name="search_settings_category">Wyszukaj ustawienia Androida</string>
+    <string name="drawer_settings_results">Ustawienia Androida (%1$d)</string>
     <string name="search_contacts_category">Wyszukaj kontakty</string>
     <string name="search_contacts_permission_needed">Wymagane jest pozwolenie na kontakt</string>
     <string name="settings">Ustawienia</string>

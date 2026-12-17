@@ -213,6 +213,7 @@
     <string name="opacity_drawer">Opacitet för applådan</string>
     <string name="search_drawer_title">Lådsökning</string>
     <string name="search_settings_category">Sök i Android-inställningar</string>
+    <string name="drawer_settings_results">Android-inställningar (%1$d)</string>
     <string name="search_contacts_category">Sök kontakter</string>
     <string name="search_contacts_permission_needed">Kontakters behörighet krävs</string>
     <string name="settings">Inställningar</string>

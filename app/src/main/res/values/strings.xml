@@ -299,6 +299,7 @@ To remove, it must be ≤ 2</string>
     <!-- Drawer search -->
     <string name="search_drawer_title">Drawer search</string>
     <string name="search_settings_category">Search Android settings</string>
+    <string name="drawer_settings_results">Android settings (%1$d)</string>
     <string name="search_contacts_category">Search contacts</string>
     <string name="search_contacts_permission_needed">Contacts permission is required</string>
     <string name="search_mode_title">Search mode</string>

@@ -207,6 +207,7 @@
     <string name="opacity_drawer">אטימות מגירת האפליקציה</string>
     <string name="search_drawer_title">חיפוש במגירה</string>
     <string name="search_settings_category">חפש בהגדרות אנדרואיד</string>
+    <string name="drawer_settings_results">הגדרות אנדרואיד (%1$d)</string>
     <string name="search_contacts_category">חפש אנשי קשר</string>
     <string name="search_contacts_permission_needed">נדרשת הרשאת אנשי קשר</string>
     <string name="settings">הגדרות</string>

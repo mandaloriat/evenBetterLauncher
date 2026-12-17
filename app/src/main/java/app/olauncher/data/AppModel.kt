@@ -83,6 +83,16 @@ sealed class AppModel : Comparable<AppModel> {
         override val isNew: Boolean = false
     }
 
+    // Title of the Android settings results while searching: they stay folded under the other
+    // results, and open on a tap.
+    data class SettingsSection(val count: Int, val collapsed: Boolean) : AppModel() {
+        override val appLabel: String = ""
+        override val key: CollationKey? = null
+        override val appPackage: String = ""
+        override val user: UserHandle = android.os.Process.myUserHandle()
+        override val isNew: Boolean = false
+    }
+
     data object GroupsDivider : AppModel() {
         override val appLabel: String = ""
         override val key: CollationKey? = null
