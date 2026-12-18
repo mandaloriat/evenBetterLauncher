@@ -62,6 +62,15 @@ class Prefs(private val context: Context) {
     var showStatusBar by bool("STATUS_BAR")
     var swipeLeftEnabled by bool("SWIPE_LEFT_ENABLED", true)
     var swipeRightEnabled by bool("SWIPE_RIGHT_ENABLED", true)
+    // The AI app of the Home icons' AI actions; empty means the phone's default assistant.
+    var aiAppPackage by string("AI_APP_PACKAGE")
+    var aiAppUser by string("AI_APP_USER")
+    var aiAppLabel by string("AI_APP_LABEL")
+    // What each AI action opens: empty for automatic, "app", "assistant" or a shortcut id.
+    var aiTargetWrite by string("AI_TARGET_WRITE")
+    var aiTargetDictate by string("AI_TARGET_DICTATE")
+    var aiTargetVoice by string("AI_TARGET_VOICE")
+
     // When on, the right swipe opens the widget pages instead of an app.
     var widgetPagesEnabled by bool("WIDGET_PAGES_ENABLED", true)
     private var widgetPagesJson by string("WIDGET_PAGES")

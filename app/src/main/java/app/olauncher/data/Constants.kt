@@ -67,6 +67,8 @@ object Constants {
     const val FLAG_SET_CLOCK_APP = 13
     const val FLAG_SET_CALENDAR_APP = 14
     const val FLAG_SET_SCREEN_TIME_APP = 15
+    // The AI app that the Home icons' AI actions reach.
+    const val FLAG_SET_AI_APP = 16
 
     // Custom target for the home-screen shortcut icons (right side column)
     const val FLAG_SET_SHORTCUT_ICON_1 = 31

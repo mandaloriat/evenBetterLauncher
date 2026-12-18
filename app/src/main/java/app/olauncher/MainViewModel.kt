@@ -14,6 +14,8 @@ import androidx.lifecycle.viewModelScope
 import app.olauncher.data.AppModel
 import app.olauncher.data.Constants
 import app.olauncher.data.Prefs
+import app.olauncher.data.ShortcutIcons
+import app.olauncher.helper.AiActions
 import app.olauncher.helper.AppLimiter
 import app.olauncher.helper.ContactsHelper
 import app.olauncher.helper.SingleLiveEvent
@@ -152,6 +154,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             Constants.FLAG_SET_CLOCK_APP -> saveClockApp(appModel)
             Constants.FLAG_SET_CALENDAR_APP -> saveCalendarApp(appModel)
             Constants.FLAG_SET_SCREEN_TIME_APP -> saveScreenTimeApp(appModel)
+            Constants.FLAG_SET_AI_APP -> saveAiApp(appModel)
 
             Constants.FLAG_SET_SHORTCUT_ICON_1 -> saveShortcutIconApp(appModel, 0)
             Constants.FLAG_SET_SHORTCUT_ICON_2 -> saveShortcutIconApp(appModel, 1)
@@ -164,8 +167,22 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    // A new AI app starts with automatic targets: shortcut ids belong to the previous app.
+    private fun saveAiApp(appModel: AppModel) {
+        if (appModel !is AppModel.App) return
+        prefs.aiAppPackage = appModel.appPackage
+        prefs.aiAppUser = if (appModel.appPackage.isEmpty()) "" else appModel.user.toString()
+        prefs.aiAppLabel = if (appModel.appPackage.isEmpty()) "" else appModel.appLabel
+        AiActions.Action.entries.forEach { AiActions.storeTarget(prefs, it, AiActions.TARGET_AUTO) }
+    }
+
     private fun saveShortcutIconApp(appModel: AppModel, slot: Int) {
         if (appModel is AppModel.App) {
+            // An AI action brings its own icon, which the person can still change.
+            AiActions.actionOf(appModel.activityClassName)?.let { action ->
+                val icon = ShortcutIcons.entries.indexOfFirst { it.drawable == action.icon }
+                if (icon >= 0) prefs.setShortcutIconIndex(slot, icon)
+            }
             prefs.setShortcutTarget(
                 slot = slot,
                 packageName = appModel.appPackage,

@@ -465,6 +465,44 @@
                         android:thumbTint="#3B82F6" />
                 </LinearLayout>
 
+                <!-- AI app of the Home icons' AI actions: write, dictate, voice conversation -->
+                <LinearLayout
+                    android:id="@+id/aiAppRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        style="@style/TextSmall"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_weight="1"
+                        android:lines="1"
+                        android:paddingVertical="8dp"
+                        app:drawableStartCompat="@drawable/ic_sc_chat"
+                        android:drawablePadding="12dp"
+                        android:text="@string/ai_app"
+                        android:textColor="?attr/primaryColor"
+                        app:drawableTint="?attr/primaryColor"
+                        android:tag="settings:ai_app" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/aiApp"
+                        style="@style/TextSmallBold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:ellipsize="end"
+                        android:maxWidth="220dp"
+                        android:maxLines="1"
+                        android:padding="8dp" />
+                </LinearLayout>
+
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1px"

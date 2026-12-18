@@ -1,5 +1,10 @@
 package app.olauncher.ui
 
+import androidx.appcompat.widget.AppCompatButton
+import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import app.olauncher.databinding.DialogListPickerBinding
+import app.olauncher.helper.AiActions
 import android.Manifest
 import android.app.Activity
 import android.app.Dialog
@@ -239,6 +244,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
         populateAlignment()
         populateStatusBar()
         populateSwipeApps()
+        populateAiApp()
         populateSwipeDownAction()
         populateWidget()
         populateIconsSettings()
@@ -410,6 +416,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
 
             R.id.swipeLeftApp -> showAppListIfEnabled(Constants.FLAG_SET_SWIPE_LEFT_APP)
             R.id.swipeRightApp -> chooseSwipeRight()
+            R.id.aiAppRow -> showAiAppOptions()
             R.id.swipeDownAction -> binding.swipeDownSelectLayout.visibility = View.VISIBLE
             R.id.notifications -> updateSwipeDownAction(Constants.SwipeDownAction.NOTIFICATIONS)
             R.id.search -> updateSwipeDownAction(Constants.SwipeDownAction.SEARCH)
@@ -473,6 +480,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
         binding.clockAppearanceRow.setOnClickListener(this)
         binding.swipeLeftApp.setOnClickListener(this)
         binding.swipeRightApp.setOnClickListener(this)
+        binding.aiAppRow.setOnClickListener(this)
         binding.swipeDownAction.setOnClickListener(this)
         binding.search.setOnClickListener(this)
         binding.notifications.setOnClickListener(this)
@@ -1363,6 +1371,99 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
 //                && requireContext().isPackageInstalled(Constants.DIGITAL_WELLBEING_SAMSUNG_PACKAGE_NAME).not()
 //                && prefs.hideDigitalWellbeing.not()
 //    }
+
+    private fun populateAiApp() {
+        val app = AiActions.app(requireContext(), prefs)
+        binding.aiApp.text = when {
+            app == null -> getString(R.string.ai_app_none)
+            app.isDefaultAssistant -> getString(R.string.ai_app_default, app.label)
+            else -> app.label
+        }
+    }
+
+    private fun chooseAiApp() {
+        viewModel.getAppList(true)
+        findNavController().navigate(
+            R.id.action_settingsFragment_to_appListFragment,
+            bundleOf(Constants.Key.FLAG to Constants.FLAG_SET_AI_APP)
+        )
+    }
+
+    // The AI app, and what each Home icon AI action opens in it.
+    private fun showAiAppOptions() {
+        val context = requireContext()
+        val app = AiActions.app(context, prefs) ?: return chooseAiApp()
+        val shortcuts = AiActions.shortcuts(context, app)
+        showOptionList(app.label) { list, dialog ->
+            addOption(list, getString(R.string.ai_app_change)) {
+                dialog.dismiss()
+                chooseAiApp()
+            }
+            AiActions.Action.entries.forEach { action ->
+                val target = describeAiTarget(AiActions.target(context, prefs, app, action, shortcuts))
+                addOption(list, getString(action.label) + ": " + target) {
+                    dialog.dismiss()
+                    showAiTargetOptions(app, action, shortcuts)
+                }
+            }
+        }
+    }
+
+    private fun describeAiTarget(target: AiActions.Target): String = when (target) {
+        is AiActions.Target.Shortcut -> target.label
+        AiActions.Target.Assistant -> getString(R.string.ai_target_assistant)
+        AiActions.Target.OpenApp -> getString(R.string.ai_target_app)
+    }
+
+    private fun showAiTargetOptions(app: AiActions.App, action: AiActions.Action, shortcuts: List<android.content.pm.ShortcutInfo>) {
+        val context = requireContext()
+        val stored = AiActions.storedTarget(prefs, action)
+        showOptionList(getString(action.label)) { list, dialog ->
+            fun option(label: String, value: String) = addOption(list, label, selected = stored == value) {
+                AiActions.storeTarget(prefs, action, value)
+                dialog.dismiss()
+                showAiAppOptions()
+            }
+            val automatic = AiActions.target(context, prefs, app, action, shortcuts, AiActions.TARGET_AUTO)
+            option(getString(R.string.ai_target_auto, describeAiTarget(automatic)), AiActions.TARGET_AUTO)
+            AiActions.labels(shortcuts).forEach { (id, label) -> option(label, id) }
+            if (AiActions.opensAsAssistant(context, app)) option(getString(R.string.ai_target_assistant), AiActions.TARGET_ASSISTANT)
+            option(getString(R.string.ai_target_app), AiActions.TARGET_APP)
+        }
+    }
+
+    private fun showOptionList(title: String, populate: (LinearLayout, AlertDialog) -> Unit) {
+        val picker = DialogListPickerBinding.inflate(layoutInflater)
+        picker.pickerTitle.text = title
+        picker.pickerTitle.isVisible = true
+        ViewCompat.setAccessibilityHeading(picker.pickerTitle, true)
+        val dialog = AlertDialog.Builder(requireContext()).setView(picker.root).create()
+        dialog.window?.setBackgroundDrawableResource(android.R.color.transparent)
+        populate(picker.pickerList, dialog)
+        dialog.show()
+    }
+
+    private fun addOption(list: LinearLayout, label: String, selected: Boolean = false, onClick: () -> Unit) {
+        val row = AppCompatButton(list.context, null, androidx.appcompat.R.attr.borderlessButtonStyle).apply {
+            text = label
+            textSize = 16f
+            FontHelper.applyTo(this)
+            isAllCaps = false
+            gravity = Gravity.START or Gravity.CENTER_VERTICAL
+            minimumHeight = 52.dpToPx()
+            setPaddingRelative(10.dpToPx(), 8.dpToPx(), 10.dpToPx(), 8.dpToPx())
+            val color = context.getColorFromAttr(R.attr.primaryColor)
+            setTextColor(color)
+            // A check marks the current choice; the others keep the same indent.
+            val mark = if (selected) ContextCompat.getDrawable(context, R.drawable.ic_check)?.mutate()?.apply { setTint(color) }
+                else Color.TRANSPARENT.toDrawable()
+            mark?.setBounds(0, 0, 20.dpToPx(), 20.dpToPx())
+            setCompoundDrawablesRelative(mark, null, null, null)
+            compoundDrawablePadding = 14.dpToPx()
+            setOnClickListener { onClick() }
+        }
+        list.addView(row, ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
 
     // The right swipe opens either the widget pages or an app.
     private fun chooseSwipeRight() {

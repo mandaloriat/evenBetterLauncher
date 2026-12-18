@@ -31,6 +31,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.RecyclerView.Recycler
 import app.olauncher.MainViewModel
+import app.olauncher.helper.AiActions
 import app.olauncher.helper.FontHelper
 import app.olauncher.helper.IconManager
 import app.olauncher.R
@@ -331,8 +332,8 @@ class AppDrawerFragment : Fragment() {
             binding.search.queryHint = getString(R.string.lock_apps)
         else if (flag == Constants.FLAG_LIMITED_APPS)
             binding.search.queryHint = getString(R.string.limit_apps)
-        else if (flag in Constants.FLAG_SET_HOME_APP_1..Constants.FLAG_SET_CALENDAR_APP
-            || flag in Constants.FLAG_SET_SHORTCUT_ICON_1..Constants.FLAG_SET_SHORTCUT_ICON_6)
+        else if (flag in Constants.FLAG_SET_HOME_APP_1..Constants.FLAG_SET_AI_APP
+            || flag in Constants.FLAG_SET_SHORTCUT_ICON_1..Constants.FLAG_SET_SHORTCUT_ICON_8)
             binding.search.queryHint = getString(R.string.select_app)
         try {
             val searchTextView = binding.search.findViewById<TextView>(R.id.search_src_text)
@@ -440,7 +441,8 @@ class AppDrawerFragment : Fragment() {
                     }
                 } else {
                     viewModel.selectedApp(appModel, flag)
-                    if (appModel.appPackage.isEmpty() && flag != Constants.FLAG_LAUNCH_APP) {
+                    if (appModel.appPackage.isEmpty() && flag != Constants.FLAG_LAUNCH_APP &&
+                        AiActions.actionOf(appModel.activityClassName) == null) {
                         requireContext().showToast(getString(R.string.default_app_restored))
                     }
                     if (flag == Constants.FLAG_LAUNCH_APP || flag == Constants.FLAG_HIDDEN_APPS)
@@ -838,6 +840,29 @@ class AppDrawerFragment : Fragment() {
                     isNew = false,
                     user = Process.myUserHandle()
                 ))
+            }
+            Constants.FLAG_SET_AI_APP -> {
+                combined.add(0, AppModel.App(
+                    appLabel = getString(R.string.ai_app_default_option),
+                    key = null,
+                    appPackage = "",
+                    activityClassName = null,
+                    isNew = false,
+                    user = Process.myUserHandle()
+                ))
+            }
+            in Constants.FLAG_SET_SHORTCUT_ICON_1..Constants.FLAG_SET_SHORTCUT_ICON_8 -> {
+                // The AI actions come first: write, dictate, voice conversation.
+                combined.addAll(0, AiActions.Action.entries.map { action ->
+                    AppModel.App(
+                        appLabel = getString(action.label),
+                        key = null,
+                        appPackage = "",
+                        activityClassName = AiActions.className(action),
+                        isNew = false,
+                        user = Process.myUserHandle()
+                    )
+                })
             }
         }
 

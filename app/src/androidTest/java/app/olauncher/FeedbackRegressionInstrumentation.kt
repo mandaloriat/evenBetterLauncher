@@ -74,6 +74,7 @@ class FeedbackRegressionInstrumentation : Instrumentation() {
                 checkCase("group app ordering and layout lock") { runGroupAppsOrderingRegression(isolated) }
                 checkCase("drawer grouped app reorder accessibility") { runDrawerGroupOrderUiRegression(isolated, this) }
                 checkCase("widget pages storage, editing and layout") { runWidgetPagesRegression(isolated) }
+                checkCase("AI actions on Home icons") { runAiActionsRegression(isolated) }
                 checkCase("background permission detection") {
                     runBackgroundAccessRegression()
                     sendStatus(0, Bundle().apply { putString("stream", "Auto-start detected: ${app.olauncher.helper.DeviceSettings.autostartAllowed(targetContext)}; OEM battery detected: ${app.olauncher.helper.DeviceSettings.batteryUnrestricted(targetContext)}\n") })

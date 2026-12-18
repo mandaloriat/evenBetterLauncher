@@ -42,6 +42,7 @@ import androidx.lifecycle.Observer
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
+import app.olauncher.helper.AiActions
 import app.olauncher.helper.formattedTimeSpent
 import app.olauncher.helper.FontHelper
 import app.olauncher.helper.ResizableWidgetHostView
@@ -1422,6 +1423,13 @@ class HomeFragment : Fragment(), View.OnClickListener, View.OnLongClickListener 
 
     private fun launchShortcutSlot(slot: Int) {
         if (reorderMode) return
+        AiActions.actionOf(prefs.getShortcutTargetClassName(slot))?.let { action ->
+            if (!AiActions.run(requireContext(), prefs, action)) {
+                requireContext().showToast(getString(R.string.ai_app_choose_first))
+                openOlauncherSettings()
+            }
+            return
+        }
         val packageName = prefs.getShortcutTargetPackage(slot)
         if (packageName.isNotEmpty()) {
             launchApp(
