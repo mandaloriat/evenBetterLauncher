@@ -9,7 +9,6 @@ import android.appwidget.AppWidgetProviderInfo
 import android.content.Context
 import android.content.Intent
 import android.graphics.Color
-import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import android.util.Log
@@ -25,9 +24,12 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.widget.AppCompatButton
 import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.content.ContextCompat
+import androidx.core.graphics.drawable.toDrawable
 import androidx.core.view.ViewCompat
+import androidx.core.view.isEmpty
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
+import androidx.core.view.setPadding
 import androidx.core.view.updatePadding
 import androidx.core.widget.NestedScrollView
 import androidx.fragment.app.Fragment
@@ -417,7 +419,7 @@ class WidgetPagesFragment : Fragment() {
             footer.removeAllViews()
             addFooterAction(getString(R.string.widget_choose)) { pickWidget(index) }
             addFooterAction(getString(R.string.widget_page_new)) { addPage() }
-            if (flow.childCount == 0 && pages.size > 1) addFooterAction(getString(R.string.widget_page_delete)) { deletePage(index) }
+            if (flow.isEmpty() && pages.size > 1) addFooterAction(getString(R.string.widget_page_delete)) { deletePage(index) }
         }
 
         private fun addFooterAction(label: String, onClick: () -> Unit) {
@@ -428,7 +430,7 @@ class WidgetPagesFragment : Fragment() {
                 gravity = Gravity.CENTER
                 maxLines = 2
                 minHeight = 48.dpToPx()
-                setPadding(8.dpToPx(), 8.dpToPx(), 8.dpToPx(), 8.dpToPx())
+                setPadding(8.dpToPx())
                 setTextColor(context.getColorFromAttr(R.attr.primaryColorTrans80))
                 setOnClickListener { onClick() }
             }
@@ -462,7 +464,7 @@ class WidgetPagesFragment : Fragment() {
             setTextColor(color)
             val drawable = when {
                 icon != 0 -> ContextCompat.getDrawable(context, icon)?.mutate()?.apply { setTint(color) }
-                reserveIcon -> ColorDrawable(Color.TRANSPARENT)
+                reserveIcon -> Color.TRANSPARENT.toDrawable()
                 else -> null
             }
             if (drawable != null) {
