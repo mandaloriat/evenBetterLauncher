@@ -525,8 +525,8 @@ class AppDrawerFragment : Fragment() {
             },
             appFolderListener = { appModel -> showFolderAssignDialog(appModel) },
             appAddToHomeListener = { _ -> viewModel.refreshHome(false) },
+            folderToggleListener = ::onFolderTap,
             folderManageListener = ::showFolderManageDialog,
-            folderEditListener = { id -> prefs.getFolder(id)?.let { editFolderApps(it) } },
             folderMoveListener = ::moveFolder,
             groupedAppOrderEnabled = ::canReorderGroupedApps,
             startGroupedAppDrag = { groupDragHelper?.startDrag(it) },
@@ -943,11 +943,12 @@ class AppDrawerFragment : Fragment() {
             .filter { it.appPackage.isNotBlank() }.sorted()
         groupAppsEditor?.dismiss()
         groupAppsEditor = showGroupAppsPicker(
-            layoutInflater, folder, apps, SearchMode.fromValue(prefs.searchMode),
+            layoutInflater, folder, groupAppCandidates(apps, prefs.folders, folder), SearchMode.fromValue(prefs.searchMode),
             orderLocked = prefs.drawerGroupOrderLocked,
         ) {
-            prefs.upsertFolder(it)
+            prefs.claimFolder(it)
             viewModel.refreshHome(false)
+            if (it.apps.isNotEmpty()) adapter.setFolderExpanded(it.id, true)
             if (creating) {
                 prefs.drawerGroupsCollapsed = false
                 binding.search.setQuery("", false)
@@ -986,6 +987,7 @@ class AppDrawerFragment : Fragment() {
             return
         }
 
+        // An app sits in one group: picking another group moves it there, picking its own takes it out.
         showGroupOptions(getString(R.string.add_to_group)) { list, dialog ->
             for (folder in currentFolders) {
                 val row = AppCompatCheckBox(list.context).apply {
@@ -1000,14 +1002,21 @@ class AppDrawerFragment : Fragment() {
                     setPaddingRelative(8.dpToPx(), 8.dpToPx(), 12.dpToPx(), 8.dpToPx())
                     isChecked = key in folder.apps
                     setOnClickListener {
-                        if (folder.locked && !app.olauncher.helper.FolderLock.isUnlocked(folder)) {
-                            isChecked = key in folder.apps
-                            dialog.dismiss()
-                            app.olauncher.helper.FolderLock.authenticate(requireActivity(), folder) {
+                        isChecked = key in folder.apps
+                        dialog.dismiss()
+                        val leaving = key in folder.apps
+                        // Every group the app leaves or joins must be open to the person.
+                        val touched = if (leaving) listOf(folder) else currentFolders.filter { key in it.apps } + folder
+                        val locked = touched.firstOrNull {
+                            it.locked && !app.olauncher.helper.FolderLock.isUnlocked(it)
+                        }
+                        if (locked != null) {
+                            app.olauncher.helper.FolderLock.authenticate(requireActivity(), locked) {
                                 if (_binding != null) showFolderAssignDialog(appModel)
                             }
                         } else {
-                            prefs.toggleAppInFolder(folder.id, key)
+                            prefs.setAppFolder(key, if (leaving) null else folder.id)
+                            if (!leaving) adapter.setFolderExpanded(folder.id, true)
                             updateCombinedAppList()
                         }
                     }
@@ -1022,11 +1031,28 @@ class AppDrawerFragment : Fragment() {
         }
     }
 
+    // A tap opens or closes a group like a drop-down. An empty group has nothing to show,
+    // so the tap opens its app picker instead.
+    private fun onFolderTap(folderId: String) {
+        val folder = prefs.getFolder(folderId) ?: return
+        when {
+            folder.apps.isEmpty() -> editFolderApps(folder)
+            folder.locked && !app.olauncher.helper.FolderLock.isUnlocked(folder) ->
+                app.olauncher.helper.FolderLock.authenticate(requireActivity(), folder) {
+                    if (_binding != null) adapter.setFolderExpanded(folderId, true)
+                }
+            else -> adapter.toggleFolder(folderId)
+        }
+    }
+
     private fun showFolderManageDialog(folderId: String) {
         val folder = prefs.getFolder(folderId) ?: return
         if (folder.locked && !app.olauncher.helper.FolderLock.isUnlocked(folder)) {
             app.olauncher.helper.FolderLock.authenticate(requireActivity(), folder) {
-                if (_binding != null) adapter.updateGroups(prefs.folders)
+                if (_binding != null) {
+                    adapter.updateGroups(prefs.folders)
+                    showFolderManageDialog(folderId)
+                }
             }
             return
         }

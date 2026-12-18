@@ -136,7 +136,8 @@ fun runSearchRuntimeRegression(
         val folder = app.olauncher.data.Folder("private", "Private",
             mutableListOf(camera.appPackage + "|" + camera.user), locked = true)
         val padding = AppModel.App("", null, "", "", user = Process.myUserHandle())
-        fun header(unlocked: Boolean = false) = AppModel.FolderHeader(folder.id, folder.name, protected = true, unlocked = unlocked)
+        fun header(unlocked: Boolean = false, expanded: Boolean = false) =
+            AppModel.FolderHeader(folder.id, folder.name, protected = true, unlocked = unlocked, expanded = expanded)
         lateinit var drawer: AppDrawerAdapter
         onMain {
             drawer = adapter(clicked)
@@ -151,8 +152,9 @@ fun runSearchRuntimeRegression(
             onMain {
                 app.olauncher.helper.FolderLock.grantUnlock(folder.id, 0)
                 drawer.updateGroups(listOf(folder))
+                drawer.setFolderExpanded(folder.id, true)
             }
-            awaitList(drawer, listOf(AppModel.GroupsSection(false), header(true), camera.copy(drawerGroupId = folder.id),
+            awaitList(drawer, listOf(AppModel.GroupsSection(false), header(true, expanded = true), camera.copy(drawerGroupId = folder.id),
                 AppModel.GroupsDivider, chrome, padding))
             onMain { drawer.applyFilter("camera") }
             awaitList(drawer, listOf(camera))
@@ -166,8 +168,9 @@ fun runSearchRuntimeRegression(
                 drawer.updateGroups(listOf(folder))
             }
             awaitList(drawer, listOf(camera))
+            // Search finds it, but a grouped app stays out of the list below its group.
             onMain { drawer.applyFilter("") }
-            awaitList(drawer, listOf(AppModel.GroupsSection(false), header(), AppModel.GroupsDivider, camera, chrome, padding))
+            awaitList(drawer, listOf(AppModel.GroupsSection(false), header(), AppModel.GroupsDivider, chrome, padding))
             onMain {
                 folder.hideAppsWhenLocked = true
                 drawer.updateGroups(listOf(folder))
@@ -180,13 +183,37 @@ fun runSearchRuntimeRegression(
             onMain {
                 val shared = app.olauncher.data.Folder("shared", "Shared", folder.apps.toMutableList())
                 drawer.updateGroups(listOf(folder, shared))
+                drawer.setFolderExpanded("shared", true)
                 drawer.applyFilter("")
             }
             awaitList(drawer, listOf(AppModel.GroupsSection(false), header(),
-                AppModel.FolderHeader("shared", "Shared"), AppModel.GroupsDivider, chrome, padding))
+                AppModel.FolderHeader("shared", "Shared", expanded = true), AppModel.GroupsDivider, chrome, padding))
         } finally {
             onMain { app.olauncher.helper.FolderLock.relock(folder.id) }
         }
+    }
+    test("Groups start closed, open on tap, and keep their apps out of the list below") {
+        val work = app.olauncher.data.Folder("work", "Work", mutableListOf(camera.appPackage + "|" + camera.user))
+        val padding = AppModel.App("", null, "", "", user = Process.myUserHandle())
+        val closed = listOf(AppModel.GroupsSection(false), AppModel.FolderHeader("work", "Work"),
+            AppModel.GroupsDivider, chrome, padding)
+        lateinit var drawer: AppDrawerAdapter
+        onMain {
+            drawer = adapter(mutableListOf())
+            drawer.allowAutoLaunch = false
+            drawer.setAppList(mutableListOf(camera, chrome), listOf(work))
+        }
+        awaitList(drawer, closed)
+        onMain { drawer.toggleFolder("work") }
+        awaitList(drawer, listOf(AppModel.GroupsSection(false), AppModel.FolderHeader("work", "Work", expanded = true),
+            camera.copy(drawerGroupId = "work"), AppModel.GroupsDivider, chrome, padding))
+        onMain { drawer.applyFilter("camera") }
+        awaitList(drawer, listOf(camera))
+        onMain {
+            drawer.applyFilter("")
+            drawer.toggleFolder("work")
+        }
+        awaitList(drawer, closed)
     }
     test("Enter uses computed query results before async diff commits") {
         val clicked = mutableListOf<AppModel>()

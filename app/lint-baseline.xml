@@ -7607,17 +7607,6 @@
 
     <issue
         id="UnusedResources"
-        message="The resource `R.string.manage_group` appears to be unused"
-        errorLine1="    &lt;string name=&quot;manage_group&quot;>Manage group&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="229"
-            column="13"/>
-    </issue>
-
-    <issue
-        id="UnusedResources"
         message="The resource `R.string.backup_settings` appears to be unused"
         errorLine1="    &lt;string name=&quot;backup_settings&quot;>Export settings&lt;/string>"
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">

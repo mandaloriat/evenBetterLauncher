@@ -98,6 +98,13 @@ internal fun showGroupAppsPicker(
     return dialog
 }
 
+/** The apps [folder] can hold: its own, and those in no other group. */
+internal fun groupAppCandidates(apps: List<AppModel.App>, folders: List<Folder>, folder: Folder): List<AppModel.App> {
+    val own = folder.apps.toSet()
+    val taken = folders.filter { it.id != folder.id }.flatMapTo(HashSet()) { it.apps }
+    return apps.filter { app -> "${app.appPackage}|${app.user}".let { it in own || it !in taken } }
+}
+
 internal data class GroupApp(val key: String, val label: String) {
     val preparedLabel = FuzzySearch.prepareLabel(label)
 }

@@ -33,6 +33,15 @@
         tools:text="Work" />
 
     <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/folderChevron"
+        android:layout_width="24dp"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerInside"
+        app:srcCompat="@drawable/ic_section_expand"
+        app:tint="?attr/primaryColorTrans80" />
+
+    <androidx.appcompat.widget.AppCompatImageView
         android:id="@+id/dragHandle"
         android:layout_width="32dp"
         android:layout_height="match_parent"

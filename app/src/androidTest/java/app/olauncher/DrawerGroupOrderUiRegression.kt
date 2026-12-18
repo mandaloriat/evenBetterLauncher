@@ -57,6 +57,8 @@ fun runDrawerGroupOrderUiRegression(context: Context, instrumentation: android.a
     val committed = CountDownLatch(1)
     instrumentation.runOnMainSync {
         recyclerView.adapter = adapter
+        // Groups start closed; open both so their rows exist.
+        folders.forEach { adapter.setFolderExpanded(it.id, true) }
         adapter.setAppList(apps, folders)
         adapter.updateGroups(folders) { committed.countDown() }
     }

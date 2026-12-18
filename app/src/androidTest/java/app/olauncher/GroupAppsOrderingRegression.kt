@@ -1,10 +1,12 @@
 package app.olauncher
 
 import android.content.Context
+import app.olauncher.data.AppModel
 import app.olauncher.data.Folder
 import app.olauncher.data.Prefs
 import app.olauncher.ui.GroupApp
 import app.olauncher.ui.GroupAppsSelection
+import app.olauncher.ui.groupAppCandidates
 
 /** Regression coverage for group-local ordering and the narrowed, persisted order lock. */
 fun runGroupAppsOrderingRegression(context: Context) {
@@ -66,6 +68,30 @@ fun runGroupAppsOrderingRegression(context: Context) {
     check(persisted[1].apps == listOf("pkg.c|u", "pkg.d|u")) { "Other group order changed: ${persisted[1].apps}" }
     val roundTripped = Folder.listFromJson(Folder.listToJson(persisted))
     check(roundTripped[0].apps == persisted[0].apps) { "Group app order was not persisted: ${roundTripped[0].apps}" }
+
+    // An app sits in one group: assigning moves it, saving a group claims its apps.
+    prefs.setAppFolder("pkg.a|u", "second")
+    check(prefs.getFolder("first")?.apps == listOf("hidden|u", "pkg.b|u", "missing|u")
+        && prefs.getFolder("second")?.apps == listOf("pkg.c|u", "pkg.d|u", "pkg.a|u")) {
+        "Assigning did not move the app: ${prefs.folders.map { it.apps }}"
+    }
+    prefs.setAppFolder("pkg.a|u", null)
+    check(prefs.folders.none { "pkg.a|u" in it.apps }) { "Unassigning left the app in a group" }
+    prefs.claimFolder(Folder("third", "Third", mutableListOf("pkg.b|u", "pkg.c|u")))
+    check(prefs.folders.map { it.apps } == listOf(
+        listOf("hidden|u", "missing|u"), listOf("pkg.d|u"), listOf("pkg.b|u", "pkg.c|u"),
+    )) { "Saving a group did not take its apps from the others: ${prefs.folders.map { it.apps }}" }
+
+    val user = android.os.Process.myUserHandle()
+    fun appOf(pkg: String) = AppModel.App(pkg, null, pkg, "Main", user = user)
+    val groups = listOf(
+        Folder("one", "One", mutableListOf("pkg.a|$user", "pkg.b|$user")),
+        Folder("two", "Two", mutableListOf("pkg.b|$user", "pkg.c|$user")),
+    )
+    val offered = groupAppCandidates(listOf(appOf("pkg.a"), appOf("pkg.b"), appOf("pkg.c"), appOf("pkg.d")), groups, groups[1])
+    check(offered.map { it.appPackage } == listOf("pkg.b", "pkg.c", "pkg.d")) {
+        "Picker offered apps of another group, or hid this group's own: ${offered.map { it.appPackage }}"
+    }
 
     prefs.homeLayoutLocked = false
     check(!Prefs(context).drawerGroupOrderLocked) { "Legacy migration overrode an explicit new preference" }

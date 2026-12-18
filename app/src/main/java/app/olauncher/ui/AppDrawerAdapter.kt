@@ -73,8 +73,9 @@ class AppDrawerAdapter(
     private val appRenameListener: (AppModel, String) -> Unit,
     private val appFolderListener: (AppModel) -> Unit = {},
     private val appAddToHomeListener: (AppModel) -> Unit = {},
+    // A tap opens or closes a group; a long press opens its options.
+    private val folderToggleListener: (String) -> Unit = {},
     private val folderManageListener: (String) -> Unit = {},
-    private val folderEditListener: (String) -> Unit = {},
     private val folderMoveListener: (String, Boolean) -> Unit = { _, _ -> },
     private val groupedAppOrderEnabled: () -> Boolean = { false },
     private val startGroupedAppDrag: (ViewHolder) -> Unit = {},
@@ -183,7 +184,10 @@ class AppDrawerAdapter(
     private var appsList: List<AppModel> = emptyList()
     private var folderSections: List<AppModel> = emptyList()
     private var concealedKeys: Set<String> = emptySet()
-    private var privateGroupKeys: Set<String> = emptySet()
+    // Every app placed in a group: it lives in its group, not in the list below.
+    private var groupedKeys: Set<String> = emptySet()
+    // Groups opened during this visit to the drawer. Each group starts closed.
+    private val expandedFolders = HashSet<String>()
     private var visibleFolderIdsList: List<String> = emptyList()
     private var visibleFolderIdsSet: Set<String> = emptySet()
     private var groupedMemberKeys: Map<String, List<String>> = emptyMap()
@@ -297,7 +301,7 @@ class AppDrawerAdapter(
                 is FolderHeaderViewHolder -> if (appModel is AppModel.FolderHeader) {
                     val index = visibleFolderIdsList.indexOf(appModel.folderId)
                     holder.bind(
-                        appModel, appLabelGravity, folderManageListener, folderEditListener,
+                        appModel, appLabelGravity, folderToggleListener, folderManageListener,
                         startDrag = if (visibleFolderIdsList.size > 1) startFolderDrag else null,
                         moveUp = if (index > 0) ({ folderMoveListener(appModel.folderId, true) }) else null,
                         moveDown = if (index in 0 until visibleFolderIdsList.lastIndex) {
@@ -379,7 +383,7 @@ class AppDrawerAdapter(
                     }
                     add(AppModel.GroupsDivider)
                 }
-                addAll(appsList.filterNot { memberKey(it) in privateGroupKeys })
+                addAll(appsList.filterNot { memberKey(it) in groupedKeys })
             }
         } else {
             // Rank matching names by quality, usage, then name.
@@ -495,8 +499,7 @@ class AppDrawerAdapter(
 
     fun updateGroups(folders: List<Folder>, onCommitted: (() -> Unit)? = null) {
         drawerFolders = folders
-        privateGroupKeys = folders.asSequence().filter { it.locked && it.hideAppsWhenLocked }
-            .flatMap { it.apps.asSequence() }.toSet()
+        groupedKeys = folders.flatMapTo(HashSet()) { it.apps }
         concealedKeys = folders.asSequence().filter {
             it.locked && it.hideAppsWhenLocked && !app.olauncher.helper.FolderLock.isUnlocked(it)
         }.flatMap { it.apps.asSequence() }.toSet()
@@ -523,6 +526,14 @@ class AppDrawerAdapter(
 
     fun visibleFolderIds(): Set<String> = visibleFolderIdsSet
 
+    /** Opens or closes one group, like a drop-down menu. */
+    fun setFolderExpanded(folderId: String, expanded: Boolean) {
+        if (expanded) expandedFolders.add(folderId) else expandedFolders.remove(folderId)
+        updateGroups(drawerFolders)
+    }
+
+    fun toggleFolder(folderId: String) = setFolderExpanded(folderId, folderId !in expandedFolders)
+
     // Groups apps under their respective folder headers
     private fun buildFolderSections(folders: List<Folder>, apps: List<AppModel>): List<AppModel> {
         if (folders.isEmpty()) return emptyList()
@@ -535,9 +546,10 @@ class AppDrawerAdapter(
         for (folder in folders) {
             val members = folder.apps.mapNotNull { byKey[it] }
             if (members.isEmpty() && folder.apps.isNotEmpty()) continue
-            out.add(AppModel.FolderHeader(folder.id, folder.name, folder.locked,
-                folder.locked && app.olauncher.helper.FolderLock.isUnlocked(folder)))
-            if (!folder.locked || app.olauncher.helper.FolderLock.isUnlocked(folder)) {
+            val unlocked = folder.locked && app.olauncher.helper.FolderLock.isUnlocked(folder)
+            val open = folder.id in expandedFolders && (!folder.locked || unlocked)
+            out.add(AppModel.FolderHeader(folder.id, folder.name, folder.locked, unlocked, expanded = open))
+            if (open) {
                 out.addAll(members.filterNot { memberKey(it) in concealedKeys }.map { it.copy(drawerGroupId = folder.id) })
             }
         }
@@ -613,8 +625,8 @@ class AppDrawerAdapter(
         fun bind(
             folder: AppModel.FolderHeader,
             appLabelGravity: Int,
+            toggleListener: (String) -> Unit,
             manageListener: (String) -> Unit,
-            editListener: (String) -> Unit,
             startDrag: ((FolderHeaderViewHolder) -> Unit)?,
             moveUp: (() -> Unit)?,
             moveDown: (() -> Unit)?,
@@ -626,13 +638,19 @@ class AppDrawerAdapter(
                 if (folder.unlocked) R.string.folder_state_unlocked else R.string.folder_state_locked
             ) else null)
             folderTitle.gravity = appLabelGravity
-            root.setOnClickListener { manageListener(folder.folderId) }
+            folderChevron.setImageResource(if (folder.expanded) R.drawable.ic_section_collapse else R.drawable.ic_section_expand)
+            root.setOnClickListener { toggleListener(folder.folderId) }
             root.setOnLongClickListener {
-                editListener(folder.folderId)
+                manageListener(folder.folderId)
                 true
             }
             ViewCompat.replaceAccessibilityAction(
-                root, AccessibilityActionCompat.ACTION_LONG_CLICK, root.context.getString(R.string.edit_group_apps), null
+                root, AccessibilityActionCompat.ACTION_CLICK, root.context.getString(
+                    if (folder.expanded) R.string.settings_collapse_section else R.string.settings_expand_section, folder.name
+                ), null
+            )
+            ViewCompat.replaceAccessibilityAction(
+                root, AccessibilityActionCompat.ACTION_LONG_CLICK, root.context.getString(R.string.manage_group), null
             )
             dragHandle.isVisible = startDrag != null
             for (handle in listOf(folderIcon, dragHandle)) {

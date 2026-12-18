@@ -507,11 +507,23 @@ class Prefs(private val context: Context) {
         return moveFolderApp(folderId, appKey, ordered[targetIndex], after = !up, visibleKeys = visibleKeys)
     }
 
-    // Toggles an app's membership in a folder and persists the change.
-    fun toggleAppInFolder(folderId: String, appKey: String) {
+    // An app sits in one group at most: these two keep that true.
+
+    /** Puts [appKey] in group [folderId] alone, or in no group when [folderId] is null. */
+    fun setAppFolder(appKey: String, folderId: String?) {
         val list = folders
-        val folder = list.firstOrNull { it.id == folderId } ?: return
-        if (!folder.apps.remove(appKey)) folder.apps.add(appKey)
+        list.forEach { folder -> folder.apps.removeAll { it == appKey } }
+        if (folderId != null) list.firstOrNull { it.id == folderId }?.apps?.add(appKey)
+        folders = list
+    }
+
+    /** Saves [folder] and takes its apps out of every other group. */
+    fun claimFolder(folder: Folder) {
+        val claimed = folder.apps.toSet()
+        val list = folders
+        list.forEach { if (it.id != folder.id) it.apps.removeAll(claimed) }
+        val index = list.indexOfFirst { it.id == folder.id }
+        if (index >= 0) list[index] = folder else list.add(folder)
         folders = list
     }
 

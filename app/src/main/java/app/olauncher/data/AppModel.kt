@@ -67,6 +67,8 @@ sealed class AppModel : Comparable<AppModel> {
         val name: String,
         val protected: Boolean = false,
         val unlocked: Boolean = false,
+        /** Open like a drop-down, showing its apps under it. Groups start closed. */
+        val expanded: Boolean = false,
         override val user: UserHandle = android.os.Process.myUserHandle(),
     ) : AppModel() {
         override val appLabel: String = name
