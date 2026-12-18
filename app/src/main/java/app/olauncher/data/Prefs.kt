@@ -62,6 +62,12 @@ class Prefs(private val context: Context) {
     var showStatusBar by bool("STATUS_BAR")
     var swipeLeftEnabled by bool("SWIPE_LEFT_ENABLED", true)
     var swipeRightEnabled by bool("SWIPE_RIGHT_ENABLED", true)
+    // When on, the right swipe opens the widget pages instead of an app.
+    var widgetPagesEnabled by bool("WIDGET_PAGES_ENABLED", true)
+    private var widgetPagesJson by string("WIDGET_PAGES")
+    var widgetPages: List<WidgetPage>
+        get() = WidgetPage.listFromJson(widgetPagesJson)
+        set(value) { widgetPagesJson = WidgetPage.listToJson(value) }
     var swipeDownAction by int("SWIPE_DOWN_ACTION", Constants.SwipeDownAction.NOTIFICATIONS)
     var hideSetDefaultLauncher by bool("HIDE_SET_DEFAULT_LAUNCHER")
     var toShowHintCounter by int("SHOW_HINT_COUNTER", 1)
@@ -717,6 +723,8 @@ class Prefs(private val context: Context) {
                 put("LAST_OPENED_LIMITED_APP", "")
                 put("WIDGET_ID", -1)
                 put("PENDING_WIDGET_ID", -1)
+                // Widget page ids are bound on this device; keep this device's pages.
+                put("WIDGET_PAGES", widgetPagesJson)
                 // Backups before explicit defaults used 100% when this key was absent.
                 putIfAbsent("TEXT_SIZE_SCALE", 1f)
                 val size = (get("WIDGET_SIZE") as? String).orEmpty().split(':')

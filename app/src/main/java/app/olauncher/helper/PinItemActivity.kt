@@ -15,18 +15,22 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import app.olauncher.R
 import app.olauncher.data.Constants
+import app.olauncher.data.PageWidget
 import app.olauncher.data.Prefs
+import app.olauncher.data.WidgetPages
 
 /**
  * Receives "add to Home screen" requests from other apps: pinned shortcuts and pinned widgets.
  *
- * A pinned widget takes the single Home widget slot. When a widget is already on Home the person
- * is asked before it is replaced. As in Launcher3's PinWidgetFlowHandler, no configuration
+ * A pinned widget goes to the end of the last widget page when the right swipe opens the widget
+ * pages. Otherwise it takes the single Home widget slot, and when a widget is already on Home the
+ * person is asked before it is replaced. As in Launcher3's PinWidgetFlowHandler, no configuration
  * activity is shown: the app that asked for the pin configures its own widget.
  */
 class PinItemActivity : AppCompatActivity() {
 
     private var pendingWidgetId = AppWidgetManager.INVALID_APPWIDGET_ID
+    private var toPages = false
     private var replaceDialog: AlertDialog? = null
 
     private val bindWidgetLauncher =
@@ -60,6 +64,7 @@ class PinItemActivity : AppCompatActivity() {
         }
         pendingWidgetId = savedInstanceState?.getInt(KEY_PENDING_WIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID)
             ?: AppWidgetManager.INVALID_APPWIDGET_ID
+        toPages = savedInstanceState?.getBoolean(KEY_TO_PAGES) ?: false
 
         when (request.requestType) {
             LauncherApps.PinItemRequest.REQUEST_TYPE_SHORTCUT -> {
@@ -81,6 +86,7 @@ class PinItemActivity : AppCompatActivity() {
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putInt(KEY_PENDING_WIDGET_ID, pendingWidgetId)
+        outState.putBoolean(KEY_TO_PAGES, toPages)
     }
 
     override fun onDestroy() {
@@ -114,6 +120,11 @@ class PinItemActivity : AppCompatActivity() {
             return
         }
         val prefs = Prefs(this)
+        toPages = prefs.widgetPagesEnabled && prefs.swipeRightEnabled
+        if (toPages) {
+            bindPinnedWidget(info)
+            return
+        }
         val manager = AppWidgetManager.getInstance(this)
         val current = prefs.widgetId.takeIf { it != AppWidgetManager.INVALID_APPWIDGET_ID }
             ?.let { id -> runCatching { manager.getAppWidgetInfo(id) }.getOrNull() }
@@ -138,7 +149,7 @@ class PinItemActivity : AppCompatActivity() {
     @RequiresApi(Build.VERSION_CODES.O)
     private fun bindPinnedWidget(info: AppWidgetProviderInfo) {
         val id = try {
-            AppWidgetHost(applicationContext, Constants.WIDGET_HOST_ID).allocateAppWidgetId()
+            AppWidgetHost(applicationContext, hostId()).allocateAppWidgetId()
         } catch (e: RuntimeException) {
             Log.w(WIDGET_TAG, "pin: could not allocate widget ID", e)
             showToast(getString(R.string.widget_bind_failed))
@@ -189,8 +200,21 @@ class PinItemActivity : AppCompatActivity() {
             return
         }
 
-        // Same bookkeeping as choosing a widget in Settings: Home renders it on its next resume.
         val prefs = Prefs(this)
+        pendingWidgetId = AppWidgetManager.INVALID_APPWIDGET_ID
+        if (toPages) {
+            val pages = WidgetPages.normalized(prefs.widgetPages)
+            val gap = 8.dpToPx()
+            val column = WidgetPageGeometry.columnWidth(resources.displayMetrics.widthPixels - 24.dpToPx(), gap)
+            val (columns, rows) = WidgetPageGeometry.defaultSpan(info, column)
+            prefs.widgetPages = WidgetPages.add(pages, pages.lastIndex, PageWidget(id, columns, rows))
+            Log.d(WIDGET_TAG, "pin: placed widget id=$id on page ${pages.size}")
+            showToast(getString(R.string.widget_added_to_page, pages.size))
+            finish()
+            return
+        }
+
+        // Same bookkeeping as choosing a widget in Settings: Home renders it on its next resume.
         val old = prefs.widgetId
         if (old != AppWidgetManager.INVALID_APPWIDGET_ID && old != id) {
             try {
@@ -204,16 +228,17 @@ class PinItemActivity : AppCompatActivity() {
         prefs.widgetProviderPackage = info.provider.packageName
         prefs.widgetProviderClass = info.provider.className
         prefs.widgetEnabled = true
-        pendingWidgetId = AppWidgetManager.INVALID_APPWIDGET_ID
         Log.d(WIDGET_TAG, "pin: placed widget id=$id provider=${info.provider}")
         showToast(getString(R.string.widget_added))
         finish()
     }
 
+    private fun hostId() = if (toPages) Constants.WIDGET_PAGES_HOST_ID else Constants.WIDGET_HOST_ID
+
     private fun discardWidget(id: Int) {
         if (id == AppWidgetManager.INVALID_APPWIDGET_ID) return
         try {
-            AppWidgetHost(applicationContext, Constants.WIDGET_HOST_ID).deleteAppWidgetId(id)
+            AppWidgetHost(applicationContext, hostId()).deleteAppWidgetId(id)
         } catch (e: Exception) {
             Log.w(WIDGET_TAG, "pin: could not discard widget id=$id", e)
         }
@@ -223,5 +248,6 @@ class PinItemActivity : AppCompatActivity() {
     private companion object {
         const val WIDGET_TAG = "BLWidget"
         const val KEY_PENDING_WIDGET_ID = "pin_pending_widget_id"
+        const val KEY_TO_PAGES = "pin_to_widget_pages"
     }
 }

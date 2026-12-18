@@ -409,7 +409,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
             R.id.tvGestures -> binding.flSwipeDown.visibility = View.VISIBLE
 
             R.id.swipeLeftApp -> showAppListIfEnabled(Constants.FLAG_SET_SWIPE_LEFT_APP)
-            R.id.swipeRightApp -> showAppListIfEnabled(Constants.FLAG_SET_SWIPE_RIGHT_APP)
+            R.id.swipeRightApp -> chooseSwipeRight()
             R.id.swipeDownAction -> binding.swipeDownSelectLayout.visibility = View.VISIBLE
             R.id.notifications -> updateSwipeDownAction(Constants.SwipeDownAction.NOTIFICATIONS)
             R.id.search -> updateSwipeDownAction(Constants.SwipeDownAction.SEARCH)
@@ -1351,7 +1351,7 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
 
     private fun populateSwipeApps() {
         binding.swipeLeftApp.text = prefs.appNameSwipeLeft
-        binding.swipeRightApp.text = prefs.appNameSwipeRight
+        binding.swipeRightApp.text = if (prefs.widgetPagesEnabled) getString(R.string.widget_pages) else prefs.appNameSwipeRight
         if (!prefs.swipeLeftEnabled)
             binding.swipeLeftApp.setTextColor(requireContext().getColorFromAttr(R.attr.primaryColorTrans50))
         if (!prefs.swipeRightEnabled)
@@ -1363,6 +1363,27 @@ class SettingsFragment : Fragment(), View.OnClickListener, View.OnLongClickListe
 //                && requireContext().isPackageInstalled(Constants.DIGITAL_WELLBEING_SAMSUNG_PACKAGE_NAME).not()
 //                && prefs.hideDigitalWellbeing.not()
 //    }
+
+    // The right swipe opens either the widget pages or an app.
+    private fun chooseSwipeRight() {
+        if (!prefs.swipeRightEnabled) {
+            requireContext().showToast(getString(R.string.long_press_to_enable))
+            return
+        }
+        val choices = arrayOf(getString(R.string.widget_pages), getString(R.string.select_app))
+        AlertDialog.Builder(requireContext())
+            .setTitle(R.string.swipe_right_app)
+            .setSingleChoiceItems(choices, if (prefs.widgetPagesEnabled) 0 else 1) { choice, which ->
+                choice.dismiss()
+                if (which == 0) {
+                    prefs.widgetPagesEnabled = true
+                    populateSwipeApps()
+                } else {
+                    showAppListIfEnabled(Constants.FLAG_SET_SWIPE_RIGHT_APP)
+                }
+            }
+            .show()
+    }
 
     private fun showAppListIfEnabled(flag: Int) {
         if ((flag == Constants.FLAG_SET_SWIPE_LEFT_APP) and !prefs.swipeLeftEnabled) {

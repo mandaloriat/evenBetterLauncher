@@ -244,6 +244,8 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             prefs.isShortcutSwipeLeft = isShortcut
             prefs.shortcutIdSwipeLeft = shortcutId
         } else {
+            // Choosing an app for the right swipe replaces the widget pages there.
+            prefs.widgetPagesEnabled = false
             prefs.appNameSwipeRight = if (appModel.appPackage.isEmpty()) "" else appModel.appLabel
             prefs.appPackageSwipeRight = appModel.appPackage
             prefs.appUserSwipeRight = if (appModel.appPackage.isEmpty()) "" else appModel.user.toString()

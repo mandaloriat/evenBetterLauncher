@@ -97,6 +97,8 @@ object Constants {
 
     // AppWidget host id for the single home-screen widget
     const val WIDGET_HOST_ID = 4242
+    // Widgets on the widget pages live in a host of their own, apart from the Home widget.
+    const val WIDGET_PAGES_HOST_ID = 4243
 
     const val LONG_PRESS_DELAY_MS = 500L
     const val ONE_DAY_IN_MILLIS = 86400000L

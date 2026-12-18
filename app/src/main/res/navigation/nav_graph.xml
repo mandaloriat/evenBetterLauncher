@@ -22,7 +22,20 @@
             app:exitAnim="@anim/fade_exit"
             app:popEnterAnim="@anim/fade_enter"
             app:popExitAnim="@anim/fade_exit" />
+        <action
+            android:id="@+id/action_mainFragment_to_widgetPagesFragment"
+            app:destination="@id/widgetPagesFragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right"
+            app:popEnterAnim="@anim/slide_in_right"
+            app:popExitAnim="@anim/slide_out_left" />
     </fragment>
+
+    <fragment
+        android:id="@+id/widgetPagesFragment"
+        android:name="app.olauncher.ui.WidgetPagesFragment"
+        android:label="widget_pages_fragment"
+        tools:layout="@layout/fragment_widget_pages" />
 
     <fragment
         android:id="@+id/appListFragment"

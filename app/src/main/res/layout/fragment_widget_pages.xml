@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetPagesRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Page 1 sits next to Home; a swipe to the right goes deeper. -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/widgetPagesList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layoutDirection="ltr"
+        android:overScrollMode="never" />
+
+    <LinearLayout
+        android:id="@+id/widgetPageDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:importantForAccessibility="no"
+        android:layoutDirection="rtl"
+        android:orientation="horizontal"
+        android:paddingVertical="12dp" />
+</FrameLayout>

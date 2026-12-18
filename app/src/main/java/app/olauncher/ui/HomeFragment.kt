@@ -804,6 +804,14 @@ class HomeFragment : Fragment(), View.OnClickListener, View.OnLongClickListener 
 
     private fun openSwipeRightApp() {
         if (!prefs.swipeRightEnabled) return
+        if (prefs.widgetPagesEnabled) {
+            try {
+                findNavController().navigate(R.id.action_mainFragment_to_widgetPagesFragment)
+            } catch (e: IllegalArgumentException) {
+                Log.w(WIDGET_TAG, "Could not open the widget pages", e)
+            }
+            return
+        }
         showSwipeLaunchFeedback(left = false, appName = prefs.appNameSwipeRight) {
             launchAppOrShortcut(
                 appName = prefs.appNameSwipeRight,
