@@ -442,7 +442,7 @@ class AppDrawerFragment : Fragment() {
                 } else {
                     viewModel.selectedApp(appModel, flag)
                     if (appModel.appPackage.isEmpty() && flag != Constants.FLAG_LAUNCH_APP &&
-                        AiActions.actionOf(appModel.activityClassName) == null) {
+                        AiActions.actionOf((appModel as? AppModel.App)?.activityClassName) == null) {
                         requireContext().showToast(getString(R.string.default_app_restored))
                     }
                     if (flag == Constants.FLAG_LAUNCH_APP || flag == Constants.FLAG_HIDDEN_APPS)
