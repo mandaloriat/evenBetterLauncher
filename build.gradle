@@ -2,6 +2,8 @@
 buildscript {
     repositories {
         google()
+        // Google's mirror of Maven Central first: Maven Central rate-limits CI runners (HTTP 429).
+        maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
         mavenCentral()
     }
     dependencies {
@@ -16,6 +18,8 @@ buildscript {
 allprojects {
     repositories {
         google()
+        // Google's mirror of Maven Central first: Maven Central rate-limits CI runners (HTTP 429).
+        maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
         mavenCentral()
     }
 }
