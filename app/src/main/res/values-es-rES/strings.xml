@@ -6,7 +6,7 @@
     <string name="set_as_default_launcher_first">Establecer como lanzador principal</string>
     <string name="app_text_color">Color del texto</string>
     <string name="double_tap_to_lock_screen">Tocar dos veces para bloquear</string>
-    <string name="admin_permission_message">BetterLauncher promete usar el permiso de la pantalla de bloqueo de manera responsable. BetterLauncher no recopila ni comparte ningún dato.</string>
+    <string name="admin_permission_message">Garlic promete usar el permiso de la pantalla de bloqueo de manera responsable. Garlic no recopila ni comparte ningún dato.</string>
     <string name="about">Acerca de</string>
     <string name="off">No</string>
     <string name="on">Sí</string>
@@ -53,40 +53,40 @@
     <string name="welcome_to_olauncher_settings">¡Bienvenido a la configuración!
         \n\nRecuerda, si tienes alguna pregunta, nuestra página Acerca de tiene la respuesta.</string>
     <string name="rate_us_message">Hola, no volverás a ver este mensaje.
-        \n\nSi te gusta BetterLauncher, ¿puedes darnos una calificación de 5 estrellas? Nos ayuda a mejorar nuestra clasificación y nos hace felices. ¡Gracias!</string>
+        \n\nSi te gusta Garlic, ¿puedes darnos una calificación de 5 estrellas? Nos ayuda a mejorar nuestra clasificación y nos hace felices. ¡Gracias!</string>
     <string name="share_message">Hola, necesitamos tu ayuda! El año pasado superamos el millón de descargas. Este año queremos llegar a un millón más, pero no podemos hacerlo solos.
-        \n\n¿Serías tan amable de compartir BetterLauncher con tus amigos, por favor? ¡Gracias y tenga un maravilloso día!</string>
-    <string name="keyboard_message">Hola, el teclado es la forma más rápida de encontrar y ejecutar aplicaciones en BetterLauncher. ¿Podemos pedirte que mantenga esto activado durante unos días más y luego decidir?
+        \n\n¿Serías tan amable de compartir Garlic con tus amigos, por favor? ¡Gracias y tenga un maravilloso día!</string>
+    <string name="keyboard_message">Hola, el teclado es la forma más rápida de encontrar y ejecutar aplicaciones en Garlic. ¿Podemos pedirte que mantenga esto activado durante unos días más y luego decidir?
         \n\nLa decisión siempre es vuestra.</string>
     <string name="digital_wellbeing_message">Si deseas establecer límites de tiempo para determinadas aplicaciones, la función Bienestar digital de Android puede ayudarte a hacerlo.
         \n\nBusca Bienestar digital en la configuración de su teléfono y habilítelo.</string>
     <string name="app_usage_message">Para mostrar/ocultar el tiempo de pantalla en la pantalla de inicio, permita o deniegue el permiso de uso de la aplicación.
         \n\nNota: No se recopilan datos de uso de la aplicación. Todo se procesa en su dispositivo.</string>
-    <string name="pro_message">BetterLauncher también tiene una versión pro llamada Pro Launcher. Tiene funciones adicionales como clima, widgets, fuentes, carpetas, fondos AMOLED, etc.
-        \n\nTambién es la mejor manera de apoyar a los desarrolladores de BetterLauncher. ¡Échale un vistazo!</string>
-    <string name="wallpaper_message">BetterLauncher ofrece hermosos fondos de pantalla nuevos a diario. ¡Dale un nuevo look a tu pantalla de inicio cada día, gratis!
+    <string name="pro_message">Garlic también tiene una versión pro llamada Pro Launcher. Tiene funciones adicionales como clima, widgets, fuentes, carpetas, fondos AMOLED, etc.
+        \n\nTambién es la mejor manera de apoyar a los desarrolladores de Garlic. ¡Échale un vistazo!</string>
+    <string name="wallpaper_message">Garlic ofrece hermosos fondos de pantalla nuevos a diario. ¡Dale un nuevo look a tu pantalla de inicio cada día, gratis!
         \n\n¿Quieres probarlo?</string>
-    <string name="support_olauncher_for_free">Apoya a BetterLauncher de forma gratuita utilizando nuestro enlace de afiliado de Amazon.</string>
+    <string name="support_olauncher_for_free">Apoya a Garlic de forma gratuita utilizando nuestro enlace de afiliado de Amazon.</string>
     <string name="support_olauncher_message">Cada vez que compre algo usando nuestro enlace, obtendremos una pequeña comisión. Guarde el enlace y utilícelo cada vez que compre en línea.\n¡Gracias!</string>
     <string name="open">Abrir enlace</string>
     <string name="copy">Copiar</string>
     <string name="close">Cerrar</string>
     <string name="not_now">Ahora no</string>
-    <string name="public_roadmap">Hoja de ruta pública de BetterLauncher</string>
+    <string name="public_roadmap">Hoja de ruta pública de Garlic</string>
     <string name="roadmap">Hoja de ruta</string>
     <string name="date">Fecha</string>
     <string name="date_only">Solo fecha</string>
     <string name="bottom_on">Abajo: Sí</string>
     <string name="bottom_off">Abajo: No</string>
-    <string name="please_set_olauncher_as_default_first">Primero seleccione BetterLauncher como su iniciador predeterminado</string>
+    <string name="please_set_olauncher_as_default_first">Primero seleccione Garlic como su iniciador predeterminado</string>
     <string name="affiliate">Afiliado</string>
     <string name="tip_start_typing_for_rename">Sugerencia: Comienza a escribir para RENOMBRAR la aplicación</string>
-    <string name="hidden_apps_message">Nota: pulsa \'BetterLauncher\' en la parte superior de esta página de Configuración para encontrar las aplicaciones ocultas.
+    <string name="hidden_apps_message">Nota: pulsa \'Garlic\' en la parte superior de esta página de Configuración para encontrar las aplicaciones ocultas.
         \n\nMás detalles disponibles en nuestra página \'Acerca de\' más abajo.</string>
     <string name="swipe_down_for">Deslizar hacia abajo para</string>
     <string name="search">Búsqueda</string>
     <string name="notifications">Notificaciones</string>
-    <string name="accessibility_disclosure">Active el servicio de accesibilidad de BetterLauncher en la configuración de su dispositivo para habilitar los gestos de doble toque para bloquear o botón de inicio para aplicaciones recientes.\n\nTenga en cuenta que este servicio solo se utiliza para estos gestos. Nuestro servicio de accesibilidad no recopila ni comparte ningún dato.</string>
+    <string name="accessibility_disclosure">Active el servicio de accesibilidad de Garlic en la configuración de su dispositivo para habilitar los gestos de doble toque para bloquear o botón de inicio para aplicaciones recientes.\n\nTenga en cuenta que este servicio solo se utiliza para estos gestos. Nuestro servicio de accesibilidad no recopila ni comparte ningún dato.</string>
     <string name="accept">Aceptar</string>
     <string name="permission">Permiso</string>
     <string name="double_tap_lock">Tocar dos veces para bloquear</string>
@@ -99,7 +99,7 @@
     <string name="enabled">Activado</string>
     <string name="disabled">Desactivado</string>
     <string name="please_turn_on_double_tap_to_unlock">Active el bloqueo con doble toque</string>
-    <string name="launcher_failed_to_lock_device">BetterLauncher no pudo bloquear el dispositivo.\nVerifique la configuración de la aplicación.</string>
+    <string name="launcher_failed_to_lock_device">Garlic no pudo bloquear el dispositivo.\nVerifique la configuración de la aplicación.</string>
     <string name="long_press_to_select_app">Mantenga pulsado para seleccionar una aplicación</string>
     <string name="unable_to_open_app">No se ha podido abrir la información de la aplicación</string>
     <string name="copied">Copiado</string>
@@ -113,7 +113,7 @@
     <string name="swipe_left_app_disabled">Deslizar hacia la izquierda para abrir aplicación: desactivado</string>
     <string name="swipe_right_app_disabled">Deslizar hacia la derecha para abrir aplicación: desactivado</string>
     <string name="your_wallpaper_will_update_shortly">Tu fondo de pantalla se actualizará en breve</string>
-    <string name="olauncher_is_not_default_launcher">BetterLauncher no es tu lanzador predeterminado.\nLa actualización diaria del fondo de pantalla puede fallar.</string>
+    <string name="olauncher_is_not_default_launcher">Garlic no es tu lanzador predeterminado.\nLa actualización diaria del fondo de pantalla puede fallar.</string>
     <string name="long_press_to_enable">Mantenga presionado para habilitar</string>
     <string name="no_hidden_apps">Sin aplicaciones ocultas</string>
     <string name="hidden_apps">Aplicaciones ocultas</string>
@@ -124,7 +124,7 @@
     <string name="did_you_know">¿Sabías?</string>
     <string name="screen_time">Tiempo de pantalla</string>
     <string name="leave_a_review">Dejar un comentario</string>
-    <string name="review_message">BetterLauncher es y será siempre completamente gratuito. No tiene anuncios. No recopila datos. Lo más importante es que te ayuda a reducir el tiempo que pasa frente a la pantalla y a vivir una vida digital más saludable.
+    <string name="review_message">Garlic es y será siempre completamente gratuito. No tiene anuncios. No recopila datos. Lo más importante es que te ayuda a reducir el tiempo que pasa frente a la pantalla y a vivir una vida digital más saludable.
         \n\nCreemos que cambiar a un lanzador mínimo es una excelente decisión. Aunque obviamente somos parciales, esperamos que disfrutes la experiencia. ¡No dudes en compartir tus pensamientos con nosotros!</string>
     <string name="alignment_changed">Alineación cambiada ✅</string>
     <string name="home_screen">Pantalla de inicio</string>
@@ -160,7 +160,7 @@
     <string name="long_press_to_remove_widget">Mantenga presionado para eliminar el widget</string>
     <string name="no_widgets_available">No hay widgets disponibles</string>
     <string name="widget_bind_failed">No se pudo agregar el widget</string>
-    <string name="widget_requires_default_launcher">Configure BetterLauncher como su iniciador predeterminado para agregar widgets</string>
+    <string name="widget_requires_default_launcher">Configure Garlic como su iniciador predeterminado para agregar widgets</string>
     <string name="home_icons_count">Iconos de aplicaciones favoritas</string>
     <string name="group">Grupo</string>
     <string name="drawer_groups">Grupos</string>
@@ -283,13 +283,13 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="autostart_settings">Permitir inicio automático</string>
     <string name="app_info_settings">Información y permisos de la app</string>
     <string name="navigation_settings">Navegación Xiaomi</string>
-    <string name="background_access_message">Activa solo el servicio de BetterLauncher en Accesibilidad de Android para bloquear con doble toque, limitar aplicaciones y usar los gestos de Xiaomi que elijas. Se reutiliza el permiso ya concedido. Si Android bloquea la activación, usa Permitir ajustes restringidos.\n\nSi las funciones dejan de funcionar, comprueba Sin restricciones en los ajustes de batería y el inicio automático en Xiaomi. Los indicadores de estado solo aparecen cuando el dispositivo permite una detección automática fiable; si no aparece ninguno, consulta el ajuste directamente en Android o en los ajustes del fabricante. Estas opciones no son necesarias para las funciones básicas del lanzador.</string>
+    <string name="background_access_message">Activa solo el servicio de Garlic en Accesibilidad de Android para bloquear con doble toque, limitar aplicaciones y usar los gestos de Xiaomi que elijas. Se reutiliza el permiso ya concedido. Si Android bloquea la activación, usa Permitir ajustes restringidos.\n\nSi las funciones dejan de funcionar, comprueba Sin restricciones en los ajustes de batería y el inicio automático en Xiaomi. Los indicadores de estado solo aparecen cuando el dispositivo permite una detección automática fiable; si no aparece ninguno, consulta el ajuste directamente en Android o en los ajustes del fabricante. Estas opciones no son necesarias para las funciones básicas del lanzador.</string>
     <string name="xiaomi_gestures">Gestos Xiaomi</string>
-    <string name="xiaomi_gestures_message">Navegación opcional para Xiaomi: desliza desde los lados para Atrás, desde abajo para Inicio, o hacia arriba con pausa para Recientes. Los gestos usan el mismo servicio de accesibilidad de BetterLauncher que el bloqueo y los límites de apps, con zonas táctiles y cambios de ventana. Reproduce localmente los toques no utilizados. No guarda ni transmite datos de accesibilidad. Solo con BetterLauncher predeterminado; se pausa al bloquear. Puede ralentizar los toques o interferir con apps. Mantén los tres botones hasta probarlo. Activa la opción. Si la accesibilidad de BetterLauncher ya está activada, no hace falta otro permiso; si no, abre los ajustes de accesibilidad de Android. Desactívalo aquí o en Accesibilidad. No restaura los gestos nativos; la batería puede detenerlo.</string>
+    <string name="xiaomi_gestures_message">Navegación opcional para Xiaomi: desliza desde los lados para Atrás, desde abajo para Inicio, o hacia arriba con pausa para Recientes. Los gestos usan el mismo servicio de accesibilidad de Garlic que el bloqueo y los límites de apps, con zonas táctiles y cambios de ventana. Reproduce localmente los toques no utilizados. No guarda ni transmite datos de accesibilidad. Solo con Garlic predeterminado; se pausa al bloquear. Puede ralentizar los toques o interferir con apps. Mantén los tres botones hasta probarlo. Activa la opción. Si la accesibilidad de Garlic ya está activada, no hace falta otro permiso; si no, abre los ajustes de accesibilidad de Android. Desactívalo aquí o en Accesibilidad. No restaura los gestos nativos; la batería puede detenerlo.</string>
     <string name="background_access_short">Guía de accesibilidad</string>
     <string name="accessibility_features">Servicio de accesibilidad</string>
     <string name="restricted_settings">Permitir ajustes restringidos</string>
-    <string name="restricted_settings_message">Android puede bloquear la accesibilidad de una app instalada por APK. Si confías en esta instalación, abre Información de la aplicación, el menú de tres puntos y Permitir ajustes restringidos. Confirma en el teléfono y después activa el servicio elegido. BetterLauncher no puede otorgarse este permiso del sistema.</string>
+    <string name="restricted_settings_message">Android puede bloquear la accesibilidad de una app instalada por APK. Si confías en esta instalación, abre Información de la aplicación, el menú de tres puntos y Permitir ajustes restringidos. Confirma en el teléfono y después activa el servicio elegido. Garlic no puede otorgarse este permiso del sistema.</string>
     <string name="xiaomi_gesture_help">Ayuda de gestos</string>
     <string name="setup_complete">Completado</string>
     <string name="setup_pending">Pendiente</string>
@@ -321,13 +321,13 @@ Para eliminarlo debe ser ≤ 2</string>
     <string name="font_casual">Informal</string>
     <string name="font_cursive">Cursiva</string>
     <string name="accessibility_disclosure_title">Servicio de accesibilidad</string>
-    <string name="accessibility_disclosure_message">BetterLauncher utiliza la API AccessibilityService de Android para el bloqueo de pantalla con doble toque y los límites de aplicaciones que configures, ambos opcionales.\n\nAccede a los nombres de paquete en primer plano y a los cambios de ventana para detectar cuándo se abre o cierra una app limitada, así como a la información de las vistas pulsadas para reconocer el gesto de bloqueo. Cuando una aplicación está en pausa, vuelve al inicio y muestra el tiempo restante. Los ajustes se guardan solo en tu dispositivo.\n\nLos datos de accesibilidad se procesan en tu dispositivo y no se envían a servidores ni se comparten con terceros. Puedes rechazarlo o desactivar el servicio en cualquier momento.\n\nLos gestos opcionales de Xiaomi usan este mismo servicio para ejecutar Atrás, Inicio y Recientes.</string>
+    <string name="accessibility_disclosure_message">Garlic utiliza la API AccessibilityService de Android para el bloqueo de pantalla con doble toque y los límites de aplicaciones que configures, ambos opcionales.\n\nAccede a los nombres de paquete en primer plano y a los cambios de ventana para detectar cuándo se abre o cierra una app limitada, así como a la información de las vistas pulsadas para reconocer el gesto de bloqueo. Cuando una aplicación está en pausa, vuelve al inicio y muestra el tiempo restante. Los ajustes se guardan solo en tu dispositivo.\n\nLos datos de accesibilidad se procesan en tu dispositivo y no se envían a servidores ni se comparten con terceros. Puedes rechazarlo o desactivar el servicio en cualquier momento.\n\nLos gestos opcionales de Xiaomi usan este mismo servicio para ejecutar Atrás, Inicio y Recientes.</string>
     <string name="accessibility_disclosure_accept">Acepto — abrir ajustes</string>
     <string name="accessibility_disclosure_decline">No, gracias</string>
-    <string name="gestures_accessibility_message">El doble toque para bloquear utiliza el servicio de accesibilidad de Android. Activarlo también permite a BetterLauncher aplicar las pausas de aplicaciones que elijas.\n\nAmbas funciones son opcionales. Antes de activarlo, BetterLauncher explica a qué accede el servicio y pide tu consentimiento.</string>
+    <string name="gestures_accessibility_message">El doble toque para bloquear utiliza el servicio de accesibilidad de Android. Activarlo también permite a Garlic aplicar las pausas de aplicaciones que elijas.\n\nAmbas funciones son opcionales. Antes de activarlo, Garlic explica a qué accede el servicio y pide tu consentimiento.</string>
     <string name="open_accessibility_settings">Abrir ajustes de accesibilidad</string>
     <string name="gesture_help_title">Ayuda con el doble toque para bloquear</string>
-    <string name="gesture_help_message">1. En Ajustes de Android → Accesibilidad → Aplicaciones descargadas, selecciona BetterLauncher y activa su servicio.\n\n2. Vuelve a BetterLauncher y activa Doble toque para bloquear en Gestos. Toca dos veces una zona vacía de la pantalla de inicio.\n\n3. Si Android indica un ajuste restringido para una instalación desde APK, abre Ajustes → Aplicaciones → BetterLauncher → Más opciones → Permitir ajustes restringidos y vuelve a intentarlo.\n\n4. Si el servicio se detiene tras reiniciar, comprueba que sigue activo y revisa las restricciones de batería.</string>
+    <string name="gesture_help_message">1. En Ajustes de Android → Accesibilidad → Aplicaciones descargadas, selecciona Garlic y activa su servicio.\n\n2. Vuelve a Garlic y activa Doble toque para bloquear en Gestos. Toca dos veces una zona vacía de la pantalla de inicio.\n\n3. Si Android indica un ajuste restringido para una instalación desde APK, abre Ajustes → Aplicaciones → Garlic → Más opciones → Permitir ajustes restringidos y vuelve a intentarlo.\n\n4. Si el servicio se detiene tras reiniciar, comprueba que sigue activo y revisa las restricciones de batería.</string>
     <string name="navigation_accessibility_required">Activa primero la accesibilidad en la Guía de accesibilidad.</string>
     <string name="settings_general">General</string>
     <string name="settings_collapse_section">Contraer %1$s</string>

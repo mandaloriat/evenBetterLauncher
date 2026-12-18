@@ -3,10 +3,10 @@
     <string name="app">App</string>
     <string name="set_as_default_launcher">Stel in als standaard launcher</string>
     <string name="set_as_default_launcher_u"><u>Stel in als standaard launcher</u></string>
-    <string name="set_as_default_launcher_first">Stel BetterLauncher eerst in als standaard</string>
+    <string name="set_as_default_launcher_first">Stel Garlic eerst in als standaard</string>
     <string name="app_text_color">Tekstkleur</string>
     <string name="double_tap_to_lock_screen">Dubbel tik om te vergrendelen</string>
-    <string name="admin_permission_message">BetterLauncher belooft de toestemming voor vergrendelingsscherm verantwoord te gebruiken. BetterLauncher verzamelt of deelt geen gegevens.</string>
+    <string name="admin_permission_message">Garlic belooft de toestemming voor vergrendelingsscherm verantwoord te gebruiken. Garlic verzamelt of deelt geen gegevens.</string>
     <string name="about">Over</string>
     <string name="off">Uit</string>
     <string name="on">Aan</string>
@@ -52,41 +52,41 @@
     <string name="welcome_to_olauncher_settings">Welkom bij de instellingen!
         \n\nOnthoud, als je vragen hebt, heeft onze Over-pagina het antwoord.</string>
     <string name="rate_us_message">Hoi, je zult dit bericht niet meer zien.
-        \n\nAls je BetterLauncher nuttig vindt, zou je dan een 5-sterren beoordeling willen achterlaten? Het zou veel voor ons betekenen. Dank je!</string>
-    <string name="share_message">We hebben je hulp nodig! We willen elke Android-gebruiker vertellen over de voordelen van BetterLauncher, maar we kunnen het niet alleen.
-         \n\nZou je BetterLauncher willen delen met je vrienden, familie en volgers? Dat zou heel behulpzaam zijn. Bedankt!</string>
+        \n\nAls je Garlic nuttig vindt, zou je dan een 5-sterren beoordeling willen achterlaten? Het zou veel voor ons betekenen. Dank je!</string>
+    <string name="share_message">We hebben je hulp nodig! We willen elke Android-gebruiker vertellen over de voordelen van Garlic, maar we kunnen het niet alleen.
+         \n\nZou je Garlic willen delen met je vrienden, familie en volgers? Dat zou heel behulpzaam zijn. Bedankt!</string>
     <!--    <string name="share_message">Your monthly reminder - you should use your phone, not the other way round. Stay strong. You\'re doing great!-->
-    <!--         \n\nIf you have a moment to spare, could you please share BetterLauncher with others? BetterLauncher needs people. More importantly, people need BetterLauncher.</string>-->
-    <string name="keyboard_message">Hoi, het toetsenbord is de snelste manier om apps te vinden en te starten in BetterLauncher. Mag ik je vragen dit nog een paar dagen ingeschakeld te laten en daarna te beslissen?
+    <!--         \n\nIf you have a moment to spare, could you please share Garlic with others? Garlic needs people. More importantly, people need Garlic.</string>-->
+    <string name="keyboard_message">Hoi, het toetsenbord is de snelste manier om apps te vinden en te starten in Garlic. Mag ik je vragen dit nog een paar dagen ingeschakeld te laten en daarna te beslissen?
         \n\nDe keuze is altijd aan jou.</string>
     <string name="digital_wellbeing_message">Als je tijdslimieten voor bepaalde apps wilt instellen, kan de Digital Wellbeing-functie van Android je daarbij helpen.
         \n\nZoek in de instellingen van je telefoon naar Digital Wellbeing en schakel het in.</string>
     <string name="app_usage_message">Om je schermtijd op het startscherm te tonen of te verbergen, geef of weiger de toestemming voor app-gebruik.
         \n\nOpmerking: er worden geen app-gebruiksgegevens verzameld. Alles wordt op je apparaat verwerkt.</string>
-    <string name="pro_message">BetterLauncher heeft ook een pro-versie genaamd Pro Launcher. Deze heeft extra functies zoals weer, widgets, lettertypen, mappen, AMOLED-achtergronden enz.
-        \n\nHet is ook de beste manier om de ontwikkelaars van BetterLauncher te steunen. Bekijk het eens!</string>
-    <string name="wallpaper_message">BetterLauncher biedt dagelijks mooie nieuwe achtergronden. Geef je startscherm iedere dag een frisse nieuwe look, gratis!
+    <string name="pro_message">Garlic heeft ook een pro-versie genaamd Pro Launcher. Deze heeft extra functies zoals weer, widgets, lettertypen, mappen, AMOLED-achtergronden enz.
+        \n\nHet is ook de beste manier om de ontwikkelaars van Garlic te steunen. Bekijk het eens!</string>
+    <string name="wallpaper_message">Garlic biedt dagelijks mooie nieuwe achtergronden. Geef je startscherm iedere dag een frisse nieuwe look, gratis!
         \n\nWil je het proberen?</string>
-    <string name="support_olauncher_for_free">Steun BetterLauncher gratis door onze Amazon-affiliatelink te gebruiken.</string>
+    <string name="support_olauncher_for_free">Steun Garlic gratis door onze Amazon-affiliatelink te gebruiken.</string>
     <string name="support_olauncher_message">Elke keer dat je iets koopt via onze link, ontvangen wij een kleine commissie. Bewaar de link en gebruik deze wanneer je online winkelt.\nDank je!</string>
     <string name="open">Link openen</string>
     <string name="copy">Kopiëren</string>
     <string name="close">Sluiten</string>
     <string name="not_now">Niet nu</string>
-    <string name="public_roadmap">Openbare roadmap van BetterLauncher</string>
+    <string name="public_roadmap">Openbare roadmap van Garlic</string>
     <string name="roadmap">Routekaart</string>
     <string name="date">Datum</string>
     <string name="date_only">Alleen datum</string>
     <string name="bottom_on">Onder: Aan</string>
     <string name="bottom_off">Onder: Uit</string>
-    <string name="please_set_olauncher_as_default_first">Stel BetterLauncher eerst in als standaard</string>
+    <string name="please_set_olauncher_as_default_first">Stel Garlic eerst in als standaard</string>
     <string name="affiliate">Affiliate</string>
     <string name="tip_start_typing_for_rename">Tip: Begin met typen om een app te hernoemen</string>
-    <string name="hidden_apps_message">Opmerking: Tik bovenaan deze instellingenpagina op \'BetterLauncher\' om je verborgen apps te vinden.\n\nMeer informatie is beschikbaar op onze Over-pagina.</string>
+    <string name="hidden_apps_message">Opmerking: Tik bovenaan deze instellingenpagina op \'Garlic\' om je verborgen apps te vinden.\n\nMeer informatie is beschikbaar op onze Over-pagina.</string>
     <string name="swipe_down_for">Veeg omlaag voor</string>
     <string name="search">Zoeken</string>
     <string name="notifications">Meldingen</string>
-    <string name="accessibility_disclosure">Schakel de toegankelijkheidsdienst van BetterLauncher in via de instellingen van je apparaat om de gebaren dubbel tikken om te vergrendelen of startknop voor recente apps te activeren.\n\nHoud er rekening mee dat deze service alleen wordt gebruikt voor deze gebaren. Onze toegankelijkheidsdienst verzamelt of deelt geen gegevens.</string>
+    <string name="accessibility_disclosure">Schakel de toegankelijkheidsdienst van Garlic in via de instellingen van je apparaat om de gebaren dubbel tikken om te vergrendelen of startknop voor recente apps te activeren.\n\nHoud er rekening mee dat deze service alleen wordt gebruikt voor deze gebaren. Onze toegankelijkheidsdienst verzamelt of deelt geen gegevens.</string>
     <string name="accept">Accepteren</string>
     <string name="permission">Toestemming</string>
     <string name="double_tap_lock">Dubbel tik om te vergrendelen</string>
@@ -99,7 +99,7 @@
     <string name="enabled">Ingeschakeld</string>
     <string name="disabled">Uitgeschakeld</string>
     <string name="please_turn_on_double_tap_to_unlock">Schakel dubbel tik om te vergrendelen in</string>
-    <string name="launcher_failed_to_lock_device">BetterLauncher kon het apparaat niet vergrendelen.\nControleer je app-instellingen.</string>
+    <string name="launcher_failed_to_lock_device">Garlic kon het apparaat niet vergrendelen.\nControleer je app-instellingen.</string>
     <string name="long_press_to_select_app">Lang indrukken om app te selecteren</string>
     <string name="unable_to_open_app">Kan app-info niet openen</string>
     <string name="copied">Gekopieerd</string>
@@ -113,7 +113,7 @@
     <string name="swipe_left_app_disabled">Veeg links-app uitgeschakeld</string>
     <string name="swipe_right_app_disabled">Veeg rechts-app uitgeschakeld</string>
     <string name="your_wallpaper_will_update_shortly">Je achtergrond wordt binnenkort bijgewerkt</string>
-    <string name="olauncher_is_not_default_launcher">BetterLauncher is niet de standaard launcher. Achtergrondupdate zal mislukken.</string>
+    <string name="olauncher_is_not_default_launcher">Garlic is niet de standaard launcher. Achtergrondupdate zal mislukken.</string>
     <string name="long_press_to_enable">Lang indrukken om in te schakelen</string>
     <string name="no_hidden_apps">Geen verborgen apps</string>
     <string name="hidden_apps">Verborgen apps</string>
@@ -124,7 +124,7 @@
     <string name="learn_more">Meer informatie</string>
     <string name="did_you_know">Wist je dat?</string>
     <string name="leave_a_review">Laat een recensie achter</string>
-    <string name="review_message">BetterLauncher is gratis en zal dat altijd blijven. Het heeft geen advertenties, verzamelt geen gegevens en vermindert je schermtijd, wat leidt tot een gezonder leven.\n\nWe hopen dat je ervan geniet. Vertel ons wat je ervan vindt.</string>
+    <string name="review_message">Garlic is gratis en zal dat altijd blijven. Het heeft geen advertenties, verzamelt geen gegevens en vermindert je schermtijd, wat leidt tot een gezonder leven.\n\nWe hopen dat je ervan geniet. Vertel ons wat je ervan vindt.</string>
     <string name="alignment_changed">Uitlijning gewijzigd ✅</string>
     <string name="home_screen">Startscherm</string>
     <string name="hey">Hoi</string>
@@ -159,7 +159,7 @@
     <string name="long_press_to_remove_widget">Druk lang om de widget te verwijderen</string>
     <string name="no_widgets_available">Geen widgets beschikbaar</string>
     <string name="widget_bind_failed">Kan widget niet toevoegen</string>
-    <string name="widget_requires_default_launcher">Stel BetterLauncher in als uw standaardopstartprogramma om widgets toe te voegen</string>
+    <string name="widget_requires_default_launcher">Stel Garlic in als uw standaardopstartprogramma om widgets toe te voegen</string>
     <string name="home_icons_count">Favoriete app-iconen</string>
     <string name="group">Groep</string>
     <string name="drawer_groups">Groepen</string>
@@ -282,13 +282,13 @@ Om te verwijderen moet dit ≤ 2 zijn</string>
     <string name="autostart_settings">Automatisch starten toestaan</string>
     <string name="app_info_settings">App-informatie en machtigingen</string>
     <string name="navigation_settings">Xiaomi-navigatie</string>
-    <string name="background_access_message">Schakel bij Android-toegankelijkheid alleen de BetterLauncher-service in voor vergrendelen met dubbeltikken, app-limieten en de Xiaomi-gebaren die je kiest. Een eerder verleende toestemming wordt opnieuw gebruikt. Als Android de activering blokkeert, sta je beperkte instellingen toe.\n\nWerken functies niet meer, controleer dan Onbeperkt bij de batterij-instellingen en Autostart op Xiaomi. Statusindicatoren verschijnen alleen als het apparaat betrouwbare automatische detectie ondersteunt. Ontbreekt een indicator, controleer de instelling dan rechtstreeks in Android of bij de fabrikant. Deze opties zijn niet nodig voor de basisfuncties van de launcher.</string>
+    <string name="background_access_message">Schakel bij Android-toegankelijkheid alleen de Garlic-service in voor vergrendelen met dubbeltikken, app-limieten en de Xiaomi-gebaren die je kiest. Een eerder verleende toestemming wordt opnieuw gebruikt. Als Android de activering blokkeert, sta je beperkte instellingen toe.\n\nWerken functies niet meer, controleer dan Onbeperkt bij de batterij-instellingen en Autostart op Xiaomi. Statusindicatoren verschijnen alleen als het apparaat betrouwbare automatische detectie ondersteunt. Ontbreekt een indicator, controleer de instelling dan rechtstreeks in Android of bij de fabrikant. Deze opties zijn niet nodig voor de basisfuncties van de launcher.</string>
     <string name="xiaomi_gestures">Xiaomi-gebaren</string>
-    <string name="xiaomi_gestures_message">Optionele Xiaomi-navigatie: veeg vanaf de zijkant voor Terug, vanaf onder voor Start, omhoog en vasthouden voor Recent. Gebaren gebruiken dezelfde BetterLauncher-toegankelijkheidsservice als schermvergrendeling en applimieten, met aanraakranden en vensterwisselingen. Ongebruikte aanrakingen worden lokaal herhaald. Geen toegankelijkheidsgegevens opgeslagen of verzonden. Alleen met BetterLauncher als standaard; pauze bij vergrendeling. Kan randaanrakingen vertragen of apps hinderen. Houd de drie knoppen tot alles getest is. Schakel de optie in. Als BetterLauncher-toegankelijkheid al aanstaat, is geen extra toestemming nodig; open anders de toegankelijkheidsinstellingen van Android. Hier of bij Toegankelijkheid uit te zetten. Geen originele Xiaomi-gebaren; batterijbeperkingen kunnen stoppen.</string>
+    <string name="xiaomi_gestures_message">Optionele Xiaomi-navigatie: veeg vanaf de zijkant voor Terug, vanaf onder voor Start, omhoog en vasthouden voor Recent. Gebaren gebruiken dezelfde Garlic-toegankelijkheidsservice als schermvergrendeling en applimieten, met aanraakranden en vensterwisselingen. Ongebruikte aanrakingen worden lokaal herhaald. Geen toegankelijkheidsgegevens opgeslagen of verzonden. Alleen met Garlic als standaard; pauze bij vergrendeling. Kan randaanrakingen vertragen of apps hinderen. Houd de drie knoppen tot alles getest is. Schakel de optie in. Als Garlic-toegankelijkheid al aanstaat, is geen extra toestemming nodig; open anders de toegankelijkheidsinstellingen van Android. Hier of bij Toegankelijkheid uit te zetten. Geen originele Xiaomi-gebaren; batterijbeperkingen kunnen stoppen.</string>
     <string name="background_access_short">Toegankelijkheidshulp</string>
     <string name="accessibility_features">Toegankelijkheidsservice</string>
     <string name="restricted_settings">Beperkte instellingen toestaan</string>
-    <string name="restricted_settings_message">Android kan toegankelijkheid blokkeren voor een via APK geïnstalleerde app. Vertrouw je deze installatie, open dan App-informatie, het menu met drie stippen en Beperkte instellingen toestaan. Bevestig op de telefoon en schakel daarna de gekozen service in. BetterLauncher kan zichzelf deze systeemmachtiging niet geven.</string>
+    <string name="restricted_settings_message">Android kan toegankelijkheid blokkeren voor een via APK geïnstalleerde app. Vertrouw je deze installatie, open dan App-informatie, het menu met drie stippen en Beperkte instellingen toestaan. Bevestig op de telefoon en schakel daarna de gekozen service in. Garlic kan zichzelf deze systeemmachtiging niet geven.</string>
     <string name="xiaomi_gesture_help">Hulp bij gebaren</string>
     <string name="setup_complete">Voltooid</string>
     <string name="setup_pending">Te doen</string>
@@ -324,13 +324,13 @@ Om te verwijderen moet dit ≤ 2 zijn</string>
     <string name="font_casual">Informeel</string>
     <string name="font_cursive">Cursief</string>
     <string name="accessibility_disclosure_title">Toegankelijkheidsservice</string>
-    <string name="accessibility_disclosure_message">BetterLauncher gebruikt de Android AccessibilityService-API voor optionele schermvergrendeling met dubbeltikken en door jou ingestelde app-limieten.\n\nHet gebruikt pakketnamen van apps op de voorgrond en vensterwijzigingen om te detecteren wanneer een beperkte app wordt geopend of gesloten, en informatie over aangetikte weergaven om het vergrendelgebaar te herkennen. Tijdens een afkoelperiode keert het terug naar het startscherm en toont de resterende tijd. Instellingen worden alleen op je apparaat opgeslagen.\n\nToegankelijkheidsgegevens worden lokaal op je apparaat verwerkt en niet verzonden of gedeeld met derden. Je kunt weigeren of de service op elk moment uitschakelen.\n\nOptionele Xiaomi-gebaren gebruiken dezelfde service voor Terug, Start en Recent.</string>
+    <string name="accessibility_disclosure_message">Garlic gebruikt de Android AccessibilityService-API voor optionele schermvergrendeling met dubbeltikken en door jou ingestelde app-limieten.\n\nHet gebruikt pakketnamen van apps op de voorgrond en vensterwijzigingen om te detecteren wanneer een beperkte app wordt geopend of gesloten, en informatie over aangetikte weergaven om het vergrendelgebaar te herkennen. Tijdens een afkoelperiode keert het terug naar het startscherm en toont de resterende tijd. Instellingen worden alleen op je apparaat opgeslagen.\n\nToegankelijkheidsgegevens worden lokaal op je apparaat verwerkt en niet verzonden of gedeeld met derden. Je kunt weigeren of de service op elk moment uitschakelen.\n\nOptionele Xiaomi-gebaren gebruiken dezelfde service voor Terug, Start en Recent.</string>
     <string name="accessibility_disclosure_accept">Ik ga akkoord — instellingen openen</string>
     <string name="accessibility_disclosure_decline">Nee, bedankt</string>
-    <string name="gestures_accessibility_message">Dubbel tikken om te vergrendelen gebruikt de toegankelijkheidsservice van Android. Hiermee kan BetterLauncher ook je gekozen app-pauzes toepassen.\n\nBeide functies zijn optioneel. Voor activering legt BetterLauncher uit waartoe de service toegang heeft en vraagt om je toestemming.</string>
+    <string name="gestures_accessibility_message">Dubbel tikken om te vergrendelen gebruikt de toegankelijkheidsservice van Android. Hiermee kan Garlic ook je gekozen app-pauzes toepassen.\n\nBeide functies zijn optioneel. Voor activering legt Garlic uit waartoe de service toegang heeft en vraagt om je toestemming.</string>
     <string name="open_accessibility_settings">Toegankelijkheidsinstellingen openen</string>
     <string name="gesture_help_title">Hulp bij dubbel tikken om te vergrendelen</string>
-    <string name="gesture_help_message">1. Selecteer in Android-instellingen → Toegankelijkheid → Gedownloade apps BetterLauncher en schakel de service in.\n\n2. Keer terug naar BetterLauncher en zet Dubbel tikken om te vergrendelen aan onder Gebaren. Tik dubbel op een leeg deel van het startscherm.\n\n3. Als Android een beperkte instelling meldt voor een APK-installatie, open dan Instellingen → Apps → BetterLauncher → Meer opties → Beperkte instellingen toestaan en probeer het opnieuw.\n\n4. Als de service stopt na opnieuw opstarten, controleer of deze nog is ingeschakeld en bekijk de batterijbeperkingen.</string>
+    <string name="gesture_help_message">1. Selecteer in Android-instellingen → Toegankelijkheid → Gedownloade apps Garlic en schakel de service in.\n\n2. Keer terug naar Garlic en zet Dubbel tikken om te vergrendelen aan onder Gebaren. Tik dubbel op een leeg deel van het startscherm.\n\n3. Als Android een beperkte instelling meldt voor een APK-installatie, open dan Instellingen → Apps → Garlic → Meer opties → Beperkte instellingen toestaan en probeer het opnieuw.\n\n4. Als de service stopt na opnieuw opstarten, controleer of deze nog is ingeschakeld en bekijk de batterijbeperkingen.</string>
     <string name="widget_search">Widgets zoeken</string>
     <string name="widget_search_empty">Geen overeenkomende widgets</string>
     <string name="widget_resize">Widgetgrootte wijzigen</string>

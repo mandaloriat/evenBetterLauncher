@@ -9,16 +9,16 @@
     <string name="cool">非常棒！</string>
     <string name="tip_start_typing_for_rename">提示：开始输入应用程序重命名选项</string>
     <string name="your_wallpaper_will_update_shortly">您的壁纸即将更新</string>
-    <string name="olauncher_is_not_default_launcher">BetterLauncher 不是默认启动器。 每日壁纸更新可能会失败。</string>
+    <string name="olauncher_is_not_default_launcher">Garlic 不是默认启动器。 每日壁纸更新可能会失败。</string>
     <string name="long_press_to_enable">长按即可启用</string>
     <string name="no_hidden_apps">没有隐藏的应用程序</string>
     <string name="hidden_apps">隐藏的应用程序</string>
-    <string name="hidden_apps_message">注意：点击此设置页面顶部的“BetterLauncher”即可找到隐藏的应用程序。
+    <string name="hidden_apps_message">注意：点击此设置页面顶部的“Garlic”即可找到隐藏的应用程序。
         \n\n更多详细信息请参阅下面的“关于”页面。</string>
     <string name="swipe_down_for">向下滑动查看</string>
     <string name="search">搜索</string>
     <string name="notifications">通知</string>
-    <string name="accessibility_disclosure">请在您设备的设置中打开 BetterLauncher 的辅助服务，以启用双击锁屏或主页键显示最近应用手势。
+    <string name="accessibility_disclosure">请在您设备的设置中打开 Garlic 的辅助服务，以启用双击锁屏或主页键显示最近应用手势。
         \n\n请注意，此服务仅用于这些手势。我们的辅助服务不会收集或共享任何数据。</string>
     <string name="accept">接受</string>
     <string name="permission">允许</string>
@@ -32,7 +32,7 @@
     <string name="enabled">启用</string>
     <string name="disabled">禁用</string>
     <string name="please_turn_on_double_tap_to_unlock">请打开双击以锁定</string>
-    <string name="launcher_failed_to_lock_device">BetterLauncher 无法锁定设备。 请检查您的应用程序设置。</string>
+    <string name="launcher_failed_to_lock_device">Garlic 无法锁定设备。 请检查您的应用程序设置。</string>
     <string name="long_press_to_select_app">长按选择应用程序</string>
     <string name="unable_to_open_app">无法打开应用程序信息</string>
     <string name="copied">已复制</string>
@@ -42,7 +42,7 @@
     <string name="adapter_hide">隐藏</string>
     <string name="app_text_color">文字颜色</string>
     <string name="double_tap_to_lock_screen">双击即可锁定</string>
-    <string name="admin_permission_message">BetterLauncher 承诺负责任地使用锁屏权限。 BetterLauncher 不收集或共享任何数据。</string>
+    <string name="admin_permission_message">Garlic 承诺负责任地使用锁屏权限。 Garlic 不收集或共享任何数据。</string>
     <string name="about">关于</string>
     <string name="off">否</string>
     <string name="on">是</string>
@@ -86,32 +86,32 @@
     <string name="welcome_to_olauncher_settings">欢迎来到设置！
         \n\n请记住，如果您有任何问题，我们的“关于”页面有答案。</string>
     <string name="rate_us_message">您好，您不会再看到此消息。
-        \n\n如果您喜欢 BetterLauncher，能给我们一个 5 星评价吗？ 它帮助我们提高排名并使我们高兴。 谢谢你！</string>
+        \n\n如果您喜欢 Garlic，能给我们一个 5 星评价吗？ 它帮助我们提高排名并使我们高兴。 谢谢你！</string>
     <string name="share_message">你好，我们需要你的帮助！去年我们的下载量突破了一百万次。今年我们希望再增加一百万，但我们无法单独做到这一点。
-        \n\n您能与您的朋友分享 BetterLauncher 吗？谢谢您，祝您有美好的一天！</string>
-    <string name="keyboard_message">您好，键盘是在 BetterLauncher 中查找和启动应用程序的最快方式。我们可以要求您再保留几天?
+        \n\n您能与您的朋友分享 Garlic 吗？谢谢您，祝您有美好的一天！</string>
+    <string name="keyboard_message">您好，键盘是在 Garlic 中查找和启动应用程序的最快方式。我们可以要求您再保留几天?
         \n\n然后再决定吗？选择权永远在你手中。</string>
     <string name="digital_wellbeing_message">如果您想为某些应用程序设置时间限制，Android 的数字健康功能可以帮助您做到这一点。
         \n\n请在手机设置中搜索数字健康并启用它。</string>
     <string name="app_usage_message">要在主屏幕上显示/隐藏您的屏幕时间，请允许或拒绝应用程序使用权限。
         \n\n注意：不收集应用程序使用数据。所有数据都在您的设备上处理。</string>
-    <string name="pro_message">BetterLauncher 还有一个名为 Pro Launcher 的专业版。它具有额外的功能，如天气、部件、字体、文件夹、AMOLED 壁纸等。
-        \n\n这也是支持 BetterLauncher 开发者的最佳方式。快来看看吧！</string>
-    <string name="wallpaper_message">BetterLauncher每天提供美丽的新壁纸。让你的主屏幕每天焕然一新，免费！
+    <string name="pro_message">Garlic 还有一个名为 Pro Launcher 的专业版。它具有额外的功能，如天气、部件、字体、文件夹、AMOLED 壁纸等。
+        \n\n这也是支持 Garlic 开发者的最佳方式。快来看看吧！</string>
+    <string name="wallpaper_message">Garlic每天提供美丽的新壁纸。让你的主屏幕每天焕然一新，免费！
         \n\n想试试吗？</string>
-    <string name="support_olauncher_for_free">使用我们的亚马逊附属链接免费支持 BetterLauncher。</string>
+    <string name="support_olauncher_for_free">使用我们的亚马逊附属链接免费支持 Garlic。</string>
     <string name="support_olauncher_message">每次您使用我们的链接购买商品时，我们都会获得少量佣金。请保存链接并在网上购物时使用它。 谢谢！</string>
     <string name="open">打开链接</string>
     <string name="copy">复制</string>
     <string name="close">关闭</string>
     <string name="not_now">暂时不要</string>
-    <string name="public_roadmap">BetterLauncher 公共路线图</string>
+    <string name="public_roadmap">Garlic 公共路线图</string>
     <string name="roadmap">路线图</string>
     <string name="date">日期</string>
     <string name="date_only">仅限日期</string>
     <string name="bottom_on">底部：打开</string>
     <string name="bottom_off">底部：关闭</string>
-    <string name="please_set_olauncher_as_default_first">请先将 BetterLauncher 设置为默认启动器</string>
+    <string name="please_set_olauncher_as_default_first">请先将 Garlic 设置为默认启动器</string>
     <string name="affiliate">联盟</string>
     <string name="app_not_found">找不到应用程序</string>
     <string name="unable_to_launch_app">无法启动应用程序</string>
@@ -125,7 +125,7 @@
     <string name="screen_time">屏幕时间</string>
     <string name="did_you_know">你可知道？</string>
     <string name="leave_a_review">发表评论</string>
-    <string name="review_message">BetterLauncher 现在并且永远是完全免费的。它没有广告。它不收集任何数据。最重要的是，它可以帮助您减少屏幕时间并过上更健康的数字生活。
+    <string name="review_message">Garlic 现在并且永远是完全免费的。它没有广告。它不收集任何数据。最重要的是，它可以帮助您减少屏幕时间并过上更健康的数字生活。
         \n\n我们相信切换到最小启动器是一个很好的决定。虽然我们显然有偏见，但我们希望您喜欢这次体验。请随时与我们分享您的想法！</string>
     <string name="alignment_changed">对齐已更改 ✅</string>
     <string name="home_screen">主屏幕</string>
@@ -161,7 +161,7 @@
     <string name="long_press_to_remove_widget">长按即可删除小部件</string>
     <string name="no_widgets_available">没有可用的小部件</string>
     <string name="widget_bind_failed">无法添加小部件</string>
-    <string name="widget_requires_default_launcher">将 BetterLauncher 设置为默认启动器以添加小部件</string>
+    <string name="widget_requires_default_launcher">将 Garlic 设置为默认启动器以添加小部件</string>
     <string name="home_icons_count">最喜欢的应用程序图标</string>
     <string name="group">团体</string>
     <string name="drawer_groups">分组</string>
@@ -284,13 +284,13 @@
     <string name="autostart_settings">允许自启动</string>
     <string name="app_info_settings">应用信息和权限</string>
     <string name="navigation_settings">小米导航</string>
-    <string name="background_access_message">如需双击锁屏、应用限制和你选择的 Xiaomi 手势，请仅在 Android 无障碍设置中启用 BetterLauncher 服务。已授予的权限会继续使用。如果 Android 阻止启用，请允许受限设置。\n\n如果功能停止工作，请在电池设置中检查“不受限制”，并在 Xiaomi 上检查自启动。只有设备支持可靠的自动检测时才会显示状态指示；若没有指示，请直接在 Android 或厂商设置中查看。使用启动器的基本功能不需要这些选项。</string>
+    <string name="background_access_message">如需双击锁屏、应用限制和你选择的 Xiaomi 手势，请仅在 Android 无障碍设置中启用 Garlic 服务。已授予的权限会继续使用。如果 Android 阻止启用，请允许受限设置。\n\n如果功能停止工作，请在电池设置中检查“不受限制”，并在 Xiaomi 上检查自启动。只有设备支持可靠的自动检测时才会显示状态指示；若没有指示，请直接在 Android 或厂商设置中查看。使用启动器的基本功能不需要这些选项。</string>
     <string name="xiaomi_gestures">小米手势</string>
-    <string name="xiaomi_gestures_message">小米专用的可选导航：从侧边滑动返回，从底部滑动回到主屏幕，向上滑动并停留打开最近任务。手势与锁屏和应用限制共用BetterLauncher无障碍服务，使用边缘触摸区域和窗口变化信号。未使用的触摸会在本机重放，不保存或传输无障碍数据。仅在BetterLauncher为默认启动器时运行，锁屏时暂停。边缘触摸可能变慢或与应用冲突。测试所有手势前请保留三个按钮。启用此选项。如果BetterLauncher无障碍服务已开启，无需再次授权；否则请打开Android无障碍设置。可在此处或无障碍设置中关闭。不会恢复小米原生手势，电池限制可能使其停止。</string>
+    <string name="xiaomi_gestures_message">小米专用的可选导航：从侧边滑动返回，从底部滑动回到主屏幕，向上滑动并停留打开最近任务。手势与锁屏和应用限制共用Garlic无障碍服务，使用边缘触摸区域和窗口变化信号。未使用的触摸会在本机重放，不保存或传输无障碍数据。仅在Garlic为默认启动器时运行，锁屏时暂停。边缘触摸可能变慢或与应用冲突。测试所有手势前请保留三个按钮。启用此选项。如果Garlic无障碍服务已开启，无需再次授权；否则请打开Android无障碍设置。可在此处或无障碍设置中关闭。不会恢复小米原生手势，电池限制可能使其停止。</string>
     <string name="background_access_short">无障碍指南</string>
     <string name="accessibility_features">无障碍服务</string>
     <string name="restricted_settings">允许受限设置</string>
-    <string name="restricted_settings_message">Android可能会阻止从APK安装的应用使用无障碍。如果你信任此安装，请打开应用信息，点击三点菜单并允许受限设置。在手机上确认后，再启用所选服务。BetterLauncher无法自行授予此系统权限。</string>
+    <string name="restricted_settings_message">Android可能会阻止从APK安装的应用使用无障碍。如果你信任此安装，请打开应用信息，点击三点菜单并允许受限设置。在手机上确认后，再启用所选服务。Garlic无法自行授予此系统权限。</string>
     <string name="xiaomi_gesture_help">手势帮助</string>
     <string name="setup_complete">已完成</string>
     <string name="setup_pending">待完成</string>
@@ -326,13 +326,13 @@
     <string name="font_casual">休闲体</string>
     <string name="font_cursive">手写体</string>
     <string name="accessibility_disclosure_title">无障碍服务</string>
-    <string name="accessibility_disclosure_message">BetterLauncher 使用 Android AccessibilityService API 实现可选的双击锁屏和您配置的应用限制。\n\n它会读取前台应用包名和窗口变化事件以检测受限应用的打开或关闭，并读取点击视图信息以识别锁屏手势。当所选应用处于冷却期时，会返回主屏幕并显示剩余时间。设置仅保存在您的设备上。\n\n无障碍数据仅在设备本地处理，不会发送到服务器或与第三方共享。您可以随时拒绝或在系统无障碍设置中停用该服务。\n\n可选的小米手势同样使用此服务执行返回、主屏幕和最近任务。</string>
+    <string name="accessibility_disclosure_message">Garlic 使用 Android AccessibilityService API 实现可选的双击锁屏和您配置的应用限制。\n\n它会读取前台应用包名和窗口变化事件以检测受限应用的打开或关闭，并读取点击视图信息以识别锁屏手势。当所选应用处于冷却期时，会返回主屏幕并显示剩余时间。设置仅保存在您的设备上。\n\n无障碍数据仅在设备本地处理，不会发送到服务器或与第三方共享。您可以随时拒绝或在系统无障碍设置中停用该服务。\n\n可选的小米手势同样使用此服务执行返回、主屏幕和最近任务。</string>
     <string name="accessibility_disclosure_accept">我同意 — 打开设置</string>
     <string name="accessibility_disclosure_decline">不用了，谢谢</string>
-    <string name="gestures_accessibility_message">双击锁屏使用 Android 无障碍服务。启用该服务后，BetterLauncher 也能执行您选择的应用冷却限制。\n\n这两项功能均为可选。在启用前，BetterLauncher 会说明服务访问的内容并征求您的同意。</string>
+    <string name="gestures_accessibility_message">双击锁屏使用 Android 无障碍服务。启用该服务后，Garlic 也能执行您选择的应用冷却限制。\n\n这两项功能均为可选。在启用前，Garlic 会说明服务访问的内容并征求您的同意。</string>
     <string name="open_accessibility_settings">打开无障碍设置</string>
     <string name="gesture_help_title">双击锁屏帮助</string>
-    <string name="gesture_help_message">1. 在 Android 设置 → 无障碍 → 已下载的应用 中选择 BetterLauncher 并开启服务。\n\n2. 返回 BetterLauncher，在“手势”下开启“双击锁屏”，然后双击主屏幕空白处。\n\n3. 如果 Android 提示 APK 安装存在受限设置，请打开 设置 → 应用 → BetterLauncher → 更多选项 → 允许受限设置，然后重试。\n\n4. 如果重启后服务停止，请检查服务是否仍处于开启状态，并排查电池限制。</string>
+    <string name="gesture_help_message">1. 在 Android 设置 → 无障碍 → 已下载的应用 中选择 Garlic 并开启服务。\n\n2. 返回 Garlic，在“手势”下开启“双击锁屏”，然后双击主屏幕空白处。\n\n3. 如果 Android 提示 APK 安装存在受限设置，请打开 设置 → 应用 → Garlic → 更多选项 → 允许受限设置，然后重试。\n\n4. 如果重启后服务停止，请检查服务是否仍处于开启状态，并排查电池限制。</string>
     <string name="widget_search">搜索小部件</string>
     <string name="widget_search_empty">没有匹配的小部件</string>
     <string name="widget_resize">调整小部件大小</string>

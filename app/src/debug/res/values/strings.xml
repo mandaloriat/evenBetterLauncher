@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Test builds install next to the official app: a name of their own keeps the two apart in the Home chooser. -->
-    <string name="app_name" translatable="false">BetterLauncher test</string>
+    <string name="app_name" translatable="false">Garlic test</string>
 </resources>

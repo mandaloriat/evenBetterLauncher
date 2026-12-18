@@ -1,4 +1,6 @@
-# <img src="docs/images/icon.png" alt="" height="36"> BetterLauncher
+# <img src="docs/images/icon.png" alt="" height="36"> Garlic
+
+Garlic is a fork of [BetterLauncher](https://github.com/pierspad/BetterLauncher) by pierspad, itself based on Olauncher. The links and badges below refer to the original project.
 
 [<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="180">](https://play.google.com/store/apps/details?id=com.pierspad.betterlauncher)
 [<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" width="180">](https://f-droid.org/packages/com.pierspad.betterlauncher/)

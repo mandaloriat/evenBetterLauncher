@@ -10,6 +10,7 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
+import android.os.Build
 import android.os.Bundle
 import android.util.Log
 import android.view.GestureDetector
@@ -220,8 +221,10 @@ class WidgetPagesFragment : Fragment() {
         hostViews[id]?.let { return it }
         // A widget whose app is gone, or whose work profile is paused, stays saved but is not shown.
         val info = manager.getAppWidgetInfo(id) ?: return null
+        // The application context, as on Home: the activity's inflater swaps framework views for
+        // AppCompat ones, which RemoteViews refuses ("Couldn't add widget").
         val view = try {
-            host.createView(requireContext(), id, info)
+            host.createView(requireContext().applicationContext, id, info)
         } catch (e: RuntimeException) {
             Log.w(TAG, "Could not create page widget $id", e)
             return null
@@ -344,6 +347,12 @@ class WidgetPagesFragment : Fragment() {
     private fun afterBound() {
         val info = manager.getAppWidgetInfo(pendingId) ?: return discardPending()
         val configure = info.configure ?: return placePending()
+        // A widget that marks its setup optional and reconfigurable can be placed straight away.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            val optional = AppWidgetProviderInfo.WIDGET_FEATURE_CONFIGURATION_OPTIONAL or
+                AppWidgetProviderInfo.WIDGET_FEATURE_RECONFIGURABLE
+            if (info.widgetFeatures and optional == optional) return placePending()
+        }
         try {
             configureLauncher.launch(Intent(AppWidgetManager.ACTION_APPWIDGET_CONFIGURE).apply {
                 component = configure

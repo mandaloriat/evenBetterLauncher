@@ -6,7 +6,7 @@
     <string name="set_as_default_launcher_first">Postavi kao zadani pokretač</string>
     <string name="app_text_color">Boja teksta</string>
     <string name="double_tap_to_lock_screen">Dvostruki dodir za zaključavanje</string>
-    <string name="admin_permission_message">BetterLauncher obećava da će odgovorno koristiti dozvolu za zaključavanje zaslona.</string>
+    <string name="admin_permission_message">Garlic obećava da će odgovorno koristiti dozvolu za zaključavanje zaslona.</string>
     <string name="about">Informacije</string>
     <string name="off">Isklj.</string>
     <string name="on">Uklj.</string>
@@ -52,35 +52,35 @@
     <string name="welcome_to_olauncher_settings">Dobrodošli u postavke!
         \n\nZapamtite, ako imate bilo kakvih pitanja, naša stranica O nama ima odgovor.</string>
     <string name="rate_us_message">Ovu poruku više nećeš vidjeti.
-        \n\nBok, ako uživaš u korištenju BetterLaunchera, možeš li nam dati recenziju s 5 zvijezdica? To nam donosi više korisnika i usrećuje nas.\nHvala ti i sretan ostatak dana!</string>
+        \n\nBok, ako uživaš u korištenju Garlica, možeš li nam dati recenziju s 5 zvijezdica? To nam donosi više korisnika i usrećuje nas.\nHvala ti i sretan ostatak dana!</string>
     <string name="share_message">Bok, trebamo tvoju pomoć! Prošle godine prešli smo milijun preuzimanja. Ove godine želimo doseći milijun više, ali ne možemo sami.
-        \n\nHoćete li, molim vas, biti ljubazni podijeliti BetterLauncher sa svojim prijateljima? Hvala i ugodan dan!</string>
-    <string name="keyboard_message">Bok, tipkovnica je najbrži način za pronalaženje i pokretanje aplikacija u BetterLauncheru. Možemo li vas zamoliti da to zadržite uključeno još nekoliko dana, a zatim odlučite?
+        \n\nHoćete li, molim vas, biti ljubazni podijeliti Garlic sa svojim prijateljima? Hvala i ugodan dan!</string>
+    <string name="keyboard_message">Bok, tipkovnica je najbrži način za pronalaženje i pokretanje aplikacija u Garlicu. Možemo li vas zamoliti da to zadržite uključeno još nekoliko dana, a zatim odlučite?
         \n\nIzbor je uvijek vaš.</string>
     <string name="digital_wellbeing_message">Ako želite postaviti vremenska ograničenja za određene aplikacije, značajka Digital Wellbeing na Androidu može vam pomoći u tome.
         \n\nPotražite Digital Wellbeing u postavkama telefona i omogućite ga.</string>
     <string name="app_usage_message">Da biste prikazali/sakrili vrijeme korištenja ekrana na početnom zaslonu, molimo dozvolite ili onemogućite dopuštenje korištenja aplikacije.
         \n\nNapomena: Ne prikupljaju se podaci o korištenju aplikacije. Sve se obrađuje na vašem uređaju.</string>
-    <string name="pro_message">BetterLauncher također ima pro verziju pod nazivom Pro Launcher. Ima dodatne značajke poput vremena, widgeta, fontova, mapa, AMOLED pozadina itd.
-        \n\nTo je također najbolji način da podržite programere BetterLauncher-a. Pogledajte!</string>
-    <string name="wallpaper_message">BetterLauncher nudi predivne nove pozadine svaki dan. Daj svom početnom ekranu svjež izgled svaki dan, besplatno!
+    <string name="pro_message">Garlic također ima pro verziju pod nazivom Pro Launcher. Ima dodatne značajke poput vremena, widgeta, fontova, mapa, AMOLED pozadina itd.
+        \n\nTo je također najbolji način da podržite programere Garlica. Pogledajte!</string>
+    <string name="wallpaper_message">Garlic nudi predivne nove pozadine svaki dan. Daj svom početnom ekranu svjež izgled svaki dan, besplatno!
         \n\nŽeliš li isprobati?</string>
-    <string name="support_olauncher_for_free">Besplatno podrži BetterLauncher korištenjem naše sponzorske poveznice za Amazon.</string>
+    <string name="support_olauncher_for_free">Besplatno podrži Garlic korištenjem naše sponzorske poveznice za Amazon.</string>
     <string name="support_olauncher_message">Svaki puta kada kupiš nešto pomoću naše poveznice, mi primimo malu naknadu. Molimo spremi poveznicu i koristi ju svaki puta kada kupuješ online.\nHvala ti!</string>
     <string name="open">Otvori poveznicu</string>
     <string name="copy">Kopiraj</string>
     <string name="close">Zatvori</string>
     <string name="not_now">Ne sad</string>
-    <string name="public_roadmap">Javni plan razvoja BetterLaunchera</string>
+    <string name="public_roadmap">Javni plan razvoja Garlica</string>
     <string name="roadmap">Plan razvoja</string>
     <string name="date">Datum</string>
     <string name="date_only">Samo datum</string>
     <string name="bottom_on">Dno: uklj.</string>
     <string name="bottom_off">Dno: isklj.</string>
-    <string name="please_set_olauncher_as_default_first">Prvo postavite BetterLauncher kao zadani pokretač</string>
+    <string name="please_set_olauncher_as_default_first">Prvo postavite Garlic kao zadani pokretač</string>
     <string name="affiliate">Sponzorstvo</string>
     <string name="tip_start_typing_for_rename">Savjet: počni pisati za opciju preimenovanja aplikacija</string>
-    <string name="hidden_apps_message">Pazi: Dodirni \'BetterLauncher\' na vrhu da pronađeš svoje skrivene aplikacije.\n\nViše detalja dostupno dolje na našoj stranici Informacije.</string>
+    <string name="hidden_apps_message">Pazi: Dodirni \'Garlic\' na vrhu da pronađeš svoje skrivene aplikacije.\n\nViše detalja dostupno dolje na našoj stranici Informacije.</string>
     <string name="swipe_down_for">Povuci prema dolje za</string>
     <string name="search">Pretraživanje</string>
     <string name="notifications">Obavijesti</string>
@@ -88,10 +88,10 @@
     <string name="did_you_know">Dali si znao?</string>
     <string name="screen_time">Vrijeme na ekranu</string>
     <string name="leave_a_review">Ostavite recenziju</string>
-    <string name="review_message">BetterLauncher jest i uvijek će biti potpuno besplatan. Nema reklama. Ne prikuplja podatke. Što je najvažnije, pomaže vam u smanjenju vremena koje provodite pred ekranom i živite zdravijim digitalnim životom.
+    <string name="review_message">Garlic jest i uvijek će biti potpuno besplatan. Nema reklama. Ne prikuplja podatke. Što je najvažnije, pomaže vam u smanjenju vremena koje provodite pred ekranom i živite zdravijim digitalnim životom.
         \n\nVjerujemo da je prelazak na minimalni launcher izvrsna odluka. Iako smo očito pristrani, nadamo se da uživate u iskustvu. Slobodno podijelite svoje misli s nama!</string>
 
-    <string name="accessibility_disclosure">Molimo vas da uključite BetterLauncherovu uslugu pristupa u postavkama vašeg uređaja kako biste omogućili geste dvostrukog dodira za zaključavanje ili tipke Početna za prikaz nedavnih aplikacija.\n\nImajte na umu da se ova usluga koristi samo za te geste. Naša usluga pristupa ne prikuplja niti dijeli bilo kakve podatke.</string>
+    <string name="accessibility_disclosure">Molimo vas da uključite Garlicovu uslugu pristupa u postavkama vašeg uređaja kako biste omogućili geste dvostrukog dodira za zaključavanje ili tipke Početna za prikaz nedavnih aplikacija.\n\nImajte na umu da se ova usluga koristi samo za te geste. Naša usluga pristupa ne prikuplja niti dijeli bilo kakve podatke.</string>
     <string name="accept">Prihvati</string>
     <string name="permission">Dozvola</string>
     <string name="double_tap_lock">Dvostruki dodir za zaključavanje</string>
@@ -104,7 +104,7 @@
     <string name="enabled">Omogućeno</string>
     <string name="disabled">Onemogućeno</string>
     <string name="please_turn_on_double_tap_to_unlock">Molimo vas da uključite dvostruki dodir za otključavanje</string>
-    <string name="launcher_failed_to_lock_device">BetterLauncher nije uspio zaključati uređaj.\nMolimo provjerite postavke aplikacije.</string>
+    <string name="launcher_failed_to_lock_device">Garlic nije uspio zaključati uređaj.\nMolimo provjerite postavke aplikacije.</string>
     <string name="long_press_to_select_app">Dugo pritisnite za odabir aplikacije</string>
     <string name="unable_to_open_app">Nije moguće otvoriti informacije o aplikaciji</string>
     <string name="copied">Kopirano</string>
@@ -118,7 +118,7 @@
     <string name="swipe_left_app_disabled">Povucite lijevo, aplikacija onemogućena</string>
     <string name="swipe_right_app_disabled">Povucite desno, aplikacija onemogućena</string>
     <string name="your_wallpaper_will_update_shortly">Vaša pozadina će se uskoro ažurirati</string>
-    <string name="olauncher_is_not_default_launcher">BetterLauncher nije zadani. Ažuriranje pozadine će ne uspjeti.</string>
+    <string name="olauncher_is_not_default_launcher">Garlic nije zadani. Ažuriranje pozadine će ne uspjeti.</string>
     <string name="long_press_to_enable">Dugo pritisnite za omogućavanje</string>
     <string name="no_hidden_apps">Nema skrivenih aplikacija</string>
     <string name="hidden_apps">Skrivene aplikacije</string>
@@ -159,7 +159,7 @@
     <string name="long_press_to_remove_widget">Dugo pritisnite za uklanjanje widgeta</string>
     <string name="no_widgets_available">Nema dostupnih widgeta</string>
     <string name="widget_bind_failed">Nije moguće dodati widget</string>
-    <string name="widget_requires_default_launcher">Postavite BetterLauncher kao zadani pokretač za dodavanje widgeta</string>
+    <string name="widget_requires_default_launcher">Postavite Garlic kao zadani pokretač za dodavanje widgeta</string>
     <string name="home_icons_count">Omiljene ikone aplikacija</string>
     <string name="group">Skupina</string>
     <string name="drawer_groups">Skupine</string>
@@ -282,13 +282,13 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="autostart_settings">Dopusti automatsko pokretanje</string>
     <string name="app_info_settings">Informacije i dozvole aplikacije</string>
     <string name="navigation_settings">Xiaomi navigacija</string>
-    <string name="background_access_message">U Androidovoj pristupačnosti uključi samo uslugu BetterLauncher za zaključavanje dvostrukim dodirom, ograničenja aplikacija i Xiaomi geste po izboru. Već dodijeljeno dopuštenje ponovno se upotrebljava. Ako Android blokira aktivaciju, odaberi Dopusti ograničene postavke.\n\nAko funkcije prestanu raditi, provjeri opciju Bez ograničenja u postavkama baterije i automatsko pokretanje na Xiaomi uređaju. Pokazatelji statusa prikazuju se samo ako uređaj omogućuje pouzdanu automatsku provjeru; ako se pokazatelj ne prikaže, postavku provjeri izravno u Androidu ili postavkama proizvođača. Te opcije nisu potrebne za osnovne funkcije pokretača.</string>
+    <string name="background_access_message">U Androidovoj pristupačnosti uključi samo uslugu Garlic za zaključavanje dvostrukim dodirom, ograničenja aplikacija i Xiaomi geste po izboru. Već dodijeljeno dopuštenje ponovno se upotrebljava. Ako Android blokira aktivaciju, odaberi Dopusti ograničene postavke.\n\nAko funkcije prestanu raditi, provjeri opciju Bez ograničenja u postavkama baterije i automatsko pokretanje na Xiaomi uređaju. Pokazatelji statusa prikazuju se samo ako uređaj omogućuje pouzdanu automatsku provjeru; ako se pokazatelj ne prikaže, postavku provjeri izravno u Androidu ili postavkama proizvođača. Te opcije nisu potrebne za osnovne funkcije pokretača.</string>
     <string name="xiaomi_gestures">Xiaomi geste</string>
-    <string name="xiaomi_gestures_message">Neobavezna Xiaomi navigacija: povucite sa strane za Natrag, odozdo za Početni zaslon, prema gore uz zadržavanje za Nedavne. Geste koriste istu uslugu pristupačnosti BetterLaunchera kao zaključavanje i ograničenja aplikacija, uz rubne dodire i promjene prozora. Neiskorištene dodire ponavlja lokalno. Ne sprema ni šalje podatke pristupačnosti. Samo uz zadani BetterLauncher; pauzira kad je zaslon zaključan. Može usporiti dodire ili ometati aplikacije. Zadržite tri tipke do testiranja. Uključite opciju. Ako je pristupačnost BetterLaunchera već uključena, nije potrebna dodatna dozvola; inače otvorite postavke pristupačnosti Androida. Isključite ovdje ili u Pristupačnosti. Ne vraća izvorne geste; baterija može zaustaviti uslugu.</string>
+    <string name="xiaomi_gestures_message">Neobavezna Xiaomi navigacija: povucite sa strane za Natrag, odozdo za Početni zaslon, prema gore uz zadržavanje za Nedavne. Geste koriste istu uslugu pristupačnosti Garlica kao zaključavanje i ograničenja aplikacija, uz rubne dodire i promjene prozora. Neiskorištene dodire ponavlja lokalno. Ne sprema ni šalje podatke pristupačnosti. Samo uz zadani Garlic; pauzira kad je zaslon zaključan. Može usporiti dodire ili ometati aplikacije. Zadržite tri tipke do testiranja. Uključite opciju. Ako je pristupačnost Garlica već uključena, nije potrebna dodatna dozvola; inače otvorite postavke pristupačnosti Androida. Isključite ovdje ili u Pristupačnosti. Ne vraća izvorne geste; baterija može zaustaviti uslugu.</string>
     <string name="background_access_short">Vodič za pristupačnost</string>
     <string name="accessibility_features">Usluga pristupačnosti</string>
     <string name="restricted_settings">Dopusti ograničene postavke</string>
-    <string name="restricted_settings_message">Android može blokirati pristupačnost aplikacije instalirane iz APK-a. Ako vjerujete instalaciji, otvorite Informacije o aplikaciji, izbornik s tri točke i Dopusti ograničene postavke. Potvrdite na telefonu pa uključite odabranu uslugu. BetterLauncher ne može sam sebi dodijeliti ovu dozvolu sustava.</string>
+    <string name="restricted_settings_message">Android može blokirati pristupačnost aplikacije instalirane iz APK-a. Ako vjerujete instalaciji, otvorite Informacije o aplikaciji, izbornik s tri točke i Dopusti ograničene postavke. Potvrdite na telefonu pa uključite odabranu uslugu. Garlic ne može sam sebi dodijeliti ovu dozvolu sustava.</string>
     <string name="xiaomi_gesture_help">Pomoć za geste</string>
     <string name="setup_complete">Dovršeno</string>
     <string name="setup_pending">Za napraviti</string>
@@ -324,13 +324,13 @@ Za uklanjanje mora biti ≤ 2</string>
     <string name="font_casual">Ležerno</string>
     <string name="font_cursive">Kurziv</string>
     <string name="accessibility_disclosure_title">Usluga pristupačnosti</string>
-    <string name="accessibility_disclosure_message">BetterLauncher koristi Android AccessibilityService API za neobavezno zaključavanje zaslona dvostrukim dodirom i ograničenja aplikacija koja podesite.\n\nPristupa nazivima paketa aktivnih aplikacija i promjenama prozora radi prepoznavanja otvaranja ili zatvaranja ograničene aplikacije te informacijama o dodirnutim prikazima radi prepoznavanja geste zaključavanja. Kada je aplikacija u pauzi, vraća se na početni zaslon i prikazuje preostalo vrijeme. Postavke se spremaju samo na vašem uređaju.\n\nPodaci o pristupačnosti obrađuju se lokalno i ne šalju se na poslužitelje niti dijele s trećim stranama. Uslugu možete odbiti ili bilo kada isključiti.\n\nNeobavezne Xiaomi geste koriste istu uslugu za Natrag, Početni zaslon i Nedavne.</string>
+    <string name="accessibility_disclosure_message">Garlic koristi Android AccessibilityService API za neobavezno zaključavanje zaslona dvostrukim dodirom i ograničenja aplikacija koja podesite.\n\nPristupa nazivima paketa aktivnih aplikacija i promjenama prozora radi prepoznavanja otvaranja ili zatvaranja ograničene aplikacije te informacijama o dodirnutim prikazima radi prepoznavanja geste zaključavanja. Kada je aplikacija u pauzi, vraća se na početni zaslon i prikazuje preostalo vrijeme. Postavke se spremaju samo na vašem uređaju.\n\nPodaci o pristupačnosti obrađuju se lokalno i ne šalju se na poslužitelje niti dijele s trećim stranama. Uslugu možete odbiti ili bilo kada isključiti.\n\nNeobavezne Xiaomi geste koriste istu uslugu za Natrag, Početni zaslon i Nedavne.</string>
     <string name="accessibility_disclosure_accept">Slažem se — otvori postavke</string>
     <string name="accessibility_disclosure_decline">Ne, hvala</string>
-    <string name="gestures_accessibility_message">Dvostruki dodir za zaključavanje koristi Androidovu uslugu pristupačnosti. Uključivanje usluge također omogućuje BetterLauncheru primjenu odabranih pauza za aplikacije.\n\nObje su značajke neobavezne. Prije aktivacije BetterLauncher objašnjava čemu usluga pristupa i traži vašu privolu.</string>
+    <string name="gestures_accessibility_message">Dvostruki dodir za zaključavanje koristi Androidovu uslugu pristupačnosti. Uključivanje usluge također omogućuje Garlicu primjenu odabranih pauza za aplikacije.\n\nObje su značajke neobavezne. Prije aktivacije Garlic objašnjava čemu usluga pristupa i traži vašu privolu.</string>
     <string name="open_accessibility_settings">Otvori postavke pristupačnosti</string>
     <string name="gesture_help_title">Pomoć za dvostruki dodir za zaključavanje</string>
-    <string name="gesture_help_message">1. U Postavkama Androida → Pristupačnost → Preuzete aplikacije odaberite BetterLauncher i uključite uslugu.\n\n2. Vratite se u BetterLauncher i uključite Dvostruki dodir za zaključavanje pod Gestama. Dvaput dodirnite prazno područje početnog zaslona.\n\n3. Ako Android prijavi ograničenu postavku za APK instalaciju, otvorite Postavke → Aplikacije → BetterLauncher → Više opcija → Dopusti ograničene postavke pa pokušajte ponovno.\n\n4. Ako se usluga zaustavi nakon ponovnog pokretanja, provjerite je li još uključena i pregledajte ograničenja baterije.</string>
+    <string name="gesture_help_message">1. U Postavkama Androida → Pristupačnost → Preuzete aplikacije odaberite Garlic i uključite uslugu.\n\n2. Vratite se u Garlic i uključite Dvostruki dodir za zaključavanje pod Gestama. Dvaput dodirnite prazno područje početnog zaslona.\n\n3. Ako Android prijavi ograničenu postavku za APK instalaciju, otvorite Postavke → Aplikacije → Garlic → Više opcija → Dopusti ograničene postavke pa pokušajte ponovno.\n\n4. Ako se usluga zaustavi nakon ponovnog pokretanja, provjerite je li još uključena i pregledajte ograničenja baterije.</string>
     <string name="widget_search">Pretraži widgete</string>
     <string name="widget_search_empty">Nema odgovarajućih widgeta</string>
     <string name="widget_resize">Promijeni veličinu widgeta</string>

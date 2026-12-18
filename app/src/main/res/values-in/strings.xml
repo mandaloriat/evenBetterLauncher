@@ -6,7 +6,7 @@
     <string name="set_as_default_launcher_first">Tetapkan sebagai peluncur default</string>
     <string name="app_text_color">Warna teks</string>
     <string name="double_tap_to_lock_screen">Ketuk dua kali untuk mengunci</string>
-    <string name="admin_permission_message">BetterLauncher berjanji untuk menggunakan izin layar kunci secara bertanggung jawab. BetterLauncher tidak mengumpulkan atau membagikan data apa pun.</string>
+    <string name="admin_permission_message">Garlic berjanji untuk menggunakan izin layar kunci secara bertanggung jawab. Garlic tidak mengumpulkan atau membagikan data apa pun.</string>
     <string name="about">Tentang</string>
     <string name="off">Mati</string>
     <string name="on">Nyala</string>
@@ -53,38 +53,38 @@
     <string name="welcome_to_olauncher_settings">Selamat datang di pengaturan!
         \n\nIngat, jika Anda memiliki pertanyaan, halaman Tentang kami memiliki jawabannya.</string>
     <string name="rate_us_message">Hai, Anda tidak akan melihat pesan ini lagi.
-        \n\nJika Anda menyukai BetterLauncher, bisakah Anda memberi kami peringkat bintang 5? Ini membantu kami meningkatkan peringkat kami dan membuat kami bahagia. Terima kasih!</string>
+        \n\nJika Anda menyukai Garlic, bisakah Anda memberi kami peringkat bintang 5? Ini membantu kami meningkatkan peringkat kami dan membuat kami bahagia. Terima kasih!</string>
     <string name="share_message">Hai, kami membutuhkan bantuan Anda! Tahun lalu kami melampaui satu juta unduhan. Tahun ini kami ingin menjangkau satu juta orang lagi tetapi kami tidak dapat melakukannya sendiri.
-        \n\nMaukah Anda berbaik hati membagikan BetterLauncher kepada teman-teman Anda? Terima kasih dan semoga harimu menyenangkan!</string>
-    <string name="keyboard_message">Hai, keyboard adalah cara tercepat untuk menemukan dan meluncurkan aplikasi di BetterLauncher. Bisakah kami meminta Anda untuk mengaktifkannya selama beberapa hari lagi dan kemudian memutuskan?           Pilihan selalu menjadi milik Anda.</string>
+        \n\nMaukah Anda berbaik hati membagikan Garlic kepada teman-teman Anda? Terima kasih dan semoga harimu menyenangkan!</string>
+    <string name="keyboard_message">Hai, keyboard adalah cara tercepat untuk menemukan dan meluncurkan aplikasi di Garlic. Bisakah kami meminta Anda untuk mengaktifkannya selama beberapa hari lagi dan kemudian memutuskan?           Pilihan selalu menjadi milik Anda.</string>
     <string name="digital_wellbeing_message">Jika Anda ingin menetapkan batas waktu untuk aplikasi tertentu, fitur Digital Wellbeing Android dapat membantu Anda melakukannya.
         \n\nSilakan cari Digital Wellbeing di pengaturan ponsel Anda dan aktifkan.</string>
     <string name="app_usage_message">Untuk menampilkan/menyembunyikan waktu layar di layar utama, izinkan atau tolak izin penggunaan aplikasi.
         \n\nCatatan: Tidak ada data penggunaan aplikasi yang dikumpulkan. Semua diproses di perangkat Anda.</string>
-    <string name="pro_message">BetterLauncher juga memiliki versi pro yang disebut Pro Launcher. Ini memiliki fitur tambahan seperti cuaca, widget, font, folder, wallpaper AMOLED, dan banyak lagi.
-        \n\nIni juga merupakan cara terbaik untuk mendukung pengembang BetterLauncher. Cek it out!</string>
-    <string name="wallpaper_message">BetterLauncher menawarkan wallpaper baru yang indah setiap hari. Berikan tampilan baru pada layar utama Anda setiap hari, secara gratis!
+    <string name="pro_message">Garlic juga memiliki versi pro yang disebut Pro Launcher. Ini memiliki fitur tambahan seperti cuaca, widget, font, folder, wallpaper AMOLED, dan banyak lagi.
+        \n\nIni juga merupakan cara terbaik untuk mendukung pengembang Garlic. Cek it out!</string>
+    <string name="wallpaper_message">Garlic menawarkan wallpaper baru yang indah setiap hari. Berikan tampilan baru pada layar utama Anda setiap hari, secara gratis!
         \n\nIngin mencobanya?</string>
-    <string name="support_olauncher_for_free">Dukung BetterLauncher secara gratis dengan menggunakan tautan afiliasi Amazon kami.</string>
+    <string name="support_olauncher_for_free">Dukung Garlic secara gratis dengan menggunakan tautan afiliasi Amazon kami.</string>
     <string name="support_olauncher_message">Setiap kali Anda membeli sesuatu menggunakan tautan kami, kami mendapat komisi kecil. Harap simpan tautan dan gunakan setiap kali Anda berbelanja online.\nTerima kasih!</string>
     <string name="open">Buka tautan</string>
     <string name="copy">Salin</string>
     <string name="close">Tutup</string>
     <string name="not_now">Tidak sekarang</string>
-    <string name="public_roadmap">Peta jalan publik BetterLauncher</string>
+    <string name="public_roadmap">Peta jalan publik Garlic</string>
     <string name="roadmap">Peta jalan</string>
     <string name="date">Tanggal</string>
     <string name="date_only">Tanggal saja</string>
     <string name="bottom_on">Bawah: Nyala</string>
     <string name="bottom_off">Bawah: Mati</string>
-    <string name="please_set_olauncher_as_default_first">Silakan atur BetterLauncher sebagai peluncur default Anda terlebih dahulu</string>
+    <string name="please_set_olauncher_as_default_first">Silakan atur Garlic sebagai peluncur default Anda terlebih dahulu</string>
     <string name="affiliate">Afiliasi</string>
     <string name="tip_start_typing_for_rename">Tip: Mulailah mengetik untuk opsi RENAME aplikasi</string>
-    <string name="hidden_apps_message">Catatan: Ketuk \'BetterLauncher\' di bagian atas halaman Pengaturan ini untuk menemukan aplikasi tersembunyi Anda.\n\nRincian lebih lanjut tersedia di halaman Tentang kami di bawah ini.</string>
+    <string name="hidden_apps_message">Catatan: Ketuk \'Garlic\' di bagian atas halaman Pengaturan ini untuk menemukan aplikasi tersembunyi Anda.\n\nRincian lebih lanjut tersedia di halaman Tentang kami di bawah ini.</string>
     <string name="swipe_down_for">Geser ke bawah untuk</string>
     <string name="search">Cari</string>
     <string name="notifications">Notifikasi</string>
-    <string name="accessibility_disclosure">Harap aktifkan layanan aksesibilitas BetterLauncher di pengaturan perangkat Anda untuk mengaktifkan gerakan ketuk dua kali untuk mengunci atau tombol beranda untuk aplikasi terbaru.\n\nHarap perhatikan bahwa layanan ini hanya digunakan untuk gerakan-gerakan ini. Layanan aksesibilitas kami tidak mengumpulkan atau membagikan data apa pun.</string>
+    <string name="accessibility_disclosure">Harap aktifkan layanan aksesibilitas Garlic di pengaturan perangkat Anda untuk mengaktifkan gerakan ketuk dua kali untuk mengunci atau tombol beranda untuk aplikasi terbaru.\n\nHarap perhatikan bahwa layanan ini hanya digunakan untuk gerakan-gerakan ini. Layanan aksesibilitas kami tidak mengumpulkan atau membagikan data apa pun.</string>
     <string name="accept">Terima</string>
     <string name="permission">Izin</string>
     <string name="double_tap_lock">Ketuk dua kali untuk mengunci</string>
@@ -97,7 +97,7 @@
     <string name="enabled">Diaktifkan</string>
     <string name="disabled">Dinonaktifkan</string>
     <string name="please_turn_on_double_tap_to_unlock">Harap aktifkan ketuk dua kali untuk mengunci</string>
-    <string name="launcher_failed_to_lock_device">BetterLauncher gagal mengunci perangkat.\nSilakan periksa pengaturan aplikasi Anda.</string>
+    <string name="launcher_failed_to_lock_device">Garlic gagal mengunci perangkat.\nSilakan periksa pengaturan aplikasi Anda.</string>
     <string name="long_press_to_select_app">Tekan lama untuk memilih aplikasi</string>
     <string name="unable_to_open_app">Tidak dapat membuka info aplikasi</string>
     <string name="copied">Disalin</string>
@@ -111,7 +111,7 @@
     <string name="swipe_left_app_disabled">Aplikasi geser ke kiri dinonaktifkan</string>
     <string name="swipe_right_app_disabled">Aplikasi geser ke kanan dinonaktifkan</string>
     <string name="your_wallpaper_will_update_shortly">Wallpaper Anda akan segera diperbarui</string>
-    <string name="olauncher_is_not_default_launcher">BetterLauncher bukan peluncur default.\nPembaruan wallpaper harian mungkin gagal.</string>
+    <string name="olauncher_is_not_default_launcher">Garlic bukan peluncur default.\nPembaruan wallpaper harian mungkin gagal.</string>
     <string name="long_press_to_enable">Tekan lama untuk mengaktifkan</string>
     <string name="no_hidden_apps">Aplikasi tersembunyi tidak ada</string>
     <string name="hidden_apps">Aplikasi tersembunyi</string>
@@ -122,7 +122,7 @@
     <string name="screen_time">Waktu layar</string>
     <string name="did_you_know">Tahukah kamu?</string>
     <string name="leave_a_review">Tinggalkan ulasan</string>
-    <string name="review_message">BetterLauncher sepenuhnya gratis dan akan selalu gratis. Tidak ada iklan. Tidak mengumpulkan data pribadi. Yang terpenting, ini membantu Anda mengurangi waktu pemakaian perangkat dan menjalani kehidupan digital yang lebih sehat.
+    <string name="review_message">Garlic sepenuhnya gratis dan akan selalu gratis. Tidak ada iklan. Tidak mengumpulkan data pribadi. Yang terpenting, ini membantu Anda mengurangi waktu pemakaian perangkat dan menjalani kehidupan digital yang lebih sehat.
         \n\nKami percaya bahwa beralih ke peluncur minimal adalah keputusan yang sangat baik. Meskipun kami jelas-jelas bias, kami harap Anda menikmati pengalaman ini. Jangan ragu untuk berbagi pemikiran Anda dengan kami!</string>
     <string name="alignment_changed">Penyelarasan diubah ✅</string>
     <string name="home_screen">Layar beranda</string>
@@ -158,7 +158,7 @@
     <string name="long_press_to_remove_widget">Tekan lama untuk menghapus widget</string>
     <string name="no_widgets_available">Tidak ada widget yang tersedia</string>
     <string name="widget_bind_failed">Tidak dapat menambahkan widget</string>
-    <string name="widget_requires_default_launcher">Tetapkan BetterLauncher sebagai peluncur default Anda untuk menambahkan widget</string>
+    <string name="widget_requires_default_launcher">Tetapkan Garlic sebagai peluncur default Anda untuk menambahkan widget</string>
     <string name="home_icons_count">Ikon aplikasi favorit</string>
     <string name="group">Kelompok</string>
     <string name="drawer_groups">Kelompok</string>
@@ -281,13 +281,13 @@ Untuk menghapus harus ≤ 2</string>
     <string name="autostart_settings">Izinkan mulai otomatis</string>
     <string name="app_info_settings">Info dan izin aplikasi</string>
     <string name="navigation_settings">Navigasi Xiaomi</string>
-    <string name="background_access_message">Aktifkan hanya layanan BetterLauncher di Aksesibilitas Android untuk mengunci dengan ketuk dua kali, membatasi aplikasi, dan memakai gestur Xiaomi pilihan Anda. Izin yang sudah diberikan akan digunakan kembali. Jika Android memblokir aktivasi, izinkan setelan terbatas.\n\nJika fitur berhenti berfungsi, periksa opsi Tanpa batas di setelan baterai dan Autostart di Xiaomi. Indikator status hanya muncul jika perangkat mendukung deteksi otomatis yang andal; jika tidak ada indikator, periksa setelan langsung di Android atau setelan produsen. Opsi ini tidak diperlukan untuk fungsi dasar launcher.</string>
+    <string name="background_access_message">Aktifkan hanya layanan Garlic di Aksesibilitas Android untuk mengunci dengan ketuk dua kali, membatasi aplikasi, dan memakai gestur Xiaomi pilihan Anda. Izin yang sudah diberikan akan digunakan kembali. Jika Android memblokir aktivasi, izinkan setelan terbatas.\n\nJika fitur berhenti berfungsi, periksa opsi Tanpa batas di setelan baterai dan Autostart di Xiaomi. Indikator status hanya muncul jika perangkat mendukung deteksi otomatis yang andal; jika tidak ada indikator, periksa setelan langsung di Android atau setelan produsen. Opsi ini tidak diperlukan untuk fungsi dasar launcher.</string>
     <string name="xiaomi_gestures">Gestur Xiaomi</string>
-    <string name="xiaomi_gestures_message">Navigasi opsional Xiaomi: usap dari samping untuk Kembali, bawah untuk Beranda, ke atas dan tahan untuk Terbaru. Gestur memakai layanan aksesibilitas BetterLauncher yang sama dengan penguncian layar dan batas aplikasi, dengan area sentuh tepi dan perubahan jendela. Sentuhan tak terpakai diputar ulang secara lokal. Tidak menyimpan atau mengirim data aksesibilitas. Hanya saat BetterLauncher menjadi default; dijeda saat layar terkunci. Dapat memperlambat sentuhan atau mengganggu aplikasi. Pertahankan tiga tombol sampai diuji. Aktifkan opsi. Jika aksesibilitas BetterLauncher sudah aktif, izin tambahan tidak diperlukan; jika belum, buka setelan aksesibilitas Android. Matikan di sini atau Aksesibilitas. Bukan gestur bawaan; batasan baterai bisa menghentikannya.</string>
+    <string name="xiaomi_gestures_message">Navigasi opsional Xiaomi: usap dari samping untuk Kembali, bawah untuk Beranda, ke atas dan tahan untuk Terbaru. Gestur memakai layanan aksesibilitas Garlic yang sama dengan penguncian layar dan batas aplikasi, dengan area sentuh tepi dan perubahan jendela. Sentuhan tak terpakai diputar ulang secara lokal. Tidak menyimpan atau mengirim data aksesibilitas. Hanya saat Garlic menjadi default; dijeda saat layar terkunci. Dapat memperlambat sentuhan atau mengganggu aplikasi. Pertahankan tiga tombol sampai diuji. Aktifkan opsi. Jika aksesibilitas Garlic sudah aktif, izin tambahan tidak diperlukan; jika belum, buka setelan aksesibilitas Android. Matikan di sini atau Aksesibilitas. Bukan gestur bawaan; batasan baterai bisa menghentikannya.</string>
     <string name="background_access_short">Panduan aksesibilitas</string>
     <string name="accessibility_features">Layanan aksesibilitas</string>
     <string name="restricted_settings">Izinkan setelan terbatas</string>
-    <string name="restricted_settings_message">Android dapat memblokir aksesibilitas aplikasi yang dipasang dari APK. Jika mempercayai pemasangan ini, buka Info aplikasi, menu tiga titik, lalu Izinkan setelan terbatas. Konfirmasikan di ponsel lalu aktifkan layanan pilihan. BetterLauncher tidak dapat memberikan izin sistem ini kepada dirinya sendiri.</string>
+    <string name="restricted_settings_message">Android dapat memblokir aksesibilitas aplikasi yang dipasang dari APK. Jika mempercayai pemasangan ini, buka Info aplikasi, menu tiga titik, lalu Izinkan setelan terbatas. Konfirmasikan di ponsel lalu aktifkan layanan pilihan. Garlic tidak dapat memberikan izin sistem ini kepada dirinya sendiri.</string>
     <string name="xiaomi_gesture_help">Bantuan gestur</string>
     <string name="setup_complete">Selesai</string>
     <string name="setup_pending">Perlu dilakukan</string>
@@ -323,13 +323,13 @@ Untuk menghapus harus ≤ 2</string>
     <string name="font_casual">Kasual</string>
     <string name="font_cursive">Kursif</string>
     <string name="accessibility_disclosure_title">Layanan aksesibilitas</string>
-    <string name="accessibility_disclosure_message">BetterLauncher menggunakan API AccessibilityService Android untuk penguncian layar ketuk dua kali dan batas aplikasi yang Anda atur, keduanya opsional.\n\nLayanan ini mengakses nama paket aplikasi latar depan dan perubahan jendela untuk mendeteksi saat aplikasi yang dibatasi dibuka atau ditutup, serta informasi tampilan yang diketuk untuk mengenali gestur kunci layar. Saat aplikasi dalam masa jeda, layar kembali ke beranda dan menampilkan sisa waktu. Pengaturan disimpan hanya di perangkat Anda.\n\nData aksesibilitas diproses di perangkat Anda dan tidak dikirim ke server atau dibagikan kepada pihak ketiga. Anda dapat menolak atau menonaktifkan layanan kapan saja.\n\nGestur Xiaomi opsional menggunakan layanan yang sama untuk Kembali, Beranda, dan Terbaru.</string>
+    <string name="accessibility_disclosure_message">Garlic menggunakan API AccessibilityService Android untuk penguncian layar ketuk dua kali dan batas aplikasi yang Anda atur, keduanya opsional.\n\nLayanan ini mengakses nama paket aplikasi latar depan dan perubahan jendela untuk mendeteksi saat aplikasi yang dibatasi dibuka atau ditutup, serta informasi tampilan yang diketuk untuk mengenali gestur kunci layar. Saat aplikasi dalam masa jeda, layar kembali ke beranda dan menampilkan sisa waktu. Pengaturan disimpan hanya di perangkat Anda.\n\nData aksesibilitas diproses di perangkat Anda dan tidak dikirim ke server atau dibagikan kepada pihak ketiga. Anda dapat menolak atau menonaktifkan layanan kapan saja.\n\nGestur Xiaomi opsional menggunakan layanan yang sama untuk Kembali, Beranda, dan Terbaru.</string>
     <string name="accessibility_disclosure_accept">Saya setuju — buka setelan</string>
     <string name="accessibility_disclosure_decline">Tidak, terima kasih</string>
-    <string name="gestures_accessibility_message">Ketuk dua kali untuk mengunci menggunakan layanan aksesibilitas Android. Mengaktifkan layanan ini juga memungkinkan BetterLauncher menerapkan jeda aplikasi yang Anda pilih.\n\nKedua fitur ini opsional. Sebelum diaktifkan, BetterLauncher menjelaskan data yang diakses layanan dan meminta persetujuan Anda.</string>
+    <string name="gestures_accessibility_message">Ketuk dua kali untuk mengunci menggunakan layanan aksesibilitas Android. Mengaktifkan layanan ini juga memungkinkan Garlic menerapkan jeda aplikasi yang Anda pilih.\n\nKedua fitur ini opsional. Sebelum diaktifkan, Garlic menjelaskan data yang diakses layanan dan meminta persetujuan Anda.</string>
     <string name="open_accessibility_settings">Buka setelan aksesibilitas</string>
     <string name="gesture_help_title">Bantuan ketuk dua kali untuk mengunci</string>
-    <string name="gesture_help_message">1. Di Setelan Android → Aksesibilitas → Aplikasi terunduh, pilih BetterLauncher dan aktifkan layanannya.\n\n2. Kembali ke BetterLauncher dan aktifkan Ketuk dua kali untuk mengunci di bagian Gestur. Ketuk dua kali area kosong di layar Beranda.\n\n3. Jika Android melaporkan setelan terbatas untuk instalasi APK, buka Setelan → Aplikasi → BetterLauncher → Opsi lainnya → Izinkan setelan terbatas, lalu coba lagi.\n\n4. Jika layanan berhenti setelah mulai ulang, pastikan masih aktif dan periksa pembatasan baterai.</string>
+    <string name="gesture_help_message">1. Di Setelan Android → Aksesibilitas → Aplikasi terunduh, pilih Garlic dan aktifkan layanannya.\n\n2. Kembali ke Garlic dan aktifkan Ketuk dua kali untuk mengunci di bagian Gestur. Ketuk dua kali area kosong di layar Beranda.\n\n3. Jika Android melaporkan setelan terbatas untuk instalasi APK, buka Setelan → Aplikasi → Garlic → Opsi lainnya → Izinkan setelan terbatas, lalu coba lagi.\n\n4. Jika layanan berhenti setelah mulai ulang, pastikan masih aktif dan periksa pembatasan baterai.</string>
     <string name="widget_search">Cari widget</string>
     <string name="widget_search_empty">Tidak ada widget yang cocok</string>
     <string name="widget_resize">Ubah ukuran widget</string>

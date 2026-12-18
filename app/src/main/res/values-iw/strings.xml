@@ -1,11 +1,11 @@
 <resources>
     <string name="app">יישום</string>
     <string name="set_as_default_launcher">הגדרה בתור משגר ברירת המחדל</string>
-    <string name="set_as_default_launcher_u">הגדר תחילה את BetterLauncher כברירת מחדל</string>
-    <string name="set_as_default_launcher_first"><u>הגדר תחילה את BetterLauncher כברירת מחדל</u></string>
+    <string name="set_as_default_launcher_u">הגדר תחילה את Garlic כברירת מחדל</string>
+    <string name="set_as_default_launcher_first"><u>הגדר תחילה את Garlic כברירת מחדל</u></string>
     <string name="app_text_color">צבע הטקסט</string>
     <string name="double_tap_to_lock_screen">נעילת המסך בהקשה כפולה</string>
-    <string name="admin_permission_message">יישום BetterLauncher ישתמש בהרשאה של נעילת המסך באופן מתון. יישום BetterLauncher אינו אוסף או משתף נתונים כלל.</string>
+    <string name="admin_permission_message">יישום Garlic ישתמש בהרשאה של נעילת המסך באופן מתון. יישום Garlic אינו אוסף או משתף נתונים כלל.</string>
     <string name="about">מידע כללי</string>
     <string name="off">כבוי</string>
     <string name="on">מופעל</string>
@@ -51,32 +51,32 @@
     <string name="welcome_to_olauncher_settings">למטה מופיע קישור לעמוד "מידע כללי", ובו אפשר למצוא תשובות לכל השאלות. לא לשכוח :)
         \n\nThank you.</string>
     <string name="rate_us_message">היי, לא נציג לך הודעה זו בשנית.
-        \n\nאם כיף לך להשתמש ב־BetterLauncher, האם נוכל בבקשה לקבל ממך דירוג של 5 כוכבים? זה יעזור לנו להתקדם בדירוג ויעשה לנו טוב על הלב. תודה מראש!</string>
+        \n\nאם כיף לך להשתמש ב־Garlic, האם נוכל בבקשה לקבל ממך דירוג של 5 כוכבים? זה יעזור לנו להתקדם בדירוג ויעשה לנו טוב על הלב. תודה מראש!</string>
     <string name="share_message">שלום, יש לנו משימה ענקית! אנחנו רוצים להגיע למיליון הורדות לפני סוף שנת 2023, ואנו זקוקים לעזרתך.
-        \n\nהיית רוצה אולי לספר לחברים שלך על BetterLauncher? זה יכול לסייע לנו מאוד. תודה רבה!</string>
-    <string name="keyboard_message">היי, יותר מהיר למצוא ולפתוח יישומים ב־BetterLauncher בעזרת ההקלדה. אולי בכל זאת היית רוצה להשאיר את ההגדרה הזאת ולתת לה עוד הזדמנות?
+        \n\nהיית רוצה אולי לספר לחברים שלך על Garlic? זה יכול לסייע לנו מאוד. תודה רבה!</string>
+    <string name="keyboard_message">היי, יותר מהיר למצוא ולפתוח יישומים ב־Garlic בעזרת ההקלדה. אולי בכל זאת היית רוצה להשאיר את ההגדרה הזאת ולתת לה עוד הזדמנות?
         \n\nThe choice is always yours.</string>
-    <string name="wallpaper_message">BetterLauncher מציע טפטים חדשים ויפים מדי יום. תנו למסך הבית שלכם מראה חדש ורענן בכל יום, בחינם! רוצים לנסות?</string>
-    <string name="support_olauncher_for_free">אפשר לתמוך ב־BetterLauncher מבלי לשלם שקל, בעזרת שימוש בקישור ה־Amazon affiliate שלנו.</string>
+    <string name="wallpaper_message">Garlic מציע טפטים חדשים ויפים מדי יום. תנו למסך הבית שלכם מראה חדש ורענן בכל יום, בחינם! רוצים לנסות?</string>
+    <string name="support_olauncher_for_free">אפשר לתמוך ב־Garlic מבלי לשלם שקל, בעזרת שימוש בקישור ה־Amazon affiliate שלנו.</string>
     <string name="support_olauncher_message">על כל רכישה שתבוצע דרך הקישור שלנו אנחנו נקבל עמלה קטנה. נשמח אם תשמרו את הקישור ותשתמשו בו בקניות מהאינטרנט.\nתודה רבה!</string>
     <string name="open">פתיחת קישור</string>
     <string name="copy">העתקה</string>
     <string name="close">סגירה</string>
     <string name="not_now">לא כעת</string>
-    <string name="public_roadmap">מפת הדרכים הציבורית של BetterLauncher</string>
+    <string name="public_roadmap">מפת הדרכים הציבורית של Garlic</string>
     <string name="roadmap">Roadmap</string>
     <string name="date">תאריך</string>
     <string name="date_only">תאריך בלבד</string>
     <string name="bottom_on">הצגה למטה: מופעל</string>
     <string name="bottom_off">הצגה למטה: כבוי</string>
-    <string name="please_set_olauncher_as_default_first">ראשית, נא להגדיר את BetterLauncher בתור ברירת המחדל למסך בית.</string>
+    <string name="please_set_olauncher_as_default_first">ראשית, נא להגדיר את Garlic בתור ברירת המחדל למסך בית.</string>
     <string name="affiliate">Affiliate</string>
     <string name="tip_start_typing_for_rename">עצה: אפשר להתחיל להקליד בשביל להגיע לאפשרות לשינוי שם של יישומים</string>
-    <string name="hidden_apps_message">הערה: בשביל להגיע ליישומים המוסתרים, יש ללחוץ על הכיתוב \'BetterLauncher\' שנמצא בראש עמוד ההגדרות.\n\nפרטים נוספים אפשר למצוא בעמוד ה"מידע כללי" שלנו למטה.</string>
+    <string name="hidden_apps_message">הערה: בשביל להגיע ליישומים המוסתרים, יש ללחוץ על הכיתוב \'Garlic\' שנמצא בראש עמוד ההגדרות.\n\nפרטים נוספים אפשר למצוא בעמוד ה"מידע כללי" שלנו למטה.</string>
     <string name="swipe_down_for">פעולה בעת החלקה למטה</string>
     <string name="search">חיפוש</string>
     <string name="notifications">התראות</string>
-    <string name="accessibility_disclosure">נא להפעיל את שירות הנגישות של BetterLauncher בהגדרות המכשיר שלך כדי להפעיל את מחוות הנעילה בהקשה כפולה או לחצן הבית לאפליקציות אחרונות.\n\nשימו לב ששירות זה משמש רק למחוות אלה. שירות הנגישות שלנו אינו אוסף או משתף נתונים כלשהם.</string>
+    <string name="accessibility_disclosure">נא להפעיל את שירות הנגישות של Garlic בהגדרות המכשיר שלך כדי להפעיל את מחוות הנעילה בהקשה כפולה או לחצן הבית לאפליקציות אחרונות.\n\nשימו לב ששירות זה משמש רק למחוות אלה. שירות הנגישות שלנו אינו אוסף או משתף נתונים כלשהם.</string>
     <string name="accept">הסכמה</string>
     <string name="permission">הרשאה</string>
     <string name="double_tap_lock">לחיצה כפולה לנעילת המסך</string>
@@ -89,7 +89,7 @@
     <string name="enabled">מופעל</string>
     <string name="disabled">מושבת</string>
     <string name="please_turn_on_double_tap_to_unlock">נא להפעיל את מחוות ההקשה הכפולה בשביל לצורך הנעילה</string>
-    <string name="launcher_failed_to_lock_device">ל־BetterLauncher אין אפשרות לנעול את המסך.\nנא לבדוק את הגדרות היישום.</string>
+    <string name="launcher_failed_to_lock_device">ל־Garlic אין אפשרות לנעול את המסך.\nנא לבדוק את הגדרות היישום.</string>
     <string name="long_press_to_select_app">לבחירת יישום יש ללחוץ לחיצה ארוכה</string>
     <string name="unable_to_open_app">אין אפשרות לפתוח את המידע על היישום</string>
     <string name="copied">הועתק ללוח</string>
@@ -103,7 +103,7 @@
     <string name="swipe_left_app_disabled">פתיחת היישום בהחלקה שמאלה כבויה</string>
     <string name="swipe_right_app_disabled">פתיחת היישום בהחלקה ימינה כבויה</string>
     <string name="your_wallpaper_will_update_shortly">הרקע שלך תכף יתעדכן</string>
-    <string name="olauncher_is_not_default_launcher">יישום BetterLauncher לא מוגדר בתור ברירת מחדל.\nייתכן שעדכון הרקע היומי לא יצליח.</string>
+    <string name="olauncher_is_not_default_launcher">יישום Garlic לא מוגדר בתור ברירת מחדל.\nייתכן שעדכון הרקע היומי לא יצליח.</string>
     <string name="long_press_to_enable">לחיצה ארוכה להפעלה</string>
     <string name="no_hidden_apps">אין יישומים מוסתרים</string>
     <string name="hidden_apps">אפליקציות מוסתרות</string>
@@ -118,12 +118,12 @@
     <string name="learn_more">למדו עוד</string>
     <string name="did_you_know">האם ידעת?</string>
     <string name="leave_a_review">השאירו ביקורת</string>
-    <string name="review_message">‏BetterLauncher חינמית ותמיד תהיה. אין בה פרסומות, היא אינה אוספת נתונים, והיא מפחיתה את זמן המסך שלכם – מה שמוביל לחיים בריאים יותר.</string>
+    <string name="review_message">‏Garlic חינמית ותמיד תהיה. אין בה פרסומות, היא אינה אוספת נתונים, והיא מפחיתה את זמן המסך שלכם – מה שמוביל לחיים בריאים יותר.</string>
     <string name="alignment_changed">היישור השתנה ✅</string>
     <string name="home_screen">מסך הבית</string>
     <string name="digital_wellbeing_message">אם ברצונך להגדיר מגבלות זמן עבור אפליקציות מסוימות, תכונת Digital Wellbeing של אנדרואיד יכולה לעזור לך לעשות זאת. חפש את Digital Wellbeing בהגדרות הטלפון שלך והפעל אותה.</string>
     <string name="app_usage_message">כדי להציג/להסתיר את זמן המסך שלך במסך הבית, אנא אפשר או בטל את הרשאת השימוש באפליקציה. הערה: לא נאספים נתוני שימוש באפליקציה. הכל מעובד במכשיר שלך.</string>
-    <string name="pro_message">ל-BetterLauncher יש גם גרסת Pro בשם Pro Launcher. יש לה תכונות נוספות כמו מזג אוויר, ווידג\'טים, גופנים, תיקיות, טפטים של AMOLED וכן הלאה. זוהי גם הדרך הטובה ביותר לתמוך במפתחי BetterLauncher. תבדקו!</string>
+    <string name="pro_message">ל-Garlic יש גם גרסת Pro בשם Pro Launcher. יש לה תכונות נוספות כמו מזג אוויר, ווידג\'טים, גופנים, תיקיות, טפטים של AMOLED וכן הלאה. זוהי גם הדרך הטובה ביותר לתמוך במפתחי Garlic. תבדקו!</string>
     <string name="notification_bar">שורת ההתראות</string>
 
     <string name="layout_positioning">פריסה ומיצוב</string>
@@ -152,7 +152,7 @@
     <string name="long_press_to_remove_widget">לחץ לחיצה ארוכה כדי להסיר את הווידג\'ט</string>
     <string name="no_widgets_available">אין ווידג\'טים זמינים</string>
     <string name="widget_bind_failed">לא ניתן להוסיף ווידג\'ט</string>
-    <string name="widget_requires_default_launcher">הגדר את BetterLauncher כמפעיל ברירת המחדל שלך להוספת ווידג\'טים</string>
+    <string name="widget_requires_default_launcher">הגדר את Garlic כמפעיל ברירת המחדל שלך להוספת ווידג\'טים</string>
     <string name="home_icons_count">סמלי אפליקציה מועדפים</string>
     <string name="group">קְבוּצָה</string>
     <string name="drawer_groups">קבוצות</string>
@@ -275,13 +275,13 @@
     <string name="autostart_settings">אפשר הפעלה אוטומטית</string>
     <string name="app_info_settings">פרטי היישום והרשאות</string>
     <string name="navigation_settings">ניווט Xiaomi</string>
-    <string name="background_access_message">הפעל בהגדרות הנגישות של Android רק את השירות של BetterLauncher לצורך נעילה בהקשה כפולה, הגבלות אפליקציות ומחוות Xiaomi שתבחר. נעשה שימוש חוזר בהרשאה שכבר ניתנה. אם Android חוסם את ההפעלה, השתמש באפשרות לאפשר הגדרות מוגבלות.\n\nאם תכונות מפסיקות לפעול, בדוק את האפשרות ללא הגבלה בהגדרות הסוללה ואת ההפעלה האוטומטית ב-Xiaomi. מחווני מצב מופיעים רק כשהמכשיר מאפשר זיהוי אוטומטי אמין; אם לא מופיע מחוון, בדוק את ההגדרה ישירות ב-Android או בהגדרות היצרן. האפשרויות האלה אינן נחוצות לתכונות הבסיסיות של המשגר.</string>
+    <string name="background_access_message">הפעל בהגדרות הנגישות של Android רק את השירות של Garlic לצורך נעילה בהקשה כפולה, הגבלות אפליקציות ומחוות Xiaomi שתבחר. נעשה שימוש חוזר בהרשאה שכבר ניתנה. אם Android חוסם את ההפעלה, השתמש באפשרות לאפשר הגדרות מוגבלות.\n\nאם תכונות מפסיקות לפעול, בדוק את האפשרות ללא הגבלה בהגדרות הסוללה ואת ההפעלה האוטומטית ב-Xiaomi. מחווני מצב מופיעים רק כשהמכשיר מאפשר זיהוי אוטומטי אמין; אם לא מופיע מחוון, בדוק את ההגדרה ישירות ב-Android או בהגדרות היצרן. האפשרויות האלה אינן נחוצות לתכונות הבסיסיות של המשגר.</string>
     <string name="xiaomi_gestures">מחוות Xiaomi</string>
-    <string name="xiaomi_gestures_message">ניווט אופציונלי ל-Xiaomi: החלקה מהצד לחזרה, מלמטה לבית, למעלה והחזקה ליישומים אחרונים. המחוות משתמשות באותו שירות נגישות של BetterLauncher כמו נעילת המסך והגבלות היישומים, עם אזורי מגע בקצוות ושינויי חלונות. נגיעות שלא שימשו למחווה משוחזרות מקומית. נתוני נגישות אינם נשמרים או נשלחים. פועל רק כש-BetterLauncher הוא ברירת המחדל ומושהה בנעילה. עלול להאט נגיעות או להתנגש ביישומים. השאירו שלושה כפתורים עד לבדיקת כל המחוות. הפעילו את האפשרות. אם הנגישות של BetterLauncher כבר פעילה, אין צורך בהרשאה נוספת; אחרת פתחו את הגדרות הנגישות של Android. ניתן לכבות כאן או בנגישות. אינו משחזר מחוות מקוריות; מגבלות סוללה עלולות לעצור אותו.</string>
+    <string name="xiaomi_gestures_message">ניווט אופציונלי ל-Xiaomi: החלקה מהצד לחזרה, מלמטה לבית, למעלה והחזקה ליישומים אחרונים. המחוות משתמשות באותו שירות נגישות של Garlic כמו נעילת המסך והגבלות היישומים, עם אזורי מגע בקצוות ושינויי חלונות. נגיעות שלא שימשו למחווה משוחזרות מקומית. נתוני נגישות אינם נשמרים או נשלחים. פועל רק כש-Garlic הוא ברירת המחדל ומושהה בנעילה. עלול להאט נגיעות או להתנגש ביישומים. השאירו שלושה כפתורים עד לבדיקת כל המחוות. הפעילו את האפשרות. אם הנגישות של Garlic כבר פעילה, אין צורך בהרשאה נוספת; אחרת פתחו את הגדרות הנגישות של Android. ניתן לכבות כאן או בנגישות. אינו משחזר מחוות מקוריות; מגבלות סוללה עלולות לעצור אותו.</string>
     <string name="background_access_short">מדריך נגישות</string>
     <string name="accessibility_features">שירות נגישות</string>
     <string name="restricted_settings">אפשר הגדרות מוגבלות</string>
-    <string name="restricted_settings_message">Android עשוי לחסום נגישות ליישום שהותקן מ-APK. אם ההתקנה מהימנה, פתחו את פרטי היישום, תפריט שלוש הנקודות ואפשרו הגדרות מוגבלות. אשרו בטלפון ואז הפעילו את השירות שנבחר. BetterLauncher אינו יכול להעניק לעצמו הרשאת מערכת זו.</string>
+    <string name="restricted_settings_message">Android עשוי לחסום נגישות ליישום שהותקן מ-APK. אם ההתקנה מהימנה, פתחו את פרטי היישום, תפריט שלוש הנקודות ואפשרו הגדרות מוגבלות. אשרו בטלפון ואז הפעילו את השירות שנבחר. Garlic אינו יכול להעניק לעצמו הרשאת מערכת זו.</string>
     <string name="xiaomi_gesture_help">עזרה במחוות</string>
     <string name="setup_complete">הושלם</string>
     <string name="setup_pending">לביצוע</string>
@@ -317,13 +317,13 @@
     <string name="font_casual">יומיומי</string>
     <string name="font_cursive">מחובר</string>
     <string name="accessibility_disclosure_title">שירות נגישות</string>
-    <string name="accessibility_disclosure_message">BetterLauncher משתמש ב-API של AccessibilityService ב-Android לנעילת מסך בהקשה כפולה ולהגבלות יישומים שאתם מגדירים, שניהם אופציונליים.\n\nהוא ניגש לשמות חבילות בקדמת המסך ולאירועי החלפת חלון כדי לזהות פתיחה או סגירה של יישום מוגבל, ולמידע על תצוגות שנלחצו כדי לזהות את מחוות הנעילה. כאשר יישום נמצא בהשהיה, הוא חוזר למסך הבית ומציג את הזמן שנותר. ההגדרות נשמרות על המכשיר בלבד.\n\nנתוני הנגישות מעובדים על המכשיר ואינם נשלחים לשרתים או משותפים עם צדדים שלישיים. ניתן לסרב או להשבית את השירות בכל עת.\n\nמחוות Xiaomi אופציונליות משתמשות באותו שירות לביצוע חזרה, בית ואחרונים.</string>
+    <string name="accessibility_disclosure_message">Garlic משתמש ב-API של AccessibilityService ב-Android לנעילת מסך בהקשה כפולה ולהגבלות יישומים שאתם מגדירים, שניהם אופציונליים.\n\nהוא ניגש לשמות חבילות בקדמת המסך ולאירועי החלפת חלון כדי לזהות פתיחה או סגירה של יישום מוגבל, ולמידע על תצוגות שנלחצו כדי לזהות את מחוות הנעילה. כאשר יישום נמצא בהשהיה, הוא חוזר למסך הבית ומציג את הזמן שנותר. ההגדרות נשמרות על המכשיר בלבד.\n\nנתוני הנגישות מעובדים על המכשיר ואינם נשלחים לשרתים או משותפים עם צדדים שלישיים. ניתן לסרב או להשבית את השירות בכל עת.\n\nמחוות Xiaomi אופציונליות משתמשות באותו שירות לביצוע חזרה, בית ואחרונים.</string>
     <string name="accessibility_disclosure_accept">אני מסכים/ה — פתח הגדרות</string>
     <string name="accessibility_disclosure_decline">לא תודה</string>
-    <string name="gestures_accessibility_message">הקשה כפולה לנעילה משתמשת בשירות הנגישות של Android. הפעלת השירות מאפשרת ל-BetterLauncher גם לאכוף את זמני ההמתנה שבחרתם.\n\nשתי התכונות אופציונליות. לפני ההפעלה, BetterLauncher מסביר לאילו נתונים השירות ניגש ומבקש את הסכמתכם.</string>
+    <string name="gestures_accessibility_message">הקשה כפולה לנעילה משתמשת בשירות הנגישות של Android. הפעלת השירות מאפשרת ל-Garlic גם לאכוף את זמני ההמתנה שבחרתם.\n\nשתי התכונות אופציונליות. לפני ההפעלה, Garlic מסביר לאילו נתונים השירות ניגש ומבקש את הסכמתכם.</string>
     <string name="open_accessibility_settings">פתח הגדרות נגישות</string>
     <string name="gesture_help_title">עזרה בהקשה כפולה לנעילה</string>
-    <string name="gesture_help_message">1. בהגדרות Android → נגישות → יישומים שהורדו, בחרו ב-BetterLauncher והפעילו את השירות.\n\n2. חזרו ל-BetterLauncher והפעילו הקשה כפולה לנעילה תחת מחוות. הקישו פעמיים באזור ריק במסך הבית.\n\n3. אם Android מדווח על הגדרה מוגבלת להתקנת APK, פתחו הגדרות → יישומים → BetterLauncher → אפשרויות נוספות → אפשר הגדרות מוגבלות, ונסו שוב.\n\n4. אם השירות מפסיק לאחר הפעלה מחדש, בדקו שהוא עדיין פעיל ובדקו הגבלות סוללה.</string>
+    <string name="gesture_help_message">1. בהגדרות Android → נגישות → יישומים שהורדו, בחרו ב-Garlic והפעילו את השירות.\n\n2. חזרו ל-Garlic והפעילו הקשה כפולה לנעילה תחת מחוות. הקישו פעמיים באזור ריק במסך הבית.\n\n3. אם Android מדווח על הגדרה מוגבלת להתקנת APK, פתחו הגדרות → יישומים → Garlic → אפשרויות נוספות → אפשר הגדרות מוגבלות, ונסו שוב.\n\n4. אם השירות מפסיק לאחר הפעלה מחדש, בדקו שהוא עדיין פעיל ובדקו הגבלות סוללה.</string>
     <string name="widget_search">חיפוש יישומונים</string>
     <string name="widget_search_empty">לא נמצאו יישומונים מתאימים</string>
     <string name="widget_resize">שינוי גודל יישומון</string>

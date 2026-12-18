@@ -6,7 +6,7 @@
     <string name="set_as_default_launcher_first">Beállítás alapértelmezett indítóként</string>
     <string name="app_text_color">Szövegszín</string>
     <string name="double_tap_to_lock_screen">Dupla koppintás a képernyő lezárásához</string>
-    <string name="admin_permission_message">Az BetterLauncher vállalja, hogy felelősségteljesen használja a képernyő lezárásához szükséges engedélyt. Az BetterLauncher nem gyűjt vagy oszt meg semmilyen adatot.</string>
+    <string name="admin_permission_message">A Garlic vállalja, hogy felelősségteljesen használja a képernyő lezárásához szükséges engedélyt. A Garlic nem gyűjt vagy oszt meg semmilyen adatot.</string>
     <string name="about">Névjegy</string>
     <string name="off">Ki</string>
     <string name="on">Be</string>
@@ -52,20 +52,20 @@
     <string name="welcome_to_olauncher_settings">Üdvözöljük a beállításokban!
         \n\nNe feledje, ha bármilyen kérdése van, az „Rólunk” oldalunk tartalmazza a választ.</string>
     <string name="rate_us_message">Üdv, ezt az üzenetet nem fogja újra látni.
-        \n\nHa tetszik az BetterLauncher, kérjük, adjon nekünk 5 csillagos értékelést! Ez segít javítani a helyezésünket, és nagyon boldoggá tesz minket. Köszönjük!</string>
+        \n\nHa tetszik a Garlic, kérjük, adjon nekünk 5 csillagos értékelést! Ez segít javítani a helyezésünket, és nagyon boldoggá tesz minket. Köszönjük!</string>
     <string name="share_message">A segítségére van szükségünk! Tavaly átléptük az egymillió letöltést. Idén egy millióval többet szeretnénk elérni, de egyedül nem tudjuk megtenni.
-        \n\nAz BetterLauncher-nek emberekre van szüksége, az embereknek pedig az BetterLauncher-re. Köszönettel vennénk, ha megosztaná másokkal is az BetterLaunchert!</string>
+        \n\nA Garlic-nak emberekre van szüksége, az embereknek pedig a Garlic-ra. Köszönettel vennénk, ha megosztaná másokkal is a Garlic-ot!</string>
     <!--    <string name="share_message">Az Ön havi emlékeztetője - használja Ön a telefonját, és ne a telefonja Önt! Csak így tovább! Nagyszerűen csinálja!-->
-    <!--        \n\nHa van egy kis ideje, kérjük, ossza meg másokkal is az BetterLauncher-t. Az BetterLauncher-nek szüksége van emberekre. De ami még fontosabb, az embereknek szüksége van az BetterLauncher-re..</string>-->
-    <string name="keyboard_message">Üdvözöljük! A billentyűzet a leggyorsabb módja az alkalmazások megtalálásához és elindításához az BetterLauncherben. Megkérhetjük, hogy hagyja bekapcsolva még néhány napig, és utána döntsön?
+    <!--        \n\nHa van egy kis ideje, kérjük, ossza meg másokkal is a Garlic-ot. A Garlic-nak szüksége van emberekre. De ami még fontosabb, az embereknek szüksége van a Garlic-ra..</string>-->
+    <string name="keyboard_message">Üdvözöljük! A billentyűzet a leggyorsabb módja az alkalmazások megtalálásához és elindításához a Garlic-ban. Megkérhetjük, hogy hagyja bekapcsolva még néhány napig, és utána döntsön?
         \n\nA választás mindig az Öné.</string>
     <string name="digital_wellbeing_message">Ha időkorlátokat szeretne beállítani bizonyos alkalmazásokhoz, az Android Digital Wellbeing funkciója segíthet ebben.
         \n\nKeresse meg a Digitális jólét elemet a telefon beállításai között, és engedélyezze.</string>
     <string name="app_usage_message">A képernyőidő megjelenítéséhez/elrejtéséhez a kezdőképernyőn engedélyezze vagy tagadja meg az alkalmazás használati engedélyét.
         \n\nMegjegyzés: Nem gyűjtünk alkalmazás-használati adatokat. Minden az Ön eszközén kerül feldolgozásra.</string>
-    <string name="pro_message">Az BetterLauncher-nek van egy pro verziója is, amely Pro Launcher néven ismert. További funkciókat kínál, mint például időjárás, widgetek, betűtípusok, mappák, AMOLED háttérképek stb.
-        \n\nEz a legjobb módja annak, hogy támogassa az BetterLauncher fejlesztőit. Tekintse meg őket!</string>
-    <string name="wallpaper_message">Az BetterLauncher minden nap gyönyörű, új háttérképeket kínál, amelyekkel frissen tarthatja kezdőképernyőjét, ingyen!
+    <string name="pro_message">A Garlic-nak van egy pro verziója is, amely Pro Launcher néven ismert. További funkciókat kínál, mint például időjárás, widgetek, betűtípusok, mappák, AMOLED háttérképek stb.
+        \n\nEz a legjobb módja annak, hogy támogassa a Garlic fejlesztőit. Tekintse meg őket!</string>
+    <string name="wallpaper_message">A Garlic minden nap gyönyörű, új háttérképeket kínál, amelyekkel frissen tarthatja kezdőképernyőjét, ingyen!
         \n\nSzeretné kipróbálni?</string>
     <string name="support_olauncher_for_free">Támogasson minket ingyenesen az Amazon affiliate linkünk használatával.</string>
     <string name="support_olauncher_message">Minden alkalommal, amikor vásárol valamit a linkünket használva, egy kis jutalékot kapunk. Kérjük, mentse el a linket, és használja fel, amikor csak online vásárol.
@@ -74,21 +74,21 @@
     <string name="copy">Másolás</string>
     <string name="close">Bezárás</string>
     <string name="not_now">Később</string>
-    <string name="public_roadmap">BetterLauncher nyilvános ütemterv</string>
+    <string name="public_roadmap">Garlic nyilvános ütemterv</string>
     <string name="roadmap">Ütemterv</string>
     <string name="date">Dátum</string>
     <string name="date_only">Csak dátum</string>
     <string name="bottom_on">Alsó: Be</string>
     <string name="bottom_off">Alsó: Ki</string>
-    <string name="please_set_olauncher_as_default_first">Kérjük, állítsa be az BetterLauncher-t alapértelmezett indítóként</string>
+    <string name="please_set_olauncher_as_default_first">Kérjük, állítsa be a Garlic-ot alapértelmezett indítóként</string>
     <string name="affiliate">Affiliate</string>
     <string name="tip_start_typing_for_rename">Tipp: Kezdjen el gépelni az alkalmazás ÁTNEVEZÉSE opcióhoz</string>
-    <string name="hidden_apps_message">Megjegyzés: A rejtett alkalmazások megtalálásához érintse meg az "BetterLauncher" elemet ennek a beállítás oldalnak a tetején.
+    <string name="hidden_apps_message">Megjegyzés: A rejtett alkalmazások megtalálásához érintse meg az "Garlic" elemet ennek a beállítás oldalnak a tetején.
     \n\nTöbb részlet elérhető az alábbi, Névjegy oldalon.</string>
     <string name="swipe_down_for">Simítson lefelé a következőért</string>
     <string name="search">Keresés</string>
     <string name="notifications">Értesítések</string>
-    <string name="accessibility_disclosure">Kérjük, kapcsolja be az BetterLauncher hozzáférhetőségi szolgáltatását az eszköz beállításaiban a dupla koppintás zároláshoz vagy a kezdőgomb a legutóbbi alkalmazásokhoz gesztusok engedélyezéséhez.\n\nKérjük, vegye figyelembe, hogy ez a szolgáltatás csak ezekhez a gesztusokhoz használatos. Hozzáférhetőségi szolgáltatásunk nem gyűjt és nem oszt meg semmilyen adatot.</string>
+    <string name="accessibility_disclosure">Kérjük, kapcsolja be a Garlic hozzáférhetőségi szolgáltatását az eszköz beállításaiban a dupla koppintás zároláshoz vagy a kezdőgomb a legutóbbi alkalmazásokhoz gesztusok engedélyezéséhez.\n\nKérjük, vegye figyelembe, hogy ez a szolgáltatás csak ezekhez a gesztusokhoz használatos. Hozzáférhetőségi szolgáltatásunk nem gyűjt és nem oszt meg semmilyen adatot.</string>
     <string name="accept">Elfogad</string>
     <string name="permission">Engedély</string>
     <string name="double_tap_lock">Dupla koppintás a lezáráshoz</string>
@@ -101,7 +101,7 @@
     <string name="enabled">Engedélyezve</string>
     <string name="disabled">Letiltva</string>
     <string name="please_turn_on_double_tap_to_unlock">Kérjük, kapcsolja be a dupla koppintást a lezáráshoz</string>
-    <string name="launcher_failed_to_lock_device">Az BetterLauncher nem tudta lezárni az eszközt.\nKérjük, ellenőrizze az alkalmazás beállításait.</string>
+    <string name="launcher_failed_to_lock_device">A Garlic nem tudta lezárni az eszközt.\nKérjük, ellenőrizze az alkalmazás beállításait.</string>
     <string name="long_press_to_select_app">Hosszan nyomva tartás az alkalmazás kiválasztásához</string>
     <string name="unable_to_open_app">Nem lehet megnyitni az alkalmazás infóit</string>
     <string name="copied">Másolva</string>
@@ -115,7 +115,7 @@
     <string name="swipe_left_app_disabled">Balra simítva indítható alkalmazás letiltva</string>
     <string name="swipe_right_app_disabled">Jobbra simítva indítható alkalmazás letiltva</string>
     <string name="your_wallpaper_will_update_shortly">A háttérkép hamarosan frissülni fog</string>
-    <string name="olauncher_is_not_default_launcher">Az BetterLauncher nem az alapértelmezett indító.\nA napi háttérkép frissítés sikertelen lehet.</string>
+    <string name="olauncher_is_not_default_launcher">A Garlic nem az alapértelmezett indító.\nA napi háttérkép frissítés sikertelen lehet.</string>
     <string name="long_press_to_enable">Hosszan nyomva tartás az engedélyezéshez</string>
     <string name="no_hidden_apps">Nincsenek rejtett alkalmazások</string>
     <string name="hidden_apps">Rejtett alkalmazások</string>
@@ -126,7 +126,7 @@
     <string name="learn_more">Tudjon meg többet</string>
     <string name="did_you_know">Tudta?</string>
     <string name="leave_a_review">Hagyjon véleményt</string>
-    <string name="review_message">Az BetterLauncher teljesen ingyenes és mindig is az lesz. Nincsenek hirdetései, nem gyűjt adatokat, és segít csökkenteni a képernyő előtt töltött időt egy egészségesebb digitális élet végett.
+    <string name="review_message">A Garlic teljesen ingyenes és mindig is az lesz. Nincsenek hirdetései, nem gyűjt adatokat, és segít csökkenteni a képernyő előtt töltött időt egy egészségesebb digitális élet végett.
         \n\nÚgy gondoljuk, hogy egy minimális indítóra váltás kiváló döntés, és reméljük, hogy élvezni fogja. Ossza meg másokkal is tapasztalatait!</string>
     <string name="alignment_changed">Az igazítás megváltozott ✅</string>
     <string name="home_screen">Kezdőképernyő</string>
@@ -162,7 +162,7 @@
     <string name="long_press_to_remove_widget">Nyomja meg hosszan a widget eltávolításához</string>
     <string name="no_widgets_available">Nem érhetők el widgetek</string>
     <string name="widget_bind_failed">Nem sikerült hozzáadni a modult</string>
-    <string name="widget_requires_default_launcher">Állítsa be a BetterLaunchert alapértelmezett indítóként widgetek hozzáadásához</string>
+    <string name="widget_requires_default_launcher">Állítsa be a Garlic-ot alapértelmezett indítóként widgetek hozzáadásához</string>
     <string name="home_icons_count">Kedvenc alkalmazásikonok</string>
     <string name="group">Csoport</string>
     <string name="drawer_groups">Csoportok</string>
@@ -285,13 +285,13 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="autostart_settings">Automatikus indítás engedélyezése</string>
     <string name="app_info_settings">Alkalmazásadatok és engedélyek</string>
     <string name="navigation_settings">Xiaomi navigáció</string>
-    <string name="background_access_message">A dupla koppintásos zároláshoz, az alkalmazáskorlátokhoz és a választott Xiaomi-gesztusokhoz csak a BetterLauncher szolgáltatását engedélyezd az Android kisegítő lehetőségeinél. A már megadott engedély újra felhasználható. Ha az Android letiltja az aktiválást, engedélyezd a korlátozott beállításokat.\n\nHa a funkciók leállnak, ellenőrizd a Korlátozás nélkül beállítást az akkumulátor-beállításokban és az automatikus indítást Xiaomi készüléken. Állapotjelző csak akkor jelenik meg, ha az eszköz megbízható automatikus ellenőrzést tesz lehetővé; ha nincs jelző, ellenőrizd a beállítást közvetlenül az Androidban vagy a gyártó beállításaiban. Ezek az opciók nem szükségesek az indító alapfunkcióihoz.</string>
+    <string name="background_access_message">A dupla koppintásos zároláshoz, az alkalmazáskorlátokhoz és a választott Xiaomi-gesztusokhoz csak a Garlic szolgáltatását engedélyezd az Android kisegítő lehetőségeinél. A már megadott engedély újra felhasználható. Ha az Android letiltja az aktiválást, engedélyezd a korlátozott beállításokat.\n\nHa a funkciók leállnak, ellenőrizd a Korlátozás nélkül beállítást az akkumulátor-beállításokban és az automatikus indítást Xiaomi készüléken. Állapotjelző csak akkor jelenik meg, ha az eszköz megbízható automatikus ellenőrzést tesz lehetővé; ha nincs jelző, ellenőrizd a beállítást közvetlenül az Androidban vagy a gyártó beállításaiban. Ezek az opciók nem szükségesek az indító alapfunkcióihoz.</string>
     <string name="xiaomi_gestures">Xiaomi gesztusok</string>
-    <string name="xiaomi_gestures_message">Választható Xiaomi navigáció: oldalról Vissza, alulról Kezdőlap, felfelé húzva és tartva Legutóbbiak. A gesztusok a képernyőzárral és alkalmazáskorlátokkal közös BetterLauncher kisegítő szolgáltatást használják, érintési szélekkel és ablakváltásokkal. A fel nem használt érintéseket helyben lejátssza. Nem tárol vagy továbbít kisegítő adatot. Csak alapértelmezett BetterLauncherrel; zároláskor szünetel. Lassíthatja az érintést vagy zavarhat alkalmazásokat. Tesztelésig tartsa meg a három gombot. Kapcsolja be az opciót. Ha a BetterLauncher kisegítő szolgáltatása már aktív, nem kell újabb engedély; egyébként nyissa meg az Android kisegítő beállításait. Itt vagy a Kisegítő lehetőségeknél kikapcsolható. Nem natív gesztusok; az akkumulátorkorlátozás leállíthatja.</string>
+    <string name="xiaomi_gestures_message">Választható Xiaomi navigáció: oldalról Vissza, alulról Kezdőlap, felfelé húzva és tartva Legutóbbiak. A gesztusok a képernyőzárral és alkalmazáskorlátokkal közös Garlic kisegítő szolgáltatást használják, érintési szélekkel és ablakváltásokkal. A fel nem használt érintéseket helyben lejátssza. Nem tárol vagy továbbít kisegítő adatot. Csak alapértelmezett Garlic-kal; zároláskor szünetel. Lassíthatja az érintést vagy zavarhat alkalmazásokat. Tesztelésig tartsa meg a három gombot. Kapcsolja be az opciót. Ha a Garlic kisegítő szolgáltatása már aktív, nem kell újabb engedély; egyébként nyissa meg az Android kisegítő beállításait. Itt vagy a Kisegítő lehetőségeknél kikapcsolható. Nem natív gesztusok; az akkumulátorkorlátozás leállíthatja.</string>
     <string name="background_access_short">Kisegítő lehetőségek útmutatója</string>
     <string name="accessibility_features">Kisegítő szolgáltatás</string>
     <string name="restricted_settings">Korlátozott beállítások engedélyezése</string>
-    <string name="restricted_settings_message">Az Android letilthatja az APK-ból telepített alkalmazás kisegítő szolgáltatását. Ha megbízik a telepítésben, nyissa meg az Alkalmazásinformációk hárompontos menüjét, majd engedélyezze a korlátozott beállításokat. Erősítse meg a telefonon, majd kapcsolja be a szolgáltatást. A BetterLauncher ezt a rendszerengedélyt nem adhatja meg magának.</string>
+    <string name="restricted_settings_message">Az Android letilthatja az APK-ból telepített alkalmazás kisegítő szolgáltatását. Ha megbízik a telepítésben, nyissa meg az Alkalmazásinformációk hárompontos menüjét, majd engedélyezze a korlátozott beállításokat. Erősítse meg a telefonon, majd kapcsolja be a szolgáltatást. A Garlic ezt a rendszerengedélyt nem adhatja meg magának.</string>
     <string name="xiaomi_gesture_help">Gesztussúgó</string>
     <string name="setup_complete">Kész</string>
     <string name="setup_pending">Teendő</string>
@@ -327,13 +327,13 @@ Az eltávolításhoz ≤ 2-nek kell lennie</string>
     <string name="font_casual">Kötetlen</string>
     <string name="font_cursive">Kurzíva</string>
     <string name="accessibility_disclosure_title">Kisegítő lehetőségek szolgáltatás</string>
-    <string name="accessibility_disclosure_message">A BetterLauncher az Android AccessibilityService API-t használja az opcionális dupla koppintásos képernyőzároláshoz és a beállított alkalmazáskorlátokhoz.\n\nHozzáfér az előtérben futó alkalmazások csomagneveihez és az ablakváltási eseményekhez a korlátozott alkalmazások megnyitásának vagy bezárásának észleléséhez, valamint a megérintett nézetek adataihoz a zárolási gesztus felismeréséhez. Várakozási idő alatt visszatér a kezdőképernyőre, és megjeleníti a hátralévő időt. A beállítások kizárólag az eszközön tárolódnak.\n\nA kisegítő lehetőségek adatait az eszköz dolgozza fel, nem kerülnek szerverekre vagy harmadik félhez. Bármikor elutasíthatja vagy kikapcsolhatja a szolgáltatást.\n\nAz opcionális Xiaomi gesztusok ugyanezt a szolgáltatást használják a Vissza, Kezdőlap és Legutóbbiak műveletekhez.</string>
+    <string name="accessibility_disclosure_message">A Garlic az Android AccessibilityService API-t használja az opcionális dupla koppintásos képernyőzároláshoz és a beállított alkalmazáskorlátokhoz.\n\nHozzáfér az előtérben futó alkalmazások csomagneveihez és az ablakváltási eseményekhez a korlátozott alkalmazások megnyitásának vagy bezárásának észleléséhez, valamint a megérintett nézetek adataihoz a zárolási gesztus felismeréséhez. Várakozási idő alatt visszatér a kezdőképernyőre, és megjeleníti a hátralévő időt. A beállítások kizárólag az eszközön tárolódnak.\n\nA kisegítő lehetőségek adatait az eszköz dolgozza fel, nem kerülnek szerverekre vagy harmadik félhez. Bármikor elutasíthatja vagy kikapcsolhatja a szolgáltatást.\n\nAz opcionális Xiaomi gesztusok ugyanezt a szolgáltatást használják a Vissza, Kezdőlap és Legutóbbiak műveletekhez.</string>
     <string name="accessibility_disclosure_accept">Elfogadom — beállítások megnyitása</string>
     <string name="accessibility_disclosure_decline">Nem, köszönöm</string>
-    <string name="gestures_accessibility_message">A dupla koppintásos zárolás az Android kisegítő szolgáltatását használja. A szolgáltatás engedélyezése lehetővé teszi a választott alkalmazásvárakozási idők betartatását is.\n\nMindkét funkció opcionális. Aktiválás előtt a BetterLauncher elmagyarázza, mihez fér hozzá a szolgáltatás, és a beleegyezését kéri.</string>
+    <string name="gestures_accessibility_message">A dupla koppintásos zárolás az Android kisegítő szolgáltatását használja. A szolgáltatás engedélyezése lehetővé teszi a választott alkalmazásvárakozási idők betartatását is.\n\nMindkét funkció opcionális. Aktiválás előtt a Garlic elmagyarázza, mihez fér hozzá a szolgáltatás, és a beleegyezését kéri.</string>
     <string name="open_accessibility_settings">Kisegítő lehetőségek megnyitása</string>
     <string name="gesture_help_title">Segítség a dupla koppintásos zároláshoz</string>
-    <string name="gesture_help_message">1. Az Android Beállítások → Kisegítő lehetőségek → Letöltött alkalmazások menüben válassza a BetterLaunchert, és kapcsolja be a szolgáltatást.\n\n2. Térjen vissza a BetterLauncherbe, és kapcsolja be a Dupla koppintás a zároláshoz opciót a Gesztusok alatt. Koppintson duplán a kezdőképernyő üres részére.\n\n3. Ha az Android korlátozott beállítást jelez APK-telepítésnél, nyissa meg a Beállítások → Alkalmazások → BetterLauncher → További lehetőségek → Korlátozott beállítások engedélyezése menüt, majd próbálja újra.\n\n4. Ha a szolgáltatás újraindítás után leáll, ellenőrizze, hogy be van-e kapcsolva, és nézze át az akkumulátorkorlátozásokat.</string>
+    <string name="gesture_help_message">1. Az Android Beállítások → Kisegítő lehetőségek → Letöltött alkalmazások menüben válassza a Garlic-ot, és kapcsolja be a szolgáltatást.\n\n2. Térjen vissza a Garlic-ba, és kapcsolja be a Dupla koppintás a zároláshoz opciót a Gesztusok alatt. Koppintson duplán a kezdőképernyő üres részére.\n\n3. Ha az Android korlátozott beállítást jelez APK-telepítésnél, nyissa meg a Beállítások → Alkalmazások → Garlic → További lehetőségek → Korlátozott beállítások engedélyezése menüt, majd próbálja újra.\n\n4. Ha a szolgáltatás újraindítás után leáll, ellenőrizze, hogy be van-e kapcsolva, és nézze át az akkumulátorkorlátozásokat.</string>
     <string name="widget_search">Widgetek keresése</string>
     <string name="widget_search_empty">Nincs találat</string>
     <string name="widget_resize">Widget átméretezése</string>

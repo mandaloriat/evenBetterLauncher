@@ -57,10 +57,10 @@ jobs:
           BRANCH: ${{ github.ref_name }}
         run: |
           tag="test-${BRANCH//\//-}"
-          apk="evenBetterLauncher-${tag}.apk"
+          apk="Garlic-${tag}.apk"
           cp "$(ls app/build/outputs/apk/debug/*.apk | head -n 1)" "$apk"
           # One pre-release per branch, always pointing at the commit just built.
           gh release delete "$tag" --cleanup-tag --yes 2>/dev/null || true
           gh release create "$tag" "$apk" --prerelease --target "$GITHUB_SHA" \
             --title "Test: $BRANCH" \
-            --notes "Debug APK of branch \`$BRANCH\` at ${GITHUB_SHA::7}. Installs next to the official BetterLauncher, as \"BetterLauncher test\"."
+            --notes "Debug APK of branch \`$BRANCH\` at ${GITHUB_SHA::7}. Installs next to the release build, as \"Garlic test\"."
