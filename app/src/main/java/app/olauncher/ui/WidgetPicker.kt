@@ -51,12 +51,13 @@ internal fun showWidgetPicker(
     prefs: Prefs,
     onDismiss: () -> Unit,
     onCancel: () -> Unit = {},
+    // The room a widget must fit in; null when there is no limit, as on the widget pages.
+    space: WidgetHomeSpace? = state.home,
     onSelect: (AppWidgetProviderInfo) -> Unit,
 ): AlertDialog {
     val context = inflater.context
     val binding = DialogWidgetPickerBinding.inflate(inflater)
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
-    val space = state.home
     val availableHeight = space?.height(prefs)
     val rowHeight = 64.dpToPx()
     if (space != null && availableHeight != null) {

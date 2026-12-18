@@ -20,6 +20,8 @@ trap - EXIT
 # am instrument may exit 0 even when the custom runner reports a failed check.
 if [[ $instrument_status -eq 0 && "$result" != *"FAIL:"* && "$result" != *"INSTRUMENTATION_FAILED"* && "$result" != *"Process crashed"* ]] &&
     [[ $(printf '%s\n' "$result" | grep -c '^PASS:') -eq 15 ]]; then
+    # Report only: what the launcher costs at rest.
+    bash scripts/idle-resource-probe.sh "$report_dir/idle-probe.txt" || true
     exit 0
 fi
 echo "Android regressions failed. Diagnostics: $report_dir"

@@ -306,8 +306,9 @@ class WidgetPagesFragment : Fragment() {
 
     private fun pickWidget(page: Int) {
         if (dialog?.isShowing == true) return
-        val state = ViewModelProvider(requireActivity())[PICKER_KEY, WidgetPickerState::class.java]
-        dialog = showWidgetPicker(layoutInflater, manager, state, prefs, onDismiss = {}) { info ->
+        // The picker state is shared with Settings, so its preview cache exists once.
+        val state = ViewModelProvider(requireActivity())[WidgetPickerState::class.java]
+        dialog = showWidgetPicker(layoutInflater, manager, state, prefs, onDismiss = {}, space = null) { info ->
             val id = try {
                 host.allocateAppWidgetId()
             } catch (e: RuntimeException) {
@@ -482,7 +483,6 @@ class WidgetPagesFragment : Fragment() {
         const val KEY_PENDING_ID = "widget_pages_pending_id"
         const val KEY_PENDING_PAGE = "widget_pages_pending_page"
         const val KEY_PAGE = "widget_pages_page"
-        const val PICKER_KEY = "widgetPagesPicker"
         const val PAGE_PADDING_DP = 12
         const val GAP_DP = 8
         const val BOTTOM_ROOM_DP = 40

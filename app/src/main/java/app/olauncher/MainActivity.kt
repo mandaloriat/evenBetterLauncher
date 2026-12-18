@@ -3,6 +3,7 @@ package app.olauncher
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.BroadcastReceiver
+import android.content.ComponentCallbacks2
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
@@ -195,6 +196,15 @@ class MainActivity : AppCompatActivity() {
         // The accessibility service starts cooldown on an observed app exit.
         // Activity resume can precede the final window event of the departing app.
 
+    }
+
+    // Widget previews only serve the picker. Once the launcher is out of sight they are dead weight
+    // in a process that stays resident, and the picker can draw them again.
+    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (level >= ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN) {
+            ViewModelProvider(this)[app.olauncher.ui.WidgetPickerState::class.java].previews.evictAll()
+        }
     }
 
     override fun onStop() {
